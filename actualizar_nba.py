@@ -54,6 +54,7 @@ CATEGORIES = [
 HEADERS = {"User-Agent": "Mozilla/5.0 (NBA-Tracker/1.0)", "Accept": "application/json"}
 SEARCH_URL = "https://site.web.api.espn.com/apis/common/v3/search?query={q}&limit=5&type=player"
 GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{aid}/gamelog"
+SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
 
 
 def fetch_json(url, timeout=15):
@@ -63,6 +64,45 @@ def fetch_json(url, timeout=15):
             return json.loads(resp.read().decode("utf-8"))
     except Exception:
         return None
+
+
+def norm_team(abbr):
+    mapping = {
+        "GS": "GSW", "NY": "NYK", "SA": "SAS", "NO": "NOP",
+        "WSH": "WAS", "UTAH": "UTA", "PHO": "PHX", "BRK": "BKN",
+    }
+    a = str(abbr or "").upper().strip()
+    return mapping.get(a, a)
+
+
+def get_today_matchups():
+    """Devuelve un dict: { 'BOS': {'opp': 'DET', 'is_home': True, 'opp_record': '...', 'team_record': '...'} }"""
+    data = fetch_json(SCOREBOARD_URL)
+    matchups = {}
+    if not data or not isinstance(data.get("events"), list):
+        return matchups
+
+    for ev in data["events"]:
+        comps = ev.get("competitions", [])
+        if not comps:
+            continue
+        competitors = comps[0].get("competitors", [])
+        if len(competitors) != 2:
+            continue
+
+        c1, c2 = competitors[0], competitors[1]
+        t1 = norm_team(c1.get("team", {}).get("abbreviation"))
+        t2 = norm_team(c2.get("team", {}).get("abbreviation"))
+        r1 = (c1.get("records") or [{}])[0].get("summary", "")
+        r2 = (c2.get("records") or [{}])[0].get("summary", "")
+        h1 = c1.get("homeAway") == "home"
+        h2 = c2.get("homeAway") == "home"
+
+        if t1 and t2:
+            matchups[t1] = {"opp": t2, "is_home": h1, "team_record": r1, "opp_record": r2}
+            matchups[t2] = {"opp": t1, "is_home": h2, "team_record": r2, "opp_record": r1}
+
+    return matchups
 
 
 def get_athlete_id(name):
@@ -86,7 +126,7 @@ def parse_num(val):
     return float(m.group(0)) if m else 0.0
 
 
-def extract_games(gamelog_data, limit=5):
+def extract_games(gamelog_data, limit=10):
     if not isinstance(gamelog_data, dict):
         return []
     labels = [str(x).upper() for x in (gamelog_data.get("labels") or gamelog_data.get("names") or [])]
@@ -114,7 +154,7 @@ def extract_games(gamelog_data, limit=5):
         ev = events_meta.get(eid, {}) if isinstance(events_meta, dict) else {}
         date_str = str(ev.get("gameDate") or r.get("gameDate") or "")[:10]
         opp = ev.get("opponent") or {}
-        opp_abbr = opp.get("abbreviation") or ev.get("atVs") or "NBA"
+        opp_abbr = norm_team(opp.get("abbreviation") or ev.get("atVs") or "NBA")
         matchup = str(ev.get("matchup") or opp_abbr)
 
         row_map = {}
@@ -130,6 +170,7 @@ def extract_games(gamelog_data, limit=5):
         parsed.append({
             "date": date_str,
             "matchup": matchup,
+            "opp": opp_abbr,
             "PTS": pts,
             "REB": reb,
             "AST": ast,
@@ -139,8 +180,59 @@ def extract_games(gamelog_data, limit=5):
     return parsed[:limit]
 
 
+def build_scouting_text(player, team, cat_label, avg, streak, last_5, today_info, h2h_games, key):
+    suggested = max(1, int(avg - 0.5)) if cat_label != "Triples" else max(1, int(avg))
+    vals_recent = [str(int(g[key]) if float(g[key]).is_integer() else g[key]) for g in last_5[:3]]
+    recent_str = ", ".join(vals_recent)
+
+    prob = 54 + streak * 8
+    parts = [
+        f"{player} ({team}) promedia {avg} {cat_label.lower()} y llega con {streak} juego(s) seguidos bajo su promedio (últimos 3: {recent_str})."
+    ]
+
+    opp = None
+    if today_info:
+        opp = today_info["opp"]
+        loc = "en casa" if today_info["is_home"] else "de visita"
+        rec_t = f" ({today_info['team_record']})" if today_info.get("team_record") else ""
+        rec_o = f" ({today_info['opp_record']})" if today_info.get("opp_record") else ""
+        parts.append(f"Hoy juega {loc}{rec_t} contra {opp}{rec_o}.")
+        if today_info["is_home"]:
+            prob += 3
+    else:
+        parts.append("Sin partido cargado hoy en el scoreboard.")
+
+    h2h_avg = None
+    if opp and h2h_games:
+        h2h_vals = [g[key] for g in h2h_games]
+        h2h_avg = round(sum(h2h_vals) / len(h2h_vals), 1)
+        hits = sum(1 for v in h2h_vals if v >= suggested)
+        parts.append(
+            f"En sus últimos {len(h2h_games)} cruce(s) vs {opp} promedió {h2h_avg} {cat_label.lower()} (superó {suggested}+ en {hits}/{len(h2h_games)})."
+        )
+        if h2h_avg >= suggested:
+            prob += 6
+        else:
+            prob -= 4
+
+    prob = min(84, max(50, int(prob)))
+    parts.append(f"Lectura conservadora: al menos {suggested} {cat_label.lower()} ({prob}% estimado por tendencia + H2H).")
+
+    return " ".join(parts), {
+        "next_opponent": opp,
+        "is_home": today_info["is_home"] if today_info else None,
+        "team_record": today_info.get("team_record") if today_info else None,
+        "opp_record": today_info.get("opp_record") if today_info else None,
+        "h2h_count": len(h2h_games),
+        "h2h_avg": h2h_avg,
+        "suggested_line": suggested,
+        "model_prob": prob,
+    }
+
+
 def main():
     alerts = []
+    today_matchups = get_today_matchups()
 
     for item in TOP_PLAYERS:
         aid = get_athlete_id(item["name"])
@@ -148,13 +240,19 @@ def main():
             continue
         gl = fetch_json(GAMELOG_URL.format(aid=aid))
         time.sleep(0.25)
-        games_raw = extract_games(gl, limit=5)
-        if len(games_raw) < 3:
+        games_all = extract_games(gl, limit=10)
+        if len(games_all) < 3:
             continue
+
+        last_5 = games_all[:5]
+        team_key = norm_team(item["team"])
+        today_info = today_matchups.get(team_key)
+        opp_today = today_info["opp"] if today_info else None
+        h2h_games = [g for g in games_all if opp_today and g.get("opp") == opp_today]
 
         for cat in CATEGORIES:
             key = cat["key"]
-            vals = [g[key] for g in games_raw]
+            vals = [g[key] for g in last_5]
             avg = round(sum(vals) / len(vals), 1)
             if avg <= 0.5:
                 continue
@@ -174,11 +272,12 @@ def main():
                         "value": int(g[key]) if float(g[key]).is_integer() else g[key],
                         "hit": g[key] >= avg,
                     }
-                    for g in games_raw
+                    for g in last_5
                 ]
-                missed = games[:streak]
-                missed_str = ", ".join(f"{g['matchup']} ({g['date']}): {g['value']}" for g in missed)
-                prob = min(84, max(52, 54 + streak * 9))
+
+                desc, ai_ctx = build_scouting_text(
+                    item["name"], item["team"], cat["label"], avg, streak, last_5, today_info, h2h_games, key
+                )
 
                 alerts.append({
                     "player": item["name"],
@@ -186,10 +285,11 @@ def main():
                     "category": cat["label"],
                     "avg": avg,
                     "streak": streak,
-                    "probability": prob,
+                    "probability": ai_ctx["model_prob"],
                     "last_games": games,
-                    "description": f"Últimos juegos: {missed_str}.",
+                    "description": desc,
                     "reason": f"Lleva {streak} partido(s) bajo su promedio de {avg}",
+                    "ai_context": ai_ctx,
                 })
 
         print(f"OK {item['name']} (id={aid})")
