@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NBA Tracker 8AM — Real</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #131a26;
+      --card2: #192232;
+      --text: #e6edf7;
+      --muted: #93a3b8;
+      --accent: #38bdf8;
+      --ok: #22c55e;
+      --bad: #ef4444;
+      --border: #253247;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 14px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0; font-size: 1.25rem; }
+    .meta { color: var(--muted); font-size: 0.85rem; }
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    input, select {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      font-size: 0.9rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      cursor: pointer;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .player { font-weight: 700; font-size: 1rem; }
+    .badge {
+      background: var(--card2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 0.78rem;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .sub { color: var(--muted); font-size: 0.84rem; margin: 4px 0 10px; }
+    .games {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+    .g {
+      background: var(--card2);
+      border-radius: 8px;
+      padding: 6px;
+      text-align: center;
+      border-left: 3px solid var(--bad);
+    }
+    .g.hit { border-left-color: var(--ok); }
+    .g-val { font-weight: 700; font-size: 0.95rem; }
+    .g-opp { font-size: 0.72rem; color: var(--text); }
+    .g-date { font-size: 0.68rem; color: var(--muted); }
+    .summary { font-size: 0.78rem; color: var(--muted); line-height: 1.35; }
+    .modal-bg {
+      position: fixed; inset: 0; background: rgba(0,0,0,.72);
+      display: none; align-items: center; justify-content: center; padding: 14px;
+    }
+    .modal-bg.open { display: flex; }
+    .modal {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; max-width: 480px; width: 100%; padding: 16px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin-top: 10px; }
+    th, td { border-bottom: 1px solid var(--border); padding: 6px; text-align: left; }
+    .close {
+      margin-top: 12px; width: 100%; padding: 9px; border: 0;
+      border-radius: 8px; background: var(--accent); color: #061018; font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>NBA Tracker 8AM</h1>
+      <div class="meta" id="meta">Cargando data.json...</div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <input id="q" type="search" placeholder="Buscar jugador o equipo..." />
+    <select id="cat">
+      <option value="">Todas las categorías</option>
+      <option value="Puntos">Puntos</option>
+      <option value="Rebotes">Rebotes</option>
+      <option value="Asistencias">Asistencias</option>
+      <option value="Triples">Triples</option>
+    </select>
+    <select id="streak">
+      <option value="0">Cualquier racha</option>
+      <option value="1">1+ partidos</option>
+      <option value="2">2+ partidos</option>
+      <option value="3">3+ partidos</option>
+    </select>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="modal-bg" id="modalBg" onclick="if(event.target===this)closeModal()">
+    <div class="modal" id="modal"></div>
+  </div>
+
+  <script>
+    var ALL = [];
+    function render() {
+      var q = document.getElementById('q').value.trim().toLowerCase();
+      var cat = document.getElementById('cat').value;
+      var minS = Number(document.getElementById('streak').value || 0);
+
+      var list = ALL.filter(function(a) {
+        if (cat && a.category !== cat) return false;
+        if (minS && Number(a.streak) < minS) return false;
+        if (q) {
+          var hay = (a.player + ' ' + a.team + ' ' + a.category).toLowerCase();
+          if (hay.indexOf(q) === -1) return false;
+        }
+        return true;
+      });
+
+      var grid = document.getElementById('grid');
+      if (!list.length) {
+        grid.innerHTML = '<div class="meta">Sin alertas con esos filtros.</div>';
+        return;
+      }
+
+      grid.innerHTML = list.map(function(a, i) {
+        var g3 = (a.last_games || []).slice(0, 3);
+        var gHtml = g3.map(function(g) {
+          return '<div class="g ' + (g.hit ? 'hit' : '') + '">' +
+            '<div class="g-val">' + g.value + '</div>' +
+            '<div class="g-opp">' + g.matchup + '</div>' +
+            '<div class="g-date">' + g.date + '</div>' +
+          '</div>';
+        }).join('');
+
+        return '<div class="card" onclick="openModal(' + i + ')">' +
+          '<div class="top"><span class="player">' + a.player + '</span><span class="badge">' + a.team + ' · ' + a.streak + 'x</span></div>' +
+          '<div class="sub">' + a.category + ' · Prom: ' + a.avg + ' · Prob: ' + a.probability + '%</div>' +
+          '<div class="games">' + gHtml + '</div>' +
+          '<div class="summary">' + (a.description || '') + '</div>' +
+        '</div>';
+      }).join('');
+
+      window.__VISIBLE = list;
+    }
+
+    function openModal(idx) {
+      var a = window.__VISIBLE[idx];
+      if (!a) return;
+      var rows = (a.last_games || []).map(function(g) {
+        return '<tr><td>' + g.date + '</td><td>' + g.matchup + '</td><td>' + g.value + '</td><td>' + (g.hit ? 'Cumplió' : 'Bajo prom.') + '</td></tr>';
+      }).join('');
+      document.getElementById('modal').innerHTML =
+        '<h3 style="margin:0">' + a.player + ' (' + a.team + ')</h3>' +
+        '<div class="sub">' + a.category + ' · Promedio: ' + a.avg + ' · Racha: ' + a.streak + '</div>' +
+        '<div class="summary">' + (a.reason || '') + '</div>' +
+        '<table><thead><tr><th>Fecha</th><th>Rival</th><th>Dato</th><th>Estado</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+        '<button class="close" onclick="closeModal()">Cerrar</button>';
+      document.getElementById('modalBg').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('modalBg').classList.remove('open');
+    }
+
+    fetch('./data.json?v=' + Date.now())
+      .then(function(r) { return r.json(); })
+      .then(function(data) {
+        ALL = data.alerts || [];
+        document.getElementById('meta').textContent =
+          'Actualizado: ' + (data.updated_at || '-') + ' · Alertas: ' + ALL.length;
+        render();
+      })
+      .catch(function() {
+        document.getElementById('meta').textContent = 'No se pudo cargar data.json.';
+      });
+
+    document.getElementById('q').addEventListener('input', render);
+    document.getElementById('cat').addEventListener('change', render);
+    document.getElementById('streak').addEventListener('change', render);
+  </script>
+</body>
+</html>
