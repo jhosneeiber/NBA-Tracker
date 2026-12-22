@@ -197,6 +197,22 @@
         '<h3 style="margin:0">' + a.player + ' (' + a.team + ')</h3>' +
         '<div class="sub">' + a.category + ' · Promedio: ' + a.avg + ' · Racha: ' + a.streak + '</div>' +
         '<div class="summary">' + (a.reason || '') + '</div>' +
+              (function () {
+        var ctx = a.ai_context || {};
+        var opp = ctx.next_opponent ? ctx.next_opponent : 'Sin rival hoy';
+        var loc = ctx.is_home === true ? 'Local' : (ctx.is_home === false ? 'Visitante' : '-');
+        var h2h = ctx.h2h_count ? (ctx.h2h_count + ' cruce(s) · prom. ' + ctx.h2h_avg) : 'Sin cruces recientes';
+        var line = (ctx.suggested_line !== null && ctx.suggested_line !== undefined) ? ctx.suggested_line : '-';
+        var mprob = (ctx.model_prob !== null && ctx.model_prob !== undefined) ? (ctx.model_prob + '%') : '-';
+        return '<div class="summary" style="margin-top:8px;opacity:.92;">' +
+          '<b>Contexto:</b> ' + opp + ' (' + loc + ')' +
+          (ctx.team_record ? ' · Equipo: ' + ctx.team_record : '') +
+          (ctx.opp_record ? ' · Rival: ' + ctx.opp_record : '') +
+          '<br><b>H2H:</b> ' + h2h +
+          ' · <b>Línea sugerida:</b> ' + line +
+          ' · <b>Prob. modelo:</b> ' + mprob +
+          '</div>';
+      })() +
         '<table><thead><tr><th>Fecha</th><th>Rival</th><th>Dato</th><th>Estado</th></tr></thead><tbody>' + rows + '</tbody></table>' +
         '<button class="close" onclick="closeModal()">Cerrar</button>';
       document.getElementById('modalBg').classList.add('open');
