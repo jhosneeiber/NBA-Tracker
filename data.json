@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22 04:42 UTC",
-  "total_alerts": 129,
+  "updated_at": "2026-12-22 08:25 UTC",
+  "total_alerts": 135,
   "alerts": [
     {
       "player": "Jayson Tatum",
@@ -571,58 +571,6 @@
         "h2h_count": 0,
         "h2h_avg": null,
         "suggested_line": 3,
-        "model_prob": 81
-      }
-    },
-    {
-      "player": "Ivica Zubac",
-      "team": "LAC",
-      "category": "Puntos",
-      "avg": 16.2,
-      "streak": 3,
-      "probability": 81,
-      "last_games": [
-        {
-          "date": "2026-12-21",
-          "matchup": "LAC",
-          "value": 16,
-          "hit": false
-        },
-        {
-          "date": "2026-12-18",
-          "matchup": "POR",
-          "value": 16,
-          "hit": false
-        },
-        {
-          "date": "2026-12-17",
-          "matchup": "GSW",
-          "value": 7,
-          "hit": false
-        },
-        {
-          "date": "2026-12-13",
-          "matchup": "DET",
-          "value": 28,
-          "hit": true
-        },
-        {
-          "date": "2026-12-11",
-          "matchup": "WAS",
-          "value": 14,
-          "hit": false
-        }
-      ],
-      "description": "Ivica Zubac (LAC) promedia 16.2 puntos y llega con 3 juego(s) seguidos bajo su promedio (últimos 3: 16, 16, 7). Hoy juega en casa (5-22) contra DEN (14-12). Lectura conservadora: al menos 15 puntos (81% estimado por tendencia + H2H).",
-      "reason": "Lleva 3 partido(s) bajo su promedio de 16.2",
-      "ai_context": {
-        "next_opponent": "DEN",
-        "is_home": true,
-        "team_record": "5-22",
-        "opp_record": "14-12",
-        "h2h_count": 0,
-        "h2h_avg": null,
-        "suggested_line": 15,
         "model_prob": 81
       }
     },
@@ -1809,16 +1757,68 @@
           "hit": true
         }
       ],
-      "description": "James Harden (LAC) promedia 4.4 rebotes y llega con 2 juego(s) seguidos bajo su promedio (últimos 3: 2, 4, 7). Hoy juega en casa (5-22) contra DEN (14-12). Lectura conservadora: al menos 3 rebotes (73% estimado por tendencia + H2H).",
+      "description": "James Harden (LAC) promedia 4.4 rebotes y llega con 2 juego(s) seguidos bajo su promedio (últimos 3: 2, 4, 7). Hoy juega en casa (5-23) contra DEN (15-12). Lectura conservadora: al menos 3 rebotes (73% estimado por tendencia + H2H).",
       "reason": "Lleva 2 partido(s) bajo su promedio de 4.4",
       "ai_context": {
         "next_opponent": "DEN",
         "is_home": true,
-        "team_record": "5-22",
-        "opp_record": "14-12",
+        "team_record": "5-23",
+        "opp_record": "15-12",
         "h2h_count": 0,
         "h2h_avg": null,
         "suggested_line": 3,
+        "model_prob": 73
+      }
+    },
+    {
+      "player": "Ivica Zubac",
+      "team": "LAC",
+      "category": "Asistencias",
+      "avg": 1.6,
+      "streak": 2,
+      "probability": 73,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "LAL",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "LAC",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "POR",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "GSW",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "DET",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Ivica Zubac (LAC) promedia 1.6 asistencias y llega con 2 juego(s) seguidos bajo su promedio (últimos 3: 0, 1, 2). Hoy juega en casa (5-23) contra DEN (15-12). Lectura conservadora: al menos 1 asistencias (73% estimado por tendencia + H2H).",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 1.6",
+      "ai_context": {
+        "next_opponent": "DEN",
+        "is_home": true,
+        "team_record": "5-23",
+        "opp_record": "15-12",
+        "h2h_count": 0,
+        "h2h_avg": null,
+        "suggested_line": 1,
         "model_prob": 73
       }
     },
@@ -2225,13 +2225,13 @@
           "hit": true
         }
       ],
-      "description": "Tyrese Haliburton (IND) promedia 18.8 puntos y llega con 2 juego(s) seguidos bajo su promedio (últimos 3: 13, 14, 33). Hoy juega de visita (12-16) contra LAL (22-6). Lectura conservadora: al menos 18 puntos (70% estimado por tendencia + H2H).",
+      "description": "Tyrese Haliburton (IND) promedia 18.8 puntos y llega con 2 juego(s) seguidos bajo su promedio (últimos 3: 13, 14, 33). Hoy juega de visita (12-17) contra LAL (23-6). Lectura conservadora: al menos 18 puntos (70% estimado por tendencia + H2H).",
       "reason": "Lleva 2 partido(s) bajo su promedio de 18.8",
       "ai_context": {
         "next_opponent": "LAL",
         "is_home": false,
-        "team_record": "12-16",
-        "opp_record": "22-6",
+        "team_record": "12-17",
+        "opp_record": "23-6",
         "h2h_count": 0,
         "h2h_avg": null,
         "suggested_line": 18,
@@ -2277,13 +2277,13 @@
           "hit": true
         }
       ],
-      "description": "Tyrese Haliburton (IND) promedia 3.0 rebotes y llega con 2 juego(s) seguidos bajo su promedio (últimos 3: 2, 2, 3). Hoy juega de visita (12-16) contra LAL (22-6). Lectura conservadora: al menos 2 rebotes (70% estimado por tendencia + H2H).",
+      "description": "Tyrese Haliburton (IND) promedia 3.0 rebotes y llega con 2 juego(s) seguidos bajo su promedio (últimos 3: 2, 2, 3). Hoy juega de visita (12-17) contra LAL (23-6). Lectura conservadora: al menos 2 rebotes (70% estimado por tendencia + H2H).",
       "reason": "Lleva 2 partido(s) bajo su promedio de 3.0",
       "ai_context": {
         "next_opponent": "LAL",
         "is_home": false,
-        "team_record": "12-16",
-        "opp_record": "22-6",
+        "team_record": "12-17",
+        "opp_record": "23-6",
         "h2h_count": 0,
         "h2h_avg": null,
         "suggested_line": 2,
@@ -2329,13 +2329,13 @@
           "hit": true
         }
       ],
-      "description": "Tyrese Haliburton (IND) promedia 3.2 triples y llega con 2 juego(s) seguidos bajo su promedio (últimos 3: 2, 2, 6). Hoy juega de visita (12-16) contra LAL (22-6). Lectura conservadora: al menos 3 triples (70% estimado por tendencia + H2H).",
+      "description": "Tyrese Haliburton (IND) promedia 3.2 triples y llega con 2 juego(s) seguidos bajo su promedio (últimos 3: 2, 2, 6). Hoy juega de visita (12-17) contra LAL (23-6). Lectura conservadora: al menos 3 triples (70% estimado por tendencia + H2H).",
       "reason": "Lleva 2 partido(s) bajo su promedio de 3.2",
       "ai_context": {
         "next_opponent": "LAL",
         "is_home": false,
-        "team_record": "12-16",
-        "opp_record": "22-6",
+        "team_record": "12-17",
+        "opp_record": "23-6",
         "h2h_count": 0,
         "h2h_avg": null,
         "suggested_line": 3,
@@ -3071,6 +3071,58 @@
       }
     },
     {
+      "player": "Nikola Jokic",
+      "team": "DEN",
+      "category": "Puntos",
+      "avg": 21.8,
+      "streak": 2,
+      "probability": 66,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "LAC",
+          "value": 13,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "LAL",
+          "value": 18,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "ATL",
+          "value": 29,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "POR",
+          "value": 30,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "UTA",
+          "value": 19,
+          "hit": false
+        }
+      ],
+      "description": "Nikola Jokic (DEN) promedia 21.8 puntos y llega con 2 juego(s) seguidos bajo su promedio (últimos 3: 13, 18, 29). Hoy juega de visita (15-12) contra LAC (5-23). En sus últimos 1 cruce(s) vs LAC promedió 13.0 puntos (superó 21+ en 0/1). Lectura conservadora: al menos 21 puntos (66% estimado por tendencia + H2H).",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 21.8",
+      "ai_context": {
+        "next_opponent": "LAC",
+        "is_home": false,
+        "team_record": "15-12",
+        "opp_record": "5-23",
+        "h2h_count": 1,
+        "h2h_avg": 13.0,
+        "suggested_line": 21,
+        "model_prob": 66
+      }
+    },
+    {
       "player": "Devin Booker",
       "team": "PHX",
       "category": "Triples",
@@ -3435,6 +3487,110 @@
       }
     },
     {
+      "player": "Luka Doncic",
+      "team": "LAL",
+      "category": "Asistencias",
+      "avg": 8.2,
+      "streak": 1,
+      "probability": 71,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "IND",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MIN",
+          "value": 11,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MIN",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-07",
+          "matchup": "OKC",
+          "value": 8,
+          "hit": false
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "NOP",
+          "value": 11,
+          "hit": true
+        }
+      ],
+      "description": "Luka Doncic (LAL) promedia 8.2 asistencias y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 7, 11, 4). Hoy juega en casa (23-6) contra IND (12-17). En sus últimos 1 cruce(s) vs IND promedió 7.0 asistencias (superó 7+ en 1/1). Lectura conservadora: al menos 7 asistencias (71% estimado por tendencia + H2H).",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 8.2",
+      "ai_context": {
+        "next_opponent": "IND",
+        "is_home": true,
+        "team_record": "23-6",
+        "opp_record": "12-17",
+        "h2h_count": 1,
+        "h2h_avg": 7.0,
+        "suggested_line": 7,
+        "model_prob": 71
+      }
+    },
+    {
+      "player": "Luka Doncic",
+      "team": "LAL",
+      "category": "Triples",
+      "avg": 5.8,
+      "streak": 1,
+      "probability": 71,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "IND",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MIN",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MIN",
+          "value": 8,
+          "hit": true
+        },
+        {
+          "date": "2026-12-07",
+          "matchup": "OKC",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "NOP",
+          "value": 7,
+          "hit": true
+        }
+      ],
+      "description": "Luka Doncic (LAL) promedia 5.8 triples y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 5, 6, 8). Hoy juega en casa (23-6) contra IND (12-17). En sus últimos 1 cruce(s) vs IND promedió 5.0 triples (superó 5+ en 1/1). Lectura conservadora: al menos 5 triples (71% estimado por tendencia + H2H).",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 5.8",
+      "ai_context": {
+        "next_opponent": "IND",
+        "is_home": true,
+        "team_record": "23-6",
+        "opp_record": "12-17",
+        "h2h_count": 1,
+        "h2h_avg": 5.0,
+        "suggested_line": 5,
+        "model_prob": 71
+      }
+    },
+    {
       "player": "Stephon Castle",
       "team": "SAS",
       "category": "Rebotes",
@@ -3535,6 +3691,162 @@
         "h2h_count": 1,
         "h2h_avg": 1.0,
         "suggested_line": 1,
+        "model_prob": 68
+      }
+    },
+    {
+      "player": "Pascal Siakam",
+      "team": "IND",
+      "category": "Asistencias",
+      "avg": 2.6,
+      "streak": 1,
+      "probability": 68,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "LAL",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "LAC",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "POR",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "GSW",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "DET",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Pascal Siakam (IND) promedia 2.6 asistencias y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 2, 3, 3). Hoy juega de visita (12-17) contra LAL (23-6). En sus últimos 1 cruce(s) vs LAL promedió 2.0 asistencias (superó 2+ en 1/1). Lectura conservadora: al menos 2 asistencias (68% estimado por tendencia + H2H).",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 2.6",
+      "ai_context": {
+        "next_opponent": "LAL",
+        "is_home": false,
+        "team_record": "12-17",
+        "opp_record": "23-6",
+        "h2h_count": 1,
+        "h2h_avg": 2.0,
+        "suggested_line": 2,
+        "model_prob": 68
+      }
+    },
+    {
+      "player": "Jamal Murray",
+      "team": "DEN",
+      "category": "Rebotes",
+      "avg": 4.4,
+      "streak": 1,
+      "probability": 68,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "LAC",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "LAL",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "ATL",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "POR",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "UTA",
+          "value": 5,
+          "hit": true
+        }
+      ],
+      "description": "Jamal Murray (DEN) promedia 4.4 rebotes y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 3, 7, 5). Hoy juega de visita (15-12) contra LAC (5-23). En sus últimos 1 cruce(s) vs LAC promedió 3.0 rebotes (superó 3+ en 1/1). Lectura conservadora: al menos 3 rebotes (68% estimado por tendencia + H2H).",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 4.4",
+      "ai_context": {
+        "next_opponent": "LAC",
+        "is_home": false,
+        "team_record": "15-12",
+        "opp_record": "5-23",
+        "h2h_count": 1,
+        "h2h_avg": 3.0,
+        "suggested_line": 3,
+        "model_prob": 68
+      }
+    },
+    {
+      "player": "Jamal Murray",
+      "team": "DEN",
+      "category": "Asistencias",
+      "avg": 6.2,
+      "streak": 1,
+      "probability": 68,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "LAC",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "LAL",
+          "value": 10,
+          "hit": true
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "ATL",
+          "value": 10,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "POR",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "UTA",
+          "value": 4,
+          "hit": false
+        }
+      ],
+      "description": "Jamal Murray (DEN) promedia 6.2 asistencias y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 5, 10, 10). Hoy juega de visita (15-12) contra LAC (5-23). En sus últimos 1 cruce(s) vs LAC promedió 5.0 asistencias (superó 5+ en 1/1). Lectura conservadora: al menos 5 asistencias (68% estimado por tendencia + H2H).",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 6.2",
+      "ai_context": {
+        "next_opponent": "LAC",
+        "is_home": false,
+        "team_record": "15-12",
+        "opp_record": "5-23",
+        "h2h_count": 1,
+        "h2h_avg": 5.0,
+        "suggested_line": 5,
         "model_prob": 68
       }
     },
@@ -4305,13 +4617,13 @@
           "hit": true
         }
       ],
-      "description": "James Harden (LAC) promedia 20.4 puntos y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 17, 22, 13). Hoy juega en casa (5-22) contra DEN (14-12). Lectura conservadora: al menos 19 puntos (65% estimado por tendencia + H2H).",
+      "description": "James Harden (LAC) promedia 20.4 puntos y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 17, 22, 13). Hoy juega en casa (5-23) contra DEN (15-12). Lectura conservadora: al menos 19 puntos (65% estimado por tendencia + H2H).",
       "reason": "Lleva 1 partido(s) bajo su promedio de 20.4",
       "ai_context": {
         "next_opponent": "DEN",
         "is_home": true,
-        "team_record": "5-22",
-        "opp_record": "14-12",
+        "team_record": "5-23",
+        "opp_record": "15-12",
         "h2h_count": 0,
         "h2h_avg": null,
         "suggested_line": 19,
@@ -4357,13 +4669,13 @@
           "hit": true
         }
       ],
-      "description": "James Harden (LAC) promedia 7.6 asistencias y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 7, 8, 7). Hoy juega en casa (5-22) contra DEN (14-12). Lectura conservadora: al menos 7 asistencias (65% estimado por tendencia + H2H).",
+      "description": "James Harden (LAC) promedia 7.6 asistencias y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 7, 8, 7). Hoy juega en casa (5-23) contra DEN (15-12). Lectura conservadora: al menos 7 asistencias (65% estimado por tendencia + H2H).",
       "reason": "Lleva 1 partido(s) bajo su promedio de 7.6",
       "ai_context": {
         "next_opponent": "DEN",
         "is_home": true,
-        "team_record": "5-22",
-        "opp_record": "14-12",
+        "team_record": "5-23",
+        "opp_record": "15-12",
         "h2h_count": 0,
         "h2h_avg": null,
         "suggested_line": 7,
@@ -4373,52 +4685,104 @@
     {
       "player": "Ivica Zubac",
       "team": "LAC",
-      "category": "Asistencias",
-      "avg": 1.8,
+      "category": "Puntos",
+      "avg": 15.0,
       "streak": 1,
       "probability": 65,
       "last_games": [
         {
+          "date": "2026-12-22",
+          "matchup": "LAL",
+          "value": 8,
+          "hit": false
+        },
+        {
           "date": "2026-12-21",
           "matchup": "LAC",
-          "value": 1,
-          "hit": false
+          "value": 16,
+          "hit": true
         },
         {
           "date": "2026-12-18",
           "matchup": "POR",
-          "value": 2,
+          "value": 16,
           "hit": true
         },
         {
           "date": "2026-12-17",
           "matchup": "GSW",
-          "value": 2,
-          "hit": true
+          "value": 7,
+          "hit": false
         },
         {
           "date": "2026-12-13",
           "matchup": "DET",
-          "value": 3,
+          "value": 28,
           "hit": true
-        },
-        {
-          "date": "2026-12-11",
-          "matchup": "WAS",
-          "value": 1,
-          "hit": false
         }
       ],
-      "description": "Ivica Zubac (LAC) promedia 1.8 asistencias y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 1, 2, 2). Hoy juega en casa (5-22) contra DEN (14-12). Lectura conservadora: al menos 1 asistencias (65% estimado por tendencia + H2H).",
-      "reason": "Lleva 1 partido(s) bajo su promedio de 1.8",
+      "description": "Ivica Zubac (LAC) promedia 15.0 puntos y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 8, 16, 16). Hoy juega en casa (5-23) contra DEN (15-12). Lectura conservadora: al menos 14 puntos (65% estimado por tendencia + H2H).",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 15.0",
       "ai_context": {
         "next_opponent": "DEN",
         "is_home": true,
-        "team_record": "5-22",
-        "opp_record": "14-12",
+        "team_record": "5-23",
+        "opp_record": "15-12",
         "h2h_count": 0,
         "h2h_avg": null,
-        "suggested_line": 1,
+        "suggested_line": 14,
+        "model_prob": 65
+      }
+    },
+    {
+      "player": "Ivica Zubac",
+      "team": "LAC",
+      "category": "Rebotes",
+      "avg": 11.2,
+      "streak": 1,
+      "probability": 65,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "LAL",
+          "value": 9,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "LAC",
+          "value": 13,
+          "hit": true
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "POR",
+          "value": 10,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "GSW",
+          "value": 8,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "DET",
+          "value": 16,
+          "hit": true
+        }
+      ],
+      "description": "Ivica Zubac (LAC) promedia 11.2 rebotes y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 9, 13, 10). Hoy juega en casa (5-23) contra DEN (15-12). Lectura conservadora: al menos 10 rebotes (65% estimado por tendencia + H2H).",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 11.2",
+      "ai_context": {
+        "next_opponent": "DEN",
+        "is_home": true,
+        "team_record": "5-23",
+        "opp_record": "15-12",
+        "h2h_count": 0,
+        "h2h_avg": null,
+        "suggested_line": 10,
         "model_prob": 65
       }
     },
@@ -5411,214 +5775,6 @@
       }
     },
     {
-      "player": "Nikola Jokic",
-      "team": "DEN",
-      "category": "Puntos",
-      "avg": 22.8,
-      "streak": 1,
-      "probability": 62,
-      "last_games": [
-        {
-          "date": "2026-12-20",
-          "matchup": "LAL",
-          "value": 18,
-          "hit": false
-        },
-        {
-          "date": "2026-12-18",
-          "matchup": "ATL",
-          "value": 29,
-          "hit": true
-        },
-        {
-          "date": "2026-12-16",
-          "matchup": "POR",
-          "value": 30,
-          "hit": true
-        },
-        {
-          "date": "2026-12-13",
-          "matchup": "UTA",
-          "value": 19,
-          "hit": false
-        },
-        {
-          "date": "2026-12-11",
-          "matchup": "GSW",
-          "value": 18,
-          "hit": false
-        }
-      ],
-      "description": "Nikola Jokic (DEN) promedia 22.8 puntos y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 18, 29, 30). Hoy juega de visita (14-12) contra LAC (5-22). Lectura conservadora: al menos 22 puntos (62% estimado por tendencia + H2H).",
-      "reason": "Lleva 1 partido(s) bajo su promedio de 22.8",
-      "ai_context": {
-        "next_opponent": "LAC",
-        "is_home": false,
-        "team_record": "14-12",
-        "opp_record": "5-22",
-        "h2h_count": 0,
-        "h2h_avg": null,
-        "suggested_line": 22,
-        "model_prob": 62
-      }
-    },
-    {
-      "player": "Nikola Jokic",
-      "team": "DEN",
-      "category": "Rebotes",
-      "avg": 5.8,
-      "streak": 1,
-      "probability": 62,
-      "last_games": [
-        {
-          "date": "2026-12-20",
-          "matchup": "LAL",
-          "value": 4,
-          "hit": false
-        },
-        {
-          "date": "2026-12-18",
-          "matchup": "ATL",
-          "value": 11,
-          "hit": true
-        },
-        {
-          "date": "2026-12-16",
-          "matchup": "POR",
-          "value": 5,
-          "hit": false
-        },
-        {
-          "date": "2026-12-13",
-          "matchup": "UTA",
-          "value": 5,
-          "hit": false
-        },
-        {
-          "date": "2026-12-11",
-          "matchup": "GSW",
-          "value": 4,
-          "hit": false
-        }
-      ],
-      "description": "Nikola Jokic (DEN) promedia 5.8 rebotes y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 4, 11, 5). Hoy juega de visita (14-12) contra LAC (5-22). Lectura conservadora: al menos 5 rebotes (62% estimado por tendencia + H2H).",
-      "reason": "Lleva 1 partido(s) bajo su promedio de 5.8",
-      "ai_context": {
-        "next_opponent": "LAC",
-        "is_home": false,
-        "team_record": "14-12",
-        "opp_record": "5-22",
-        "h2h_count": 0,
-        "h2h_avg": null,
-        "suggested_line": 5,
-        "model_prob": 62
-      }
-    },
-    {
-      "player": "Nikola Jokic",
-      "team": "DEN",
-      "category": "Asistencias",
-      "avg": 7.8,
-      "streak": 1,
-      "probability": 62,
-      "last_games": [
-        {
-          "date": "2026-12-20",
-          "matchup": "LAL",
-          "value": 7,
-          "hit": false
-        },
-        {
-          "date": "2026-12-18",
-          "matchup": "ATL",
-          "value": 9,
-          "hit": true
-        },
-        {
-          "date": "2026-12-16",
-          "matchup": "POR",
-          "value": 6,
-          "hit": false
-        },
-        {
-          "date": "2026-12-13",
-          "matchup": "UTA",
-          "value": 10,
-          "hit": true
-        },
-        {
-          "date": "2026-12-11",
-          "matchup": "GSW",
-          "value": 7,
-          "hit": false
-        }
-      ],
-      "description": "Nikola Jokic (DEN) promedia 7.8 asistencias y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 7, 9, 6). Hoy juega de visita (14-12) contra LAC (5-22). Lectura conservadora: al menos 7 asistencias (62% estimado por tendencia + H2H).",
-      "reason": "Lleva 1 partido(s) bajo su promedio de 7.8",
-      "ai_context": {
-        "next_opponent": "LAC",
-        "is_home": false,
-        "team_record": "14-12",
-        "opp_record": "5-22",
-        "h2h_count": 0,
-        "h2h_avg": null,
-        "suggested_line": 7,
-        "model_prob": 62
-      }
-    },
-    {
-      "player": "Nikola Jokic",
-      "team": "DEN",
-      "category": "Triples",
-      "avg": 1.2,
-      "streak": 1,
-      "probability": 62,
-      "last_games": [
-        {
-          "date": "2026-12-20",
-          "matchup": "LAL",
-          "value": 1,
-          "hit": false
-        },
-        {
-          "date": "2026-12-18",
-          "matchup": "ATL",
-          "value": 2,
-          "hit": true
-        },
-        {
-          "date": "2026-12-16",
-          "matchup": "POR",
-          "value": 1,
-          "hit": false
-        },
-        {
-          "date": "2026-12-13",
-          "matchup": "UTA",
-          "value": 0,
-          "hit": false
-        },
-        {
-          "date": "2026-12-11",
-          "matchup": "GSW",
-          "value": 2,
-          "hit": true
-        }
-      ],
-      "description": "Nikola Jokic (DEN) promedia 1.2 triples y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 1, 2, 1). Hoy juega de visita (14-12) contra LAC (5-22). Lectura conservadora: al menos 1 triples (62% estimado por tendencia + H2H).",
-      "reason": "Lleva 1 partido(s) bajo su promedio de 1.2",
-      "ai_context": {
-        "next_opponent": "LAC",
-        "is_home": false,
-        "team_record": "14-12",
-        "opp_record": "5-22",
-        "h2h_count": 0,
-        "h2h_avg": null,
-        "suggested_line": 1,
-        "model_prob": 62
-      }
-    },
-    {
       "player": "Shaedon Sharpe",
       "team": "POR",
       "category": "Puntos",
@@ -6399,6 +6555,58 @@
       }
     },
     {
+      "player": "Luka Doncic",
+      "team": "LAL",
+      "category": "Rebotes",
+      "avg": 8.0,
+      "streak": 1,
+      "probability": 61,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "IND",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MIN",
+          "value": 8,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MIN",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-07",
+          "matchup": "OKC",
+          "value": 10,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "NOP",
+          "value": 12,
+          "hit": true
+        }
+      ],
+      "description": "Luka Doncic (LAL) promedia 8.0 rebotes y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 6, 8, 4). Hoy juega en casa (23-6) contra IND (12-17). En sus últimos 1 cruce(s) vs IND promedió 6.0 rebotes (superó 7+ en 0/1). Lectura conservadora: al menos 7 rebotes (61% estimado por tendencia + H2H).",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 8.0",
+      "ai_context": {
+        "next_opponent": "IND",
+        "is_home": true,
+        "team_record": "23-6",
+        "opp_record": "12-17",
+        "h2h_count": 1,
+        "h2h_avg": 6.0,
+        "suggested_line": 7,
+        "model_prob": 61
+      }
+    },
+    {
       "player": "Zion Williamson",
       "team": "NOP",
       "category": "Asistencias",
@@ -6551,6 +6759,110 @@
         "h2h_count": 1,
         "h2h_avg": 18.0,
         "suggested_line": 21,
+        "model_prob": 58
+      }
+    },
+    {
+      "player": "Jamal Murray",
+      "team": "DEN",
+      "category": "Puntos",
+      "avg": 25.6,
+      "streak": 1,
+      "probability": 58,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "LAC",
+          "value": 15,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "LAL",
+          "value": 29,
+          "hit": true
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "ATL",
+          "value": 33,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "POR",
+          "value": 20,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "UTA",
+          "value": 31,
+          "hit": true
+        }
+      ],
+      "description": "Jamal Murray (DEN) promedia 25.6 puntos y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 15, 29, 33). Hoy juega de visita (15-12) contra LAC (5-23). En sus últimos 1 cruce(s) vs LAC promedió 15.0 puntos (superó 25+ en 0/1). Lectura conservadora: al menos 25 puntos (58% estimado por tendencia + H2H).",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 25.6",
+      "ai_context": {
+        "next_opponent": "LAC",
+        "is_home": false,
+        "team_record": "15-12",
+        "opp_record": "5-23",
+        "h2h_count": 1,
+        "h2h_avg": 15.0,
+        "suggested_line": 25,
+        "model_prob": 58
+      }
+    },
+    {
+      "player": "Jamal Murray",
+      "team": "DEN",
+      "category": "Triples",
+      "avg": 3.0,
+      "streak": 1,
+      "probability": 58,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "LAC",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "LAL",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "ATL",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "POR",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "UTA",
+          "value": 5,
+          "hit": true
+        }
+      ],
+      "description": "Jamal Murray (DEN) promedia 3.0 triples y llega con 1 juego(s) seguidos bajo su promedio (últimos 3: 1, 3, 4). Hoy juega de visita (15-12) contra LAC (5-23). En sus últimos 1 cruce(s) vs LAC promedió 1.0 triples (superó 3+ en 0/1). Lectura conservadora: al menos 3 triples (58% estimado por tendencia + H2H).",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 3.0",
+      "ai_context": {
+        "next_opponent": "LAC",
+        "is_home": false,
+        "team_record": "15-12",
+        "opp_record": "5-23",
+        "h2h_count": 1,
+        "h2h_avg": 1.0,
+        "suggested_line": 3,
         "model_prob": 58
       }
     },
