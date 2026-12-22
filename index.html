@@ -209,9 +209,10 @@
     fetch('./data.json?v=' + Date.now())
       .then(function(r) { return r.json(); })
       .then(function(data) {
-        ALL = data.alerts || [];
-        document.getElementById('meta').textContent =
-          'Actualizado: ' + (data.updated_at || '-') + ' · Alertas: ' + ALL.length;
+        ALL = data.alertas || data.alerts || [];
+document.getElementById('meta').textContent =
+  'Actualizado: ' + (data.actualizado_en || data.updated_at || '-') + ' · Alertas: ' + ALL.length;
+
         render();
       })
       .catch(function() {
