@@ -1,5 +1,5424 @@
 {
-  "updated_at": "2026-12-22 01:03 UTC",
-  "total_alerts": 0,
-  "alerts": []
+  "updated_at": "2026-12-22 03:51 UTC",
+  "total_alerts": 129,
+  "alerts": [
+    {
+      "player": "Jayson Tatum",
+      "team": "BOS",
+      "category": "Rebotes",
+      "avg": 9.2,
+      "streak": 4,
+      "probability": 84,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "DET",
+          "value": 9,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "UTAH",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "WSH",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "BKN",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-12",
+          "matchup": "SA",
+          "value": 18,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: DET (2026-12-21): 9, UTAH (2026-12-19): 6, WSH (2026-12-17): 7, BKN (2026-12-13): 6.",
+      "reason": "Lleva 4 partido(s) bajo su promedio de 9.2"
+    },
+    {
+      "player": "Jaylen Brown",
+      "team": "BOS",
+      "category": "Rebotes",
+      "avg": 4.4,
+      "streak": 4,
+      "probability": 84,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHA",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "DAL",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-11-25",
+          "matchup": "MIA",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-11-24",
+          "matchup": "POR",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-11-17",
+          "matchup": "BKN",
+          "value": 13,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: CHA (2026-12-22): 3, DAL (2026-12-18): 3, MIA (2026-11-25): 1, POR (2026-11-24): 2.",
+      "reason": "Lleva 4 partido(s) bajo su promedio de 4.4"
+    },
+    {
+      "player": "Scottie Barnes",
+      "team": "TOR",
+      "category": "Puntos",
+      "avg": 29.8,
+      "streak": 4,
+      "probability": 84,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "SA",
+          "value": 15,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHA",
+          "value": 29,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "OKC",
+          "value": 24,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "MIL",
+          "value": 27,
+          "hit": false
+        },
+        {
+          "date": "2026-12-08",
+          "matchup": "CHA",
+          "value": 54,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: SA (2026-12-17): 15, CHA (2026-12-15): 29, OKC (2026-12-13): 24, MIL (2026-12-11): 27.",
+      "reason": "Lleva 4 partido(s) bajo su promedio de 29.8"
+    },
+    {
+      "player": "Alex Sarr",
+      "team": "WAS",
+      "category": "Asistencias",
+      "avg": 2.2,
+      "streak": 4,
+      "probability": 84,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "BKN",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "NY",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "BOS",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "BOS",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "CHA",
+          "value": 4,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: BKN (2026-12-20): 2, NY (2026-12-19): 2, BOS (2026-12-17): 1, BOS (2026-12-15): 2.",
+      "reason": "Lleva 4 partido(s) bajo su promedio de 2.2"
+    },
+    {
+      "player": "Kevin Durant",
+      "team": "PHX",
+      "category": "Asistencias",
+      "avg": 3.4,
+      "streak": 4,
+      "probability": 84,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "TOR",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MEM",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MIL",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "NY",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "CHI",
+          "value": 6,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: TOR (2026-12-20): 2, MEM (2026-12-19): 3, MIL (2026-12-17): 3, NY (2026-12-15): 3.",
+      "reason": "Lleva 4 partido(s) bajo su promedio de 3.4"
+    },
+    {
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "category": "Asistencias",
+      "avg": 3.2,
+      "streak": 4,
+      "probability": 84,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "NO",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHI",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "TOR",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "CLE",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-14",
+          "matchup": "LAC",
+          "value": 8,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: NO (2026-12-21): 1, CHI (2026-12-19): 3, TOR (2026-12-17): 3, CLE (2026-12-16): 1.",
+      "reason": "Lleva 4 partido(s) bajo su promedio de 3.2"
+    },
+    {
+      "player": "Jaylen Brown",
+      "team": "BOS",
+      "category": "Asistencias",
+      "avg": 2.6,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHA",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "DAL",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-11-25",
+          "matchup": "MIA",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-11-24",
+          "matchup": "POR",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-11-17",
+          "matchup": "BKN",
+          "value": 4,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: CHA (2026-12-22): 2, DAL (2026-12-18): 2, MIA (2026-11-25): 1.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 2.6"
+    },
+    {
+      "player": "Scottie Barnes",
+      "team": "TOR",
+      "category": "Asistencias",
+      "avg": 6.6,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "SA",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHA",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "OKC",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "MIL",
+          "value": 11,
+          "hit": true
+        },
+        {
+          "date": "2026-12-08",
+          "matchup": "CHA",
+          "value": 7,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: SA (2026-12-17): 3, CHA (2026-12-15): 6, OKC (2026-12-13): 6.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 6.6"
+    },
+    {
+      "player": "Damian Lillard",
+      "team": "MIL",
+      "category": "Rebotes",
+      "avg": 3.6,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-11-26",
+          "matchup": "SA",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-11-24",
+          "matchup": "PHI",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-11-22",
+          "matchup": "NY",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-11-20",
+          "matchup": "MIL",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-11-18",
+          "matchup": "MIN",
+          "value": 3,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: SA (2026-11-26): 3, PHI (2026-11-24): 3, NY (2026-11-22): 3.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 3.6"
+    },
+    {
+      "player": "Darius Garland",
+      "team": "CLE",
+      "category": "Puntos",
+      "avg": 18.8,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "IND",
+          "value": 18,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MIA",
+          "value": 16,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "CHA",
+          "value": 10,
+          "hit": false
+        },
+        {
+          "date": "2026-12-14",
+          "matchup": "SA",
+          "value": 28,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "HOU",
+          "value": 22,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: IND (2026-12-21): 18, MIA (2026-12-19): 16, CHA (2026-12-17): 10.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 18.8"
+    },
+    {
+      "player": "Coby White",
+      "team": "CHI",
+      "category": "Asistencias",
+      "avg": 4.8,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "PHI",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "POR",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "LAC",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "TOR",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "WSH",
+          "value": 8,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-22): 4, POR (2026-12-19): 4, LAC (2026-12-17): 2.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 4.8"
+    },
+    {
+      "player": "Cade Cunningham",
+      "team": "DET",
+      "category": "Puntos",
+      "avg": 28.0,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-11-22",
+          "matchup": "ATL",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-11-21",
+          "matchup": "TOR",
+          "value": 23,
+          "hit": false
+        },
+        {
+          "date": "2026-11-18",
+          "matchup": "SA",
+          "value": 27,
+          "hit": false
+        },
+        {
+          "date": "2026-11-15",
+          "matchup": "MIA",
+          "value": 33,
+          "hit": true
+        },
+        {
+          "date": "2026-11-13",
+          "matchup": "WSH",
+          "value": 52,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: ATL (2026-11-22): 5, TOR (2026-11-21): 23, SA (2026-11-18): 27.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 28.0"
+    },
+    {
+      "player": "Tyler Herro",
+      "team": "MIA",
+      "category": "Rebotes",
+      "avg": 2.8,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "HOU",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "DAL",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-12",
+          "matchup": "MEM",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "TOR",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-06",
+          "matchup": "UTAH",
+          "value": 4,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: HOU (2026-12-17): 2, DAL (2026-12-15): 2, MEM (2026-12-12): 1.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 2.8"
+    },
+    {
+      "player": "Tyler Herro",
+      "team": "MIA",
+      "category": "Triples",
+      "avg": 3.4,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "HOU",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "DAL",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-12",
+          "matchup": "MEM",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "TOR",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-06",
+          "matchup": "UTAH",
+          "value": 4,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: HOU (2026-12-17): 3, DAL (2026-12-15): 2, MEM (2026-12-12): 3.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 3.4"
+    },
+    {
+      "player": "Brandon Miller",
+      "team": "CHA",
+      "category": "Rebotes",
+      "avg": 5.8,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "PHI",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "POR",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "OKC",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "LAC",
+          "value": 13,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "TOR",
+          "value": 4,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-22): 5, POR (2026-12-19): 2, OKC (2026-12-19): 5.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 5.8"
+    },
+    {
+      "player": "Brandon Miller",
+      "team": "CHA",
+      "category": "Asistencias",
+      "avg": 4.2,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "PHI",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "POR",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "OKC",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "LAC",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "TOR",
+          "value": 4,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-22): 3, POR (2026-12-19): 4, OKC (2026-12-19): 4.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 4.2"
+    },
+    {
+      "player": "Anfernee Simons",
+      "team": "POR",
+      "category": "Rebotes",
+      "avg": 1.4,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "DAL",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "ORL",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ORL",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "DET",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: CHA (2026-12-22): 0, DAL (2026-12-18): 1, ORL (2026-12-15): 1.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 1.4"
+    },
+    {
+      "player": "Brandin Podziemski",
+      "team": "GSW",
+      "category": "Asistencias",
+      "avg": 4.4,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "MIL",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "TOR",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "IND",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "MEM",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "CLE",
+          "value": 6,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MIL (2026-12-21): 3, TOR (2026-12-19): 4, IND (2026-12-17): 4.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 4.4"
+    },
+    {
+      "player": "Kevin Durant",
+      "team": "PHX",
+      "category": "Puntos",
+      "avg": 22.2,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "TOR",
+          "value": 21,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MEM",
+          "value": 16,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MIL",
+          "value": 21,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "NY",
+          "value": 27,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "CHI",
+          "value": 26,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: TOR (2026-12-20): 21, MEM (2026-12-19): 16, MIL (2026-12-17): 21.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 22.2"
+    },
+    {
+      "player": "Kevin Durant",
+      "team": "PHX",
+      "category": "Rebotes",
+      "avg": 3.0,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "TOR",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MEM",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MIL",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "NY",
+          "value": 9,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "CHI",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: TOR (2026-12-20): 1, MEM (2026-12-19): 1, MIL (2026-12-17): 1.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 3.0"
+    },
+    {
+      "player": "Ivica Zubac",
+      "team": "LAC",
+      "category": "Puntos",
+      "avg": 16.2,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "LAC",
+          "value": 16,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "POR",
+          "value": 16,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "GS",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "DET",
+          "value": 28,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "WSH",
+          "value": 14,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: LAC (2026-12-21): 16, POR (2026-12-18): 16, GS (2026-12-17): 7.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 16.2"
+    },
+    {
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "category": "Puntos",
+      "avg": 33.2,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "NO",
+          "value": 27,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHI",
+          "value": 28,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "TOR",
+          "value": 26,
+          "hit": false
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "CLE",
+          "value": 39,
+          "hit": true
+        },
+        {
+          "date": "2026-12-14",
+          "matchup": "LAC",
+          "value": 46,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: NO (2026-12-21): 27, CHI (2026-12-19): 28, TOR (2026-12-17): 26.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 33.2"
+    },
+    {
+      "player": "Alperen Sengun",
+      "team": "HOU",
+      "category": "Asistencias",
+      "avg": 8.2,
+      "streak": 3,
+      "probability": 81,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "TOR",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MEM",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MIL",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "CHI",
+          "value": 11,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "LAC",
+          "value": 11,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: TOR (2026-12-20): 7, MEM (2026-12-19): 7, MIL (2026-12-17): 5.",
+      "reason": "Lleva 3 partido(s) bajo su promedio de 8.2"
+    },
+    {
+      "player": "Jalen Brunson",
+      "team": "NYK",
+      "category": "Rebotes",
+      "avg": 1.8,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-19",
+          "matchup": "WSH",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "NO",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "HOU",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "MIA",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "CHA",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: WSH (2026-12-19): 1, NO (2026-12-17): 1.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 1.8"
+    },
+    {
+      "player": "Tyrese Maxey",
+      "team": "PHI",
+      "category": "Rebotes",
+      "avg": 2.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHA",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "DAL",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "ORL",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ORL",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "DET",
+          "value": 4,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: CHA (2026-12-22): 1, DAL (2026-12-18): 2.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 2.2"
+    },
+    {
+      "player": "Joel Embiid",
+      "team": "PHI",
+      "category": "Asistencias",
+      "avg": 4.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-18",
+          "matchup": "DAL",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "ORL",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ORL",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "DET",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "ATL",
+          "value": 9,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: DAL (2026-12-18): 1, ORL (2026-12-15): 4.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 4.2"
+    },
+    {
+      "player": "Scottie Barnes",
+      "team": "TOR",
+      "category": "Rebotes",
+      "avg": 7.4,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "SA",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHA",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "OKC",
+          "value": 14,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "MIL",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-08",
+          "matchup": "CHA",
+          "value": 7,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: SA (2026-12-17): 4, CHA (2026-12-15): 6.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 7.4"
+    },
+    {
+      "player": "RJ Barrett",
+      "team": "TOR",
+      "category": "Triples",
+      "avg": 1.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "HOU",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "GS",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "SA",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "OKC",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "MIL",
+          "value": 2,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: HOU (2026-12-20): 0, GS (2026-12-19): 0.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 1.2"
+    },
+    {
+      "player": "Giannis Antetokounmpo",
+      "team": "MIL",
+      "category": "Rebotes",
+      "avg": 13.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHI",
+          "value": 9,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "SAC",
+          "value": 10,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "LAC",
+          "value": 14,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MEM",
+          "value": 20,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHI",
+          "value": 13,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CHI (2026-12-22): 9, SAC (2026-12-20): 10.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 13.2"
+    },
+    {
+      "player": "Tyrese Haliburton",
+      "team": "IND",
+      "category": "Puntos",
+      "avg": 18.8,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "GS",
+          "value": 13,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "WSH",
+          "value": 14,
+          "hit": false
+        },
+        {
+          "date": "2026-12-08",
+          "matchup": "MIA",
+          "value": 33,
+          "hit": true
+        },
+        {
+          "date": "2026-12-02",
+          "matchup": "CLE",
+          "value": 12,
+          "hit": false
+        },
+        {
+          "date": "2026-10-27",
+          "matchup": "MIL",
+          "value": 22,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: GS (2026-12-17): 13, WSH (2026-12-11): 14.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 18.8"
+    },
+    {
+      "player": "Tyrese Haliburton",
+      "team": "IND",
+      "category": "Rebotes",
+      "avg": 3.0,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "GS",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "WSH",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-08",
+          "matchup": "MIA",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-02",
+          "matchup": "CLE",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-10-27",
+          "matchup": "MIL",
+          "value": 6,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: GS (2026-12-17): 2, WSH (2026-12-11): 2.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 3.0"
+    },
+    {
+      "player": "Tyrese Haliburton",
+      "team": "IND",
+      "category": "Triples",
+      "avg": 3.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "GS",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "WSH",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-08",
+          "matchup": "MIA",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-02",
+          "matchup": "CLE",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-10-27",
+          "matchup": "MIL",
+          "value": 4,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: GS (2026-12-17): 2, WSH (2026-12-11): 2.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 3.2"
+    },
+    {
+      "player": "Coby White",
+      "team": "CHI",
+      "category": "Rebotes",
+      "avg": 2.0,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "PHI",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "POR",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "LAC",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "TOR",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "WSH",
+          "value": 2,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-22): 0, POR (2026-12-19): 1.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 2.0"
+    },
+    {
+      "player": "Franz Wagner",
+      "team": "ORL",
+      "category": "Puntos",
+      "avg": 26.6,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-13",
+          "matchup": "PHI",
+          "value": 18,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "CHI",
+          "value": 21,
+          "hit": false
+        },
+        {
+          "date": "2026-12-06",
+          "matchup": "CLE",
+          "value": 37,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "DAL",
+          "value": 26,
+          "hit": false
+        },
+        {
+          "date": "2026-11-29",
+          "matchup": "DET",
+          "value": 31,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-13): 18, CHI (2026-12-11): 21.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 26.6"
+    },
+    {
+      "player": "Franz Wagner",
+      "team": "ORL",
+      "category": "Rebotes",
+      "avg": 6.6,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-13",
+          "matchup": "PHI",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "CHI",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-06",
+          "matchup": "CLE",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "DAL",
+          "value": 12,
+          "hit": true
+        },
+        {
+          "date": "2026-11-29",
+          "matchup": "DET",
+          "value": 6,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-13): 3, CHI (2026-12-11): 5.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 6.6"
+    },
+    {
+      "player": "Franz Wagner",
+      "team": "ORL",
+      "category": "Triples",
+      "avg": 0.8,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-13",
+          "matchup": "PHI",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "CHI",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-06",
+          "matchup": "CLE",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "DAL",
+          "value": 1,
+          "hit": true
+        },
+        {
+          "date": "2026-11-29",
+          "matchup": "DET",
+          "value": 1,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-13): 0, CHI (2026-12-11): 0.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 0.8"
+    },
+    {
+      "player": "Tyler Herro",
+      "team": "MIA",
+      "category": "Puntos",
+      "avg": 17.0,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "HOU",
+          "value": 15,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "DAL",
+          "value": 8,
+          "hit": false
+        },
+        {
+          "date": "2026-12-12",
+          "matchup": "MEM",
+          "value": 17,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "TOR",
+          "value": 25,
+          "hit": true
+        },
+        {
+          "date": "2026-12-06",
+          "matchup": "UTAH",
+          "value": 20,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: HOU (2026-12-17): 15, DAL (2026-12-15): 8.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 17.0"
+    },
+    {
+      "player": "Jalen Johnson",
+      "team": "ATL",
+      "category": "Puntos",
+      "avg": 19.0,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-13",
+          "matchup": "POR",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-09",
+          "matchup": "BOS",
+          "value": 14,
+          "hit": false
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "PHI",
+          "value": 23,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "IND",
+          "value": 26,
+          "hit": true
+        },
+        {
+          "date": "2026-12-02",
+          "matchup": "MIA",
+          "value": 29,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: POR (2026-12-13): 3, BOS (2026-12-09): 14.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 19.0"
+    },
+    {
+      "player": "Jalen Johnson",
+      "team": "ATL",
+      "category": "Asistencias",
+      "avg": 4.6,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-13",
+          "matchup": "POR",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-09",
+          "matchup": "BOS",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "PHI",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "IND",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-02",
+          "matchup": "MIA",
+          "value": 7,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: POR (2026-12-13): 2, BOS (2026-12-09): 4.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 4.6"
+    },
+    {
+      "player": "LaMelo Ball",
+      "team": "CHA",
+      "category": "Rebotes",
+      "avg": 4.6,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "PHX",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "LAL",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "LAL",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "UTAH",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-11-26",
+          "matchup": "OKC",
+          "value": 7,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: PHX (2026-12-22): 4, LAL (2026-12-19): 3.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 4.6"
+    },
+    {
+      "player": "LaMelo Ball",
+      "team": "CHA",
+      "category": "Asistencias",
+      "avg": 9.4,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "PHX",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "LAL",
+          "value": 8,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "LAL",
+          "value": 17,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "UTAH",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-11-26",
+          "matchup": "OKC",
+          "value": 8,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: PHX (2026-12-22): 7, LAL (2026-12-19): 8.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 9.4"
+    },
+    {
+      "player": "Julius Randle",
+      "team": "MIN",
+      "category": "Puntos",
+      "avg": 20.4,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "POR",
+          "value": 10,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "WSH",
+          "value": 15,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "ORL",
+          "value": 24,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "DAL",
+          "value": 28,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "DET",
+          "value": 25,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: POR (2026-12-22): 10, WSH (2026-12-20): 15.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 20.4"
+    },
+    {
+      "player": "Julius Randle",
+      "team": "MIN",
+      "category": "Triples",
+      "avg": 2.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "POR",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "WSH",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "ORL",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "DAL",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "DET",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: POR (2026-12-22): 1, WSH (2026-12-20): 2.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 2.2"
+    },
+    {
+      "player": "Anfernee Simons",
+      "team": "POR",
+      "category": "Puntos",
+      "avg": 6.0,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHA",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "DAL",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "ORL",
+          "value": 8,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ORL",
+          "value": 9,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "DET",
+          "value": 6,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: CHA (2026-12-22): 5, DAL (2026-12-18): 2.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 6.0"
+    },
+    {
+      "player": "Anfernee Simons",
+      "team": "POR",
+      "category": "Triples",
+      "avg": 1.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHA",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "DAL",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "ORL",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ORL",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "DET",
+          "value": 0,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CHA (2026-12-22): 1, DAL (2026-12-18): 0.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 1.2"
+    },
+    {
+      "player": "Shaedon Sharpe",
+      "team": "POR",
+      "category": "Asistencias",
+      "avg": 0.6,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-04-29",
+          "matchup": "SA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-04-26",
+          "matchup": "SA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-04-25",
+          "matchup": "SA",
+          "value": 1,
+          "hit": true
+        },
+        {
+          "date": "2026-04-22",
+          "matchup": "SA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-04-20",
+          "matchup": "SA",
+          "value": 2,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: SA (2026-04-29): 0, SA (2026-04-26): 0.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 0.6"
+    },
+    {
+      "player": "Brandin Podziemski",
+      "team": "GSW",
+      "category": "Puntos",
+      "avg": 16.6,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "MIL",
+          "value": 15,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "TOR",
+          "value": 14,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "IND",
+          "value": 26,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "MEM",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "CLE",
+          "value": 24,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MIL (2026-12-21): 15, TOR (2026-12-19): 14.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 16.6"
+    },
+    {
+      "player": "Devin Booker",
+      "team": "PHX",
+      "category": "Triples",
+      "avg": 3.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "MIN",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "MEM",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MIL",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "DET",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "ATL",
+          "value": 4,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MIN (2026-12-22): 3, MEM (2026-12-20): 1.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 3.2"
+    },
+    {
+      "player": "De'Aaron Fox",
+      "team": "SAC",
+      "category": "Puntos",
+      "avg": 14.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-12",
+          "matchup": "BOS",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-09",
+          "matchup": "MEM",
+          "value": 13,
+          "hit": false
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "DAL",
+          "value": 19,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "TOR",
+          "value": 19,
+          "hit": true
+        },
+        {
+          "date": "2026-12-01",
+          "matchup": "MIL",
+          "value": 17,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: BOS (2026-12-12): 3, MEM (2026-12-09): 13.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 14.2"
+    },
+    {
+      "player": "De'Aaron Fox",
+      "team": "SAC",
+      "category": "Rebotes",
+      "avg": 5.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-12",
+          "matchup": "BOS",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-09",
+          "matchup": "MEM",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "DAL",
+          "value": 10,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "TOR",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-01",
+          "matchup": "MIL",
+          "value": 4,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: BOS (2026-12-12): 5, MEM (2026-12-09): 4.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 5.2"
+    },
+    {
+      "player": "James Harden",
+      "team": "LAC",
+      "category": "Rebotes",
+      "avg": 4.4,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "NY",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "UTAH",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "DET",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "ORL",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "SA",
+          "value": 5,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: NY (2026-12-22): 2, UTAH (2026-12-20): 4.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 4.4"
+    },
+    {
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "category": "Rebotes",
+      "avg": 13.8,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "NO",
+          "value": 12,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHI",
+          "value": 13,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "TOR",
+          "value": 16,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "CLE",
+          "value": 12,
+          "hit": false
+        },
+        {
+          "date": "2026-12-14",
+          "matchup": "LAC",
+          "value": 16,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: NO (2026-12-21): 12, CHI (2026-12-19): 13.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 13.8"
+    },
+    {
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "category": "Asistencias",
+      "avg": 9.4,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "MIL",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "NO",
+          "value": 9,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHI",
+          "value": 10,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "TOR",
+          "value": 8,
+          "hit": false
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "CLE",
+          "value": 14,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MIL (2026-12-22): 6, NO (2026-12-21): 9.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 9.4"
+    },
+    {
+      "player": "Klay Thompson",
+      "team": "DAL",
+      "category": "Rebotes",
+      "avg": 2.4,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHI",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "SAC",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "LAC",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MEM",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHI",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: CHI (2026-12-22): 1, SAC (2026-12-20): 2.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 2.4"
+    },
+    {
+      "player": "Jalen Green",
+      "team": "HOU",
+      "category": "Puntos",
+      "avg": 18.6,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "MEM",
+          "value": 16,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "SA",
+          "value": 15,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "SAC",
+          "value": 23,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "NY",
+          "value": 18,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "LAL",
+          "value": 21,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MEM (2026-12-22): 16, SA (2026-12-21): 15.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 18.6"
+    },
+    {
+      "player": "Ja Morant",
+      "team": "MEM",
+      "category": "Rebotes",
+      "avg": 3.4,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "BKN",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHA",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "IND",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "DEN",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ATL",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: BKN (2026-12-22): 1, CHA (2026-12-19): 3.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 3.4"
+    },
+    {
+      "player": "Ja Morant",
+      "team": "MEM",
+      "category": "Asistencias",
+      "avg": 7.2,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "BKN",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHA",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "IND",
+          "value": 13,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "DEN",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ATL",
+          "value": 7,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: BKN (2026-12-22): 5, CHA (2026-12-19): 7.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 7.2"
+    },
+    {
+      "player": "Zion Williamson",
+      "team": "NOP",
+      "category": "Puntos",
+      "avg": 19.4,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "MEM",
+          "value": 8,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "SA",
+          "value": 17,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "SAC",
+          "value": 20,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "NY",
+          "value": 28,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "LAL",
+          "value": 24,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MEM (2026-12-22): 8, SA (2026-12-21): 17.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 19.4"
+    },
+    {
+      "player": "Zion Williamson",
+      "team": "NOP",
+      "category": "Rebotes",
+      "avg": 4.6,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "MEM",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "SA",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "SAC",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "NY",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "LAL",
+          "value": 5,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MEM (2026-12-22): 3, SA (2026-12-21): 4.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 4.6"
+    },
+    {
+      "player": "Trey Murphy III",
+      "team": "NOP",
+      "category": "Asistencias",
+      "avg": 2.4,
+      "streak": 2,
+      "probability": 72,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "WSH",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "ORL",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "DAL",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "BOS",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "BKN",
+          "value": 2,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: WSH (2026-12-20): 2, ORL (2026-12-19): 2.",
+      "reason": "Lleva 2 partido(s) bajo su promedio de 2.4"
+    },
+    {
+      "player": "Jayson Tatum",
+      "team": "BOS",
+      "category": "Asistencias",
+      "avg": 7.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "DET",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "UTAH",
+          "value": 11,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "WSH",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "BKN",
+          "value": 11,
+          "hit": true
+        },
+        {
+          "date": "2026-12-12",
+          "matchup": "SA",
+          "value": 7,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: DET (2026-12-21): 4.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 7.8"
+    },
+    {
+      "player": "Jalen Brunson",
+      "team": "NYK",
+      "category": "Asistencias",
+      "avg": 6.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-19",
+          "matchup": "WSH",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "NO",
+          "value": 12,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "HOU",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "MIA",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "CHA",
+          "value": 5,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: WSH (2026-12-19): 4.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 6.0"
+    },
+    {
+      "player": "Tyrese Maxey",
+      "team": "PHI",
+      "category": "Puntos",
+      "avg": 22.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHA",
+          "value": 18,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "DAL",
+          "value": 31,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "ORL",
+          "value": 15,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ORL",
+          "value": 29,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "DET",
+          "value": 19,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CHA (2026-12-22): 18.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 22.4"
+    },
+    {
+      "player": "Tyrese Maxey",
+      "team": "PHI",
+      "category": "Triples",
+      "avg": 1.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHA",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "DAL",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "ORL",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ORL",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "DET",
+          "value": 0,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CHA (2026-12-22): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.4"
+    },
+    {
+      "player": "Joel Embiid",
+      "team": "PHI",
+      "category": "Rebotes",
+      "avg": 7.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-18",
+          "matchup": "DAL",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "ORL",
+          "value": 9,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ORL",
+          "value": 11,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "DET",
+          "value": 8,
+          "hit": true
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "ATL",
+          "value": 7,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: DAL (2026-12-18): 3.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 7.6"
+    },
+    {
+      "player": "RJ Barrett",
+      "team": "TOR",
+      "category": "Puntos",
+      "avg": 17.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "HOU",
+          "value": 16,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "GS",
+          "value": 19,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "SA",
+          "value": 17,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "OKC",
+          "value": 16,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "MIL",
+          "value": 17,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: HOU (2026-12-20): 16.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 17.0"
+    },
+    {
+      "player": "Cam Thomas",
+      "team": "BKN",
+      "category": "Puntos",
+      "avg": 9.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "CLE",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "BOS",
+          "value": 19,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "CHI",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "MIN",
+          "value": 10,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "DEN",
+          "value": 7,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CLE (2026-12-20): 5.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 9.6"
+    },
+    {
+      "player": "Cam Thomas",
+      "team": "BKN",
+      "category": "Rebotes",
+      "avg": 2.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "CLE",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "BOS",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "CHI",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "MIN",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "DEN",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CLE (2026-12-20): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 2.0"
+    },
+    {
+      "player": "Cam Thomas",
+      "team": "BKN",
+      "category": "Asistencias",
+      "avg": 3.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "CLE",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "BOS",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "CHI",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "MIN",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "DEN",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CLE (2026-12-20): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 3.0"
+    },
+    {
+      "player": "Cam Thomas",
+      "team": "BKN",
+      "category": "Triples",
+      "avg": 1.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "CLE",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "BOS",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "CHI",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "MIN",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "DEN",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CLE (2026-12-20): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.4"
+    },
+    {
+      "player": "Giannis Antetokounmpo",
+      "team": "MIL",
+      "category": "Puntos",
+      "avg": 25.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHI",
+          "value": 24,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "SAC",
+          "value": 33,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "LAC",
+          "value": 30,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MEM",
+          "value": 12,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHI",
+          "value": 28,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: CHI (2026-12-22): 24.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 25.4"
+    },
+    {
+      "player": "Giannis Antetokounmpo",
+      "team": "MIL",
+      "category": "Asistencias",
+      "avg": 5.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHI",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "SAC",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "LAC",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MEM",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHI",
+          "value": 10,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: CHI (2026-12-22): 4.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 5.8"
+    },
+    {
+      "player": "Donovan Mitchell",
+      "team": "CLE",
+      "category": "Puntos",
+      "avg": 22.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "NY",
+          "value": 18,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "UTAH",
+          "value": 28,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "DET",
+          "value": 26,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "ORL",
+          "value": 18,
+          "hit": false
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "SA",
+          "value": 23,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: NY (2026-12-22): 18.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 22.6"
+    },
+    {
+      "player": "Donovan Mitchell",
+      "team": "CLE",
+      "category": "Triples",
+      "avg": 2.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "NY",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "UTAH",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "DET",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "ORL",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "SA",
+          "value": 2,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: NY (2026-12-22): 2.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 2.8"
+    },
+    {
+      "player": "Darius Garland",
+      "team": "CLE",
+      "category": "Triples",
+      "avg": 1.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "IND",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MIA",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "CHA",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-14",
+          "matchup": "SA",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "HOU",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: IND (2026-12-21): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.8"
+    },
+    {
+      "player": "Coby White",
+      "team": "CHI",
+      "category": "Puntos",
+      "avg": 21.2,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "PHI",
+          "value": 18,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "POR",
+          "value": 30,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "LAC",
+          "value": 21,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "TOR",
+          "value": 21,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "WSH",
+          "value": 16,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-22): 18.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 21.2"
+    },
+    {
+      "player": "Coby White",
+      "team": "CHI",
+      "category": "Triples",
+      "avg": 2.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "PHI",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "POR",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "LAC",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "TOR",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "WSH",
+          "value": 2,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-22): 2.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 2.8"
+    },
+    {
+      "player": "Cade Cunningham",
+      "team": "DET",
+      "category": "Rebotes",
+      "avg": 4.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-11-22",
+          "matchup": "ATL",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-11-21",
+          "matchup": "TOR",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-11-18",
+          "matchup": "SA",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-11-15",
+          "matchup": "MIA",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-11-13",
+          "matchup": "WSH",
+          "value": 5,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: ATL (2026-11-22): 4.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 4.8"
+    },
+    {
+      "player": "Cade Cunningham",
+      "team": "DET",
+      "category": "Triples",
+      "avg": 2.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-11-22",
+          "matchup": "ATL",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-11-21",
+          "matchup": "TOR",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-11-18",
+          "matchup": "SA",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-11-15",
+          "matchup": "MIA",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-11-13",
+          "matchup": "WSH",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: ATL (2026-11-22): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 2.0"
+    },
+    {
+      "player": "Paolo Banchero",
+      "team": "ORL",
+      "category": "Puntos",
+      "avg": 24.5,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-10-23",
+          "matchup": "MIN",
+          "value": 14,
+          "hit": false
+        },
+        {
+          "date": "2026-10-21",
+          "matchup": "ATL",
+          "value": 35,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 24.5,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 49,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MIN (2026-10-23): 14.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 24.5"
+    },
+    {
+      "player": "Paolo Banchero",
+      "team": "ORL",
+      "category": "Rebotes",
+      "avg": 6.5,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-10-23",
+          "matchup": "MIN",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-10-21",
+          "matchup": "ATL",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 6.5,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 13,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MIN (2026-10-23): 6.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 6.5"
+    },
+    {
+      "player": "Paolo Banchero",
+      "team": "ORL",
+      "category": "Asistencias",
+      "avg": 7.5,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-10-23",
+          "matchup": "MIN",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-10-21",
+          "matchup": "ATL",
+          "value": 10,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 7.5,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 15,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MIN (2026-10-23): 5.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 7.5"
+    },
+    {
+      "player": "Paolo Banchero",
+      "team": "ORL",
+      "category": "Triples",
+      "avg": 1.5,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-10-23",
+          "matchup": "MIN",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-10-21",
+          "matchup": "ATL",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 1.5,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MIN (2026-10-23): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.5"
+    },
+    {
+      "player": "Franz Wagner",
+      "team": "ORL",
+      "category": "Asistencias",
+      "avg": 6.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-13",
+          "matchup": "PHI",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "CHI",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-06",
+          "matchup": "CLE",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "DAL",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-11-29",
+          "matchup": "DET",
+          "value": 7,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-13): 6.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 6.6"
+    },
+    {
+      "player": "Bam Adebayo",
+      "team": "MIA",
+      "category": "Puntos",
+      "avg": 26.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHI",
+          "value": 24,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "SAC",
+          "value": 30,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "LAC",
+          "value": 18,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MEM",
+          "value": 30,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHI",
+          "value": 30,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: CHI (2026-12-22): 24.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 26.4"
+    },
+    {
+      "player": "Bam Adebayo",
+      "team": "MIA",
+      "category": "Rebotes",
+      "avg": 9.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHI",
+          "value": 8,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "SAC",
+          "value": 15,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "LAC",
+          "value": 10,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MEM",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHI",
+          "value": 7,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CHI (2026-12-22): 8.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 9.0"
+    },
+    {
+      "player": "Bam Adebayo",
+      "team": "MIA",
+      "category": "Asistencias",
+      "avg": 1.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHI",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "SAC",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "LAC",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MEM",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHI",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CHI (2026-12-22): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.6"
+    },
+    {
+      "player": "Bam Adebayo",
+      "team": "MIA",
+      "category": "Triples",
+      "avg": 1.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "CHI",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "SAC",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "LAC",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "MEM",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "CHI",
+          "value": 2,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: CHI (2026-12-22): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.6"
+    },
+    {
+      "player": "Tyler Herro",
+      "team": "MIA",
+      "category": "Asistencias",
+      "avg": 4.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "HOU",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "DAL",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-12",
+          "matchup": "MEM",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "TOR",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-06",
+          "matchup": "UTAH",
+          "value": 3,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: HOU (2026-12-17): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 4.0"
+    },
+    {
+      "player": "Jalen Johnson",
+      "team": "ATL",
+      "category": "Rebotes",
+      "avg": 6.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-13",
+          "matchup": "POR",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-09",
+          "matchup": "BOS",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "PHI",
+          "value": 9,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "IND",
+          "value": 8,
+          "hit": true
+        },
+        {
+          "date": "2026-12-02",
+          "matchup": "MIA",
+          "value": 9,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: POR (2026-12-13): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 6.8"
+    },
+    {
+      "player": "Jalen Johnson",
+      "team": "ATL",
+      "category": "Triples",
+      "avg": 0.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-13",
+          "matchup": "POR",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-09",
+          "matchup": "BOS",
+          "value": 1,
+          "hit": true
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "PHI",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "IND",
+          "value": 1,
+          "hit": true
+        },
+        {
+          "date": "2026-12-02",
+          "matchup": "MIA",
+          "value": 2,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: POR (2026-12-13): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 0.8"
+    },
+    {
+      "player": "Brandon Miller",
+      "team": "CHA",
+      "category": "Puntos",
+      "avg": 17.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "PHI",
+          "value": 14,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "POR",
+          "value": 18,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "OKC",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "LAC",
+          "value": 23,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "TOR",
+          "value": 23,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: PHI (2026-12-22): 14.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 17.0"
+    },
+    {
+      "player": "Alex Sarr",
+      "team": "WAS",
+      "category": "Puntos",
+      "avg": 12.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "BKN",
+          "value": 11,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "NY",
+          "value": 18,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "BOS",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "BOS",
+          "value": 17,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "CHA",
+          "value": 13,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: BKN (2026-12-20): 11.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 12.8"
+    },
+    {
+      "player": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "category": "Triples",
+      "avg": 1.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "ATL",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHA",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "SAC",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "TOR",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "PHX",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: ATL (2026-12-21): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.4"
+    },
+    {
+      "player": "Jalen Williams",
+      "team": "OKC",
+      "category": "Puntos",
+      "avg": 10.9,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-10-25",
+          "matchup": "LAC",
+          "value": 8,
+          "hit": false
+        },
+        {
+          "date": "2026-10-23",
+          "matchup": "DEN",
+          "value": 21,
+          "hit": true
+        },
+        {
+          "date": "2026-10-21",
+          "matchup": "SA",
+          "value": 12,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 13.7,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: LAC (2026-10-25): 8.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 10.9"
+    },
+    {
+      "player": "Jalen Williams",
+      "team": "OKC",
+      "category": "Rebotes",
+      "avg": 3.7,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-10-25",
+          "matchup": "LAC",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-10-23",
+          "matchup": "DEN",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-10-21",
+          "matchup": "SA",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 4.7,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: LAC (2026-10-25): 2.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 3.7"
+    },
+    {
+      "player": "Jalen Williams",
+      "team": "OKC",
+      "category": "Triples",
+      "avg": 0.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-10-25",
+          "matchup": "LAC",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-10-23",
+          "matchup": "DEN",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-10-21",
+          "matchup": "SA",
+          "value": 1,
+          "hit": true
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "",
+          "matchup": "NBA",
+          "value": 1,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: LAC (2026-10-25): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 0.8"
+    },
+    {
+      "player": "Nikola Jokic",
+      "team": "DEN",
+      "category": "Puntos",
+      "avg": 22.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "LAL",
+          "value": 18,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "ATL",
+          "value": 29,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "POR",
+          "value": 30,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "UTAH",
+          "value": 19,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "GS",
+          "value": 18,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: LAL (2026-12-20): 18.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 22.8"
+    },
+    {
+      "player": "Nikola Jokic",
+      "team": "DEN",
+      "category": "Rebotes",
+      "avg": 5.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "LAL",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "ATL",
+          "value": 11,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "POR",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "UTAH",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "GS",
+          "value": 4,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: LAL (2026-12-20): 4.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 5.8"
+    },
+    {
+      "player": "Nikola Jokic",
+      "team": "DEN",
+      "category": "Asistencias",
+      "avg": 7.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "LAL",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "ATL",
+          "value": 9,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "POR",
+          "value": 6,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "UTAH",
+          "value": 10,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "GS",
+          "value": 7,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: LAL (2026-12-20): 7.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 7.8"
+    },
+    {
+      "player": "Nikola Jokic",
+      "team": "DEN",
+      "category": "Triples",
+      "avg": 1.2,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "LAL",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "ATL",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "POR",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "UTAH",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "GS",
+          "value": 2,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: LAL (2026-12-20): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.2"
+    },
+    {
+      "player": "Julius Randle",
+      "team": "MIN",
+      "category": "Rebotes",
+      "avg": 7.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "POR",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "WSH",
+          "value": 8,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "ORL",
+          "value": 9,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "DAL",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "DET",
+          "value": 11,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: POR (2026-12-22): 5.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 7.6"
+    },
+    {
+      "player": "Julius Randle",
+      "team": "MIN",
+      "category": "Asistencias",
+      "avg": 3.2,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "POR",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "WSH",
+          "value": 8,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "ORL",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "DAL",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "DET",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: POR (2026-12-22): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 3.2"
+    },
+    {
+      "player": "Shaedon Sharpe",
+      "team": "POR",
+      "category": "Puntos",
+      "avg": 7.2,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-04-29",
+          "matchup": "SA",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-04-26",
+          "matchup": "SA",
+          "value": 8,
+          "hit": true
+        },
+        {
+          "date": "2026-04-25",
+          "matchup": "SA",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-04-22",
+          "matchup": "SA",
+          "value": 9,
+          "hit": true
+        },
+        {
+          "date": "2026-04-20",
+          "matchup": "SA",
+          "value": 10,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: SA (2026-04-29): 5.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 7.2"
+    },
+    {
+      "player": "Shaedon Sharpe",
+      "team": "POR",
+      "category": "Rebotes",
+      "avg": 1.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-04-29",
+          "matchup": "SA",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-04-26",
+          "matchup": "SA",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-04-25",
+          "matchup": "SA",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-04-22",
+          "matchup": "SA",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-04-20",
+          "matchup": "SA",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: SA (2026-04-29): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.6"
+    },
+    {
+      "player": "Stephen Curry",
+      "team": "GSW",
+      "category": "Rebotes",
+      "avg": 3.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "MIL",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "TOR",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "MEM",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "CLE",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "DEN",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: MIL (2026-12-21): 2.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 3.6"
+    },
+    {
+      "player": "Brandin Podziemski",
+      "team": "GSW",
+      "category": "Rebotes",
+      "avg": 5.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "MIL",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "TOR",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "IND",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "MEM",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "CLE",
+          "value": 6,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MIL (2026-12-21): 5.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 5.4"
+    },
+    {
+      "player": "Devin Booker",
+      "team": "PHX",
+      "category": "Rebotes",
+      "avg": 5.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "MIN",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "MEM",
+          "value": 9,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "MIL",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "DET",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "ATL",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: MIN (2026-12-22): 4.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 5.0"
+    },
+    {
+      "player": "De'Aaron Fox",
+      "team": "SAC",
+      "category": "Asistencias",
+      "avg": 7.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-12",
+          "matchup": "BOS",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-09",
+          "matchup": "MEM",
+          "value": 7,
+          "hit": true
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "DAL",
+          "value": 13,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "TOR",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-01",
+          "matchup": "MIL",
+          "value": 5,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: BOS (2026-12-12): 5.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 7.0"
+    },
+    {
+      "player": "De'Aaron Fox",
+      "team": "SAC",
+      "category": "Triples",
+      "avg": 1.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-12",
+          "matchup": "BOS",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-09",
+          "matchup": "MEM",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "DAL",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "TOR",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-01",
+          "matchup": "MIL",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: BOS (2026-12-12): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.4"
+    },
+    {
+      "player": "Domantas Sabonis",
+      "team": "SAC",
+      "category": "Puntos",
+      "avg": 13.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "ORL",
+          "value": 9,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "MIA",
+          "value": 20,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "NO",
+          "value": 22,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "OKC",
+          "value": 12,
+          "hit": false
+        },
+        {
+          "date": "2026-12-14",
+          "matchup": "NO",
+          "value": 6,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: ORL (2026-12-22): 9.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 13.8"
+    },
+    {
+      "player": "Domantas Sabonis",
+      "team": "SAC",
+      "category": "Rebotes",
+      "avg": 12.0,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "ORL",
+          "value": 9,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "MIA",
+          "value": 15,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "NO",
+          "value": 19,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "OKC",
+          "value": 10,
+          "hit": false
+        },
+        {
+          "date": "2026-12-14",
+          "matchup": "NO",
+          "value": 7,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: ORL (2026-12-22): 9.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 12.0"
+    },
+    {
+      "player": "Domantas Sabonis",
+      "team": "SAC",
+      "category": "Asistencias",
+      "avg": 2.2,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "ORL",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "MIA",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "NO",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "OKC",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-14",
+          "matchup": "NO",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: ORL (2026-12-22): 2.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 2.2"
+    },
+    {
+      "player": "James Harden",
+      "team": "LAC",
+      "category": "Puntos",
+      "avg": 20.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "NY",
+          "value": 17,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "UTAH",
+          "value": 22,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "DET",
+          "value": 13,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "ORL",
+          "value": 26,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "SA",
+          "value": 24,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: NY (2026-12-22): 17.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 20.4"
+    },
+    {
+      "player": "James Harden",
+      "team": "LAC",
+      "category": "Asistencias",
+      "avg": 7.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "NY",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-20",
+          "matchup": "UTAH",
+          "value": 8,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "DET",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "ORL",
+          "value": 7,
+          "hit": false
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "SA",
+          "value": 9,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: NY (2026-12-22): 7.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 7.6"
+    },
+    {
+      "player": "Ivica Zubac",
+      "team": "LAC",
+      "category": "Asistencias",
+      "avg": 1.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "LAC",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "POR",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "GS",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "DET",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "WSH",
+          "value": 1,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: LAC (2026-12-21): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.8"
+    },
+    {
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "category": "Triples",
+      "avg": 1.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-21",
+          "matchup": "NO",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHI",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "TOR",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "CLE",
+          "value": 2,
+          "hit": true
+        },
+        {
+          "date": "2026-12-14",
+          "matchup": "LAC",
+          "value": 2,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: NO (2026-12-21): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.8"
+    },
+    {
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "category": "Rebotes",
+      "avg": 3.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "MIL",
+          "value": 3,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "NO",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHI",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "TOR",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "CLE",
+          "value": 6,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MIL (2026-12-22): 3.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 3.8"
+    },
+    {
+      "player": "Kyrie Irving",
+      "team": "DAL",
+      "category": "Puntos",
+      "avg": 13.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "BKN",
+          "value": 5,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "POR",
+          "value": 18,
+          "hit": true
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "SA",
+          "value": 16,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "ORL",
+          "value": 15,
+          "hit": true
+        },
+        {
+          "date": "2026-12-01",
+          "matchup": "BOS",
+          "value": 15,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: BKN (2026-12-17): 5.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 13.8"
+    },
+    {
+      "player": "Kyrie Irving",
+      "team": "DAL",
+      "category": "Rebotes",
+      "avg": 3.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "BKN",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "POR",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "SA",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "ORL",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-01",
+          "matchup": "BOS",
+          "value": 2,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: BKN (2026-12-17): 2.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 3.4"
+    },
+    {
+      "player": "Kyrie Irving",
+      "team": "DAL",
+      "category": "Asistencias",
+      "avg": 5.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-17",
+          "matchup": "BKN",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "POR",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-05",
+          "matchup": "SA",
+          "value": 8,
+          "hit": true
+        },
+        {
+          "date": "2026-12-03",
+          "matchup": "ORL",
+          "value": 6,
+          "hit": true
+        },
+        {
+          "date": "2026-12-01",
+          "matchup": "BOS",
+          "value": 4,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: BKN (2026-12-17): 4.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 5.6"
+    },
+    {
+      "player": "Jalen Green",
+      "team": "HOU",
+      "category": "Rebotes",
+      "avg": 4.4,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "MEM",
+          "value": 4,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "SA",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "SAC",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "NY",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "LAL",
+          "value": 6,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MEM (2026-12-22): 4.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 4.4"
+    },
+    {
+      "player": "Ja Morant",
+      "team": "MEM",
+      "category": "Puntos",
+      "avg": 20.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "BKN",
+          "value": 11,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHA",
+          "value": 31,
+          "hit": true
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "IND",
+          "value": 21,
+          "hit": true
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "DEN",
+          "value": 21,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ATL",
+          "value": 20,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: BKN (2026-12-22): 11.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 20.8"
+    },
+    {
+      "player": "Ja Morant",
+      "team": "MEM",
+      "category": "Triples",
+      "avg": 1.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "BKN",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "CHA",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-18",
+          "matchup": "IND",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-16",
+          "matchup": "DEN",
+          "value": 1,
+          "hit": false
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "ATL",
+          "value": 2,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: BKN (2026-12-22): 1.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 1.8"
+    },
+    {
+      "player": "Jaren Jackson Jr.",
+      "team": "MEM",
+      "category": "Puntos",
+      "avg": 11.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "CLE",
+          "value": 10,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "BOS",
+          "value": 17,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "CHI",
+          "value": 12,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "MIN",
+          "value": 13,
+          "hit": true
+        },
+        {
+          "date": "2026-10-27",
+          "matchup": "MEM",
+          "value": 6,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CLE (2026-12-20): 10.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 11.6"
+    },
+    {
+      "player": "Jaren Jackson Jr.",
+      "team": "MEM",
+      "category": "Triples",
+      "avg": 0.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "CLE",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "BOS",
+          "value": 1,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "CHI",
+          "value": 1,
+          "hit": true
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "MIN",
+          "value": 1,
+          "hit": true
+        },
+        {
+          "date": "2026-10-27",
+          "matchup": "MEM",
+          "value": 0,
+          "hit": false
+        }
+      ],
+      "description": "Últimos juegos: CLE (2026-12-20): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 0.6"
+    },
+    {
+      "player": "Zion Williamson",
+      "team": "NOP",
+      "category": "Asistencias",
+      "avg": 2.2,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "MEM",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "SA",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "SAC",
+          "value": 3,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "NY",
+          "value": 2,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "LAL",
+          "value": 3,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MEM (2026-12-22): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 2.2"
+    },
+    {
+      "player": "Zion Williamson",
+      "team": "NOP",
+      "category": "Triples",
+      "avg": 0.6,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-22",
+          "matchup": "MEM",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-21",
+          "matchup": "SA",
+          "value": 1,
+          "hit": true
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "SAC",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "NY",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-15",
+          "matchup": "LAL",
+          "value": 2,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: MEM (2026-12-22): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 0.6"
+    },
+    {
+      "player": "Trey Murphy III",
+      "team": "NOP",
+      "category": "Rebotes",
+      "avg": 3.8,
+      "streak": 1,
+      "probability": 63,
+      "last_games": [
+        {
+          "date": "2026-12-20",
+          "matchup": "WSH",
+          "value": 0,
+          "hit": false
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "ORL",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-17",
+          "matchup": "DAL",
+          "value": 5,
+          "hit": true
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "BOS",
+          "value": 4,
+          "hit": true
+        },
+        {
+          "date": "2026-12-11",
+          "matchup": "BKN",
+          "value": 5,
+          "hit": true
+        }
+      ],
+      "description": "Últimos juegos: WSH (2026-12-20): 0.",
+      "reason": "Lleva 1 partido(s) bajo su promedio de 3.8"
+    }
+  ]
 }
