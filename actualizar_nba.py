@@ -261,7 +261,7 @@ def main():
     for item in players:
         gl = fetch_json(GAMELOG_URL.format(aid=item["id"]))
         time.sleep(0.1)
-        games_all = extract_games(gl, limit=10)
+        games_all = extract_games(gl, limit=82)
         if len(games_all) < 3:
             continue
 
@@ -270,6 +270,37 @@ def main():
         today_info = today_matchups.get(team_key)
         opp_today = today_info["opp"] if today_info else None
         h2h_games = [g for g in games_all if opp_today and g.get("opp") == opp_today]
+        
+            def calc_window(games_slice, key, streak_bonus=8, today_info=None, h2h_games=None):
+        if not games_slice:
+            return None
+        vals = [g[key] for g in games_slice]
+        avg = round(sum(vals) / len(vals), 1)
+        if avg <= 0.5:
+            return None
+        streak = 0
+        for v in vals:
+            if v < avg:
+                streak += 1
+            else:
+                break
+        suggested = max(1, int(avg - 0.5)) if key != "FG3M" else max(1, int(avg))
+        prob = 54 + streak * streak_bonus
+        if today_info and today_info.get("is_home"):
+            prob += 3
+        if h2h_games:
+            h2h_vals = [g[key] for g in h2h_games]
+            if h2h_vals:
+                h2h_avg = sum(h2h_vals) / len(h2h_vals)
+                prob += 6 if h2h_avg >= suggested else -4
+        prob = min(84, max(50, int(prob)))
+        return {
+            "avg": avg,
+            "streak": streak,
+            "probability": prob,
+            "suggested_line": suggested,
+            "games_count": len(games_slice),
+        }
 
         for cat in CATEGORIES:
             key = cat["key"]
@@ -299,6 +330,14 @@ def main():
                 desc, ai_ctx = build_scouting_text(
                     item["name"], item["team"], cat["label"], avg, streak, last_5, today_info, h2h_games, key
                 )
+                windows = {
+                "l5": calc_window(games_all[:5], key, 8, today_info, h2h_games),
+                "l10": calc_window(games_all[:10], key, 8, today_info, h2h_games),
+                "l15": calc_window(games_all[:15], key, 8, today_info, h2h_games),
+                "l20": calc_window(games_all[:20], key, 8, today_info, h2h_games),
+                "season": calc_window(games_all, key, 8, today_info, h2h_games),
+                            }
+                
 
                 alerts.append({
                     "player": item["name"],
@@ -311,6 +350,8 @@ def main():
                     "description": desc,
                     "reason": f"Lleva {streak} partido(s) bajo su promedio de {avg}",
                     "ai_context": ai_ctx,
+                    "windows": windows,
+                    
                 })
 
     payload = {
