@@ -271,7 +271,7 @@ def main():
         opp_today = today_info["opp"] if today_info else None
         h2h_games = [g for g in games_all if opp_today and g.get("opp") == opp_today]
         
-            def calc_window(games_slice, key, streak_bonus=8, today_info=None, h2h_games=None):
+        def calc_window(games_slice, key, streak_bonus=8, today_info=None, h2h_games=None):
         if not games_slice:
             return None
         vals = [g[key] for g in games_slice]
