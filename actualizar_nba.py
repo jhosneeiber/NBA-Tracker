@@ -1,48 +1,8 @@
 import json
 import re
 import time
-import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
-
-TOP_PLAYERS = [
-    # Atlántico
-    {"name": "Jayson Tatum", "team": "BOS"}, {"name": "Jaylen Brown", "team": "BOS"},
-    {"name": "Jalen Brunson", "team": "NYK"}, {"name": "Karl-Anthony Towns", "team": "NYK"},
-    {"name": "Tyrese Maxey", "team": "PHI"}, {"name": "Joel Embiid", "team": "PHI"},
-    {"name": "Scottie Barnes", "team": "TOR"}, {"name": "RJ Barrett", "team": "TOR"},
-    {"name": "Cam Thomas", "team": "BKN"}, {"name": "Nic Claxton", "team": "BKN"},
-    # Central
-    {"name": "Giannis Antetokounmpo", "team": "MIL"}, {"name": "Damian Lillard", "team": "MIL"},
-    {"name": "Donovan Mitchell", "team": "CLE"}, {"name": "Darius Garland", "team": "CLE"},
-    {"name": "Tyrese Haliburton", "team": "IND"}, {"name": "Pascal Siakam", "team": "IND"},
-    {"name": "Coby White", "team": "CHI"}, {"name": "Josh Giddey", "team": "CHI"},
-    {"name": "Cade Cunningham", "team": "DET"}, {"name": "Jalen Duren", "team": "DET"},
-    # Sureste
-    {"name": "Paolo Banchero", "team": "ORL"}, {"name": "Franz Wagner", "team": "ORL"},
-    {"name": "Bam Adebayo", "team": "MIA"}, {"name": "Tyler Herro", "team": "MIA"},
-    {"name": "Trae Young", "team": "ATL"}, {"name": "Jalen Johnson", "team": "ATL"},
-    {"name": "LaMelo Ball", "team": "CHA"}, {"name": "Brandon Miller", "team": "CHA"},
-    {"name": "Jordan Poole", "team": "WAS"}, {"name": "Alex Sarr", "team": "WAS"},
-    # Noroeste
-    {"name": "Shai Gilgeous-Alexander", "team": "OKC"}, {"name": "Jalen Williams", "team": "OKC"},
-    {"name": "Nikola Jokic", "team": "DEN"}, {"name": "Jamal Murray", "team": "DEN"},
-    {"name": "Anthony Edwards", "team": "MIN"}, {"name": "Julius Randle", "team": "MIN"},
-    {"name": "Anfernee Simons", "team": "POR"}, {"name": "Shaedon Sharpe", "team": "POR"},
-    {"name": "Lauri Markkanen", "team": "UTAH"}, {"name": "Keyonte George", "team": "UTAH"},
-    # Pacífico
-    {"name": "Stephen Curry", "team": "GSW"}, {"name": "Brandin Podziemski", "team": "GSW"},
-    {"name": "Luka Doncic", "team": "LAL"}, {"name": "LeBron James", "team": "LAL"},
-    {"name": "Kevin Durant", "team": "PHX"}, {"name": "Devin Booker", "team": "PHX"},
-    {"name": "De'Aaron Fox", "team": "SAC"}, {"name": "Domantas Sabonis", "team": "SAC"},
-    {"name": "James Harden", "team": "LAC"}, {"name": "Ivica Zubac", "team": "LAC"},
-    # Suroeste
-    {"name": "Victor Wembanyama", "team": "SAS"}, {"name": "Stephon Castle", "team": "SAS"},
-    {"name": "Kyrie Irving", "team": "DAL"}, {"name": "Klay Thompson", "team": "DAL"},
-    {"name": "Alperen Sengun", "team": "HOU"}, {"name": "Jalen Green", "team": "HOU"},
-    {"name": "Ja Morant", "team": "MEM"}, {"name": "Jaren Jackson Jr.", "team": "MEM"},
-    {"name": "Zion Williamson", "team": "NOP"}, {"name": "Trey Murphy III", "team": "NOP"},
-]
 
 CATEGORIES = [
     {"key": "PTS", "label": "Puntos"},
@@ -52,7 +12,9 @@ CATEGORIES = [
 ]
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (NBA-Tracker/1.0)", "Accept": "application/json"}
-SEARCH_URL = "https://site.web.api.espn.com/apis/common/v3/search?query={q}&limit=5&type=player"
+TEAMS_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams?limit=40"
+SCHEDULE_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{tid}/schedule"
+SUMMARY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={eid}"
 GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{aid}/gamelog"
 SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
 
@@ -75,8 +37,62 @@ def norm_team(abbr):
     return mapping.get(a, a)
 
 
+def get_all_teams():
+    data = fetch_json(TEAMS_URL)
+    teams = []
+    if not data:
+        return teams
+    for sp in data.get("sports", []):
+        for lg in sp.get("leagues", []):
+            for entry in lg.get("teams", []):
+                t = entry.get("team", {})
+                tid = t.get("id")
+                abbr = norm_team(t.get("abbreviation"))
+                if tid and abbr:
+                    teams.append({"id": str(tid), "abbr": abbr})
+    return teams
+
+
+def get_last_completed_event_id(team_id):
+    data = fetch_json(SCHEDULE_URL.format(tid=team_id))
+    if not data:
+        return None
+    events = data.get("events", [])
+    completed = []
+    for ev in events:
+        status = (ev.get("competitions") or [{}])[0].get("status", {}).get("type", {})
+        if status.get("completed") is True or status.get("name") == "STATUS_FINAL":
+            completed.append(ev)
+    if not completed:
+        return None
+    completed.sort(key=lambda x: str(x.get("date", "")))
+    return str(completed[-1].get("id"))
+
+
+def get_starters_from_event(event_id, team_abbr):
+    data = fetch_json(SUMMARY_URL.format(eid=event_id))
+    starters = []
+    if not data:
+        return starters
+    players_groups = data.get("boxscore", {}).get("players", [])
+    for group in players_groups:
+        g_abbr = norm_team(group.get("team", {}).get("abbreviation"))
+        if g_abbr != team_abbr:
+            continue
+        stats_blocks = group.get("statistics", [])
+        if not stats_blocks:
+            continue
+        for a in stats_blocks[0].get("athletes", []):
+            if a.get("starter") is True:
+                ath = a.get("athlete", {})
+                aid = ath.get("id")
+                name = ath.get("displayName") or ath.get("shortName")
+                if aid and name:
+                    starters.append({"id": str(aid), "name": name, "team": team_abbr})
+    return starters[:5]
+
+
 def get_today_matchups():
-    """Devuelve un dict: { 'BOS': {'opp': 'DET', 'is_home': True, 'opp_record': '...', 'team_record': '...'} }"""
     data = fetch_json(SCOREBOARD_URL)
     matchups = {}
     if not data or not isinstance(data.get("events"), list):
@@ -103,20 +119,6 @@ def get_today_matchups():
             matchups[t2] = {"opp": t1, "is_home": h2, "team_record": r2, "opp_record": r1}
 
     return matchups
-
-
-def get_athlete_id(name):
-    q = urllib.parse.quote(name)
-    data = fetch_json(SEARCH_URL.format(q=q))
-    if not data:
-        return None
-    for item in data.get("items", []):
-        if item.get("sport") == "basketball" and item.get("league") == "nba":
-            aid = item.get("id")
-            if aid:
-                return str(aid)
-    items = data.get("items", [])
-    return str(items[0]["id"]) if items and items[0].get("id") else None
 
 
 def parse_num(val):
@@ -233,13 +235,32 @@ def build_scouting_text(player, team, cat_label, avg, streak, last_5, today_info
 def main():
     alerts = []
     today_matchups = get_today_matchups()
+    teams = get_all_teams()
+    print(f"Equipos encontrados: {len(teams)}")
 
-    for item in TOP_PLAYERS:
-        aid = get_athlete_id(item["name"])
-        if not aid:
+    seen_ids = set()
+    event_cache = {}
+    players = []
+
+    for t in teams:
+        eid = get_last_completed_event_id(t["id"])
+        if not eid:
             continue
-        gl = fetch_json(GAMELOG_URL.format(aid=aid))
-        time.sleep(0.25)
+        if eid not in event_cache:
+            event_cache[eid] = True
+            time.sleep(0.1)
+        starters = get_starters_from_event(eid, t["abbr"])
+        for s in starters:
+            if s["id"] not in seen_ids:
+                seen_ids.add(s["id"])
+                players.append(s)
+        print(f"Titulares {t['abbr']}: {len(starters)}")
+
+    print(f"Total titulares a revisar: {len(players)}")
+
+    for item in players:
+        gl = fetch_json(GAMELOG_URL.format(aid=item["id"]))
+        time.sleep(0.1)
         games_all = extract_games(gl, limit=10)
         if len(games_all) < 3:
             continue
@@ -291,8 +312,6 @@ def main():
                     "reason": f"Lleva {streak} partido(s) bajo su promedio de {avg}",
                     "ai_context": ai_ctx,
                 })
-
-        print(f"OK {item['name']} (id={aid})")
 
     payload = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
