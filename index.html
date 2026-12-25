@@ -94,3 +94,178 @@
     .g-val { font-weight: 700; font-size: 0.95rem; }
     .g-opp { font-size: 0.72rem; color: var(--text); }
     .g-date { font-size: 0.68rem; color: var(--muted); }
+    .summary { font-size: 0.78rem; color: var(--muted); line-height: 1.35; }
+    .modal-bg {
+      position: fixed; inset: 0; background: rgba(0,0,0,.72);
+      display: none; align-items: center; justify-content: center; padding: 14px;
+    }
+    .modal-bg.open { display: flex; }
+    .modal {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; max-width: 480px; width: 100%; padding: 16px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin-top: 10px; }
+    th, td { border-bottom: 1px solid var(--border); padding: 6px; text-align: left; }
+    .close {
+      margin-top: 12px; width: 100%; padding: 9px; border: 0;
+      border-radius: 8px; background: var(--accent); color: #061018; font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>NBA Tracker 8AM</h1>
+      <div class="meta" id="meta">Cargando data.json...</div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <input id="q" type="search" placeholder="Buscar jugador o equipo..." />
+    <select id="cat">
+      <option value="">Todas las categorías</option>
+      <option value="Puntos">Puntos</option>
+      <option value="Rebotes">Rebotes</option>
+      <option value="Asistencias">Asistencias</option>
+      <option value="Triples">Triples</option>
+    </select>
+    <select id="streak">
+      <option value="0">Cualquier racha</option>
+      <option value="1">1+ partidos</option>
+      <option value="2">2+ partidos</option>
+      <option value="3">3+ partidos</option>
+    </select>
+    <select id="win">
+      <option value="season">Temporada</option>
+      <option value="l20">L20</option>
+      <option value="l15">L15</option>
+      <option value="l10">L10</option>
+      <option value="l5" selected>L5</option>
+    </select>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="modal-bg" id="modalBg" onclick="if(event.target===this)closeModal()">
+    <div class="modal" id="modal"></div>
+  </div>
+
+  <script>
+    var ALL = [];
+
+    function getWin(a, winKey) {
+      var w = (a.windows && a.windows[winKey]) ? a.windows[winKey] : null;
+      return {
+        avg: w ? w.avg : a.avg,
+        streak: w ? w.streak : a.streak,
+        probability: w ? w.probability : a.probability,
+        suggested_line: w ? w.suggested_line : (a.ai_context ? a.ai_context.suggested_line : '-'),
+        games_count: w ? w.games_count : null
+      };
+    }
+
+    function render() {
+      var q = document.getElementById('q').value.trim().toLowerCase();
+      var cat = document.getElementById('cat').value;
+      var minS = Number(document.getElementById('streak').value || 0);
+      var winKey = document.getElementById('win').value;
+
+      var list = ALL.filter(function(a) {
+        var st = getWin(a, winKey);
+        if (cat && a.category !== cat) return false;
+        if (minS && Number(st.streak) < minS) return false;
+        if (q) {
+          var hay = (a.player + ' ' + a.team + ' ' + a.category).toLowerCase();
+          if (hay.indexOf(q) === -1) return false;
+        }
+        return true;
+      });
+
+      var grid = document.getElementById('grid');
+      if (!list.length) {
+        grid.innerHTML = '<div class="meta">Sin alertas con esos filtros.</div>';
+        return;
+      }
+
+      grid.innerHTML = list.map(function(a, i) {
+        var st = getWin(a, winKey);
+        var g3 = (a.last_games || []).slice(0, 3);
+        var gHtml = g3.map(function(g) {
+          return '<div class="g ' + (g.hit ? 'hit' : '') + '">' +
+            '<div class="g-val">' + g.value + '</div>' +
+            '<div class="g-opp">' + g.matchup + '</div>' +
+            '<div class="g-date">' + g.date + '</div>' +
+          '</div>';
+        }).join('');
+
+        return '<div class="card" onclick="openModal(' + i + ')">' +
+          '<div class="top"><span class="player">' + a.player + '</span><span class="badge">' + a.team + ' · ' + st.streak + 'x</span></div>' +
+          '<div class="sub">' + a.category + ' · Prom: ' + st.avg + ' · Prob: ' + st.probability + '%</div>' +
+          '<div class="games">' + gHtml + '</div>' +
+          '<div class="summary">' + (a.description || '') + '</div>' +
+        '</div>';
+      }).join('');
+
+      window.__VISIBLE = list;
+    }
+
+    function openModal(idx) {
+      var a = window.__VISIBLE[idx];
+      if (!a) return;
+      var winSel = document.getElementById('win');
+      var winKey = winSel.value;
+      var winLabel = winSel.selectedOptions[0].text;
+      var st = getWin(a, winKey);
+
+      var rows = (a.last_games || []).map(function(g) {
+        return '<tr><td>' + g.date + '</td><td>' + g.matchup + '</td><td>' + g.value + '</td><td>' + (g.hit ? 'Cumplió' : 'Bajo prom.') + '</td></tr>';
+      }).join('');
+
+      document.getElementById('modal').innerHTML =
+        '<h3 style="margin:0">' + a.player + ' (' + a.team + ')</h3>' +
+        '<div class="sub">' + a.category + ' (' + winLabel + ') · Promedio: ' + st.avg + ' · Racha: ' + st.streak + '</div>' +
+        '<div class="summary">' + (a.reason || '') + '</div>' +
+        (function () {
+          var ctx = a.ai_context || {};
+          var opp = ctx.next_opponent ? ctx.next_opponent : 'Sin rival hoy';
+          var loc = ctx.is_home === true ? 'Local' : (ctx.is_home === false ? 'Visitante' : '-');
+          var h2h = ctx.h2h_count ? (ctx.h2h_count + ' cruce(s) · prom. ' + ctx.h2h_avg) : 'Sin cruces recientes';
+          var line = (st.suggested_line !== null && st.suggested_line !== undefined) ? st.suggested_line : '-';
+          var mprob = (st.probability !== null && st.probability !== undefined) ? (st.probability + '%') : '-';
+          return '<div class="summary" style="margin-top:8px;opacity:.92;">' +
+            '<b>Contexto:</b> ' + opp + ' (' + loc + ')' +
+            (ctx.team_record ? ' · Equipo: ' + ctx.team_record : '') +
+            (ctx.opp_record ? ' · Rival: ' + ctx.opp_record : '') +
+            '<br><b>H2H:</b> ' + h2h +
+            ' · <b>Línea sugerida:</b> ' + line +
+            ' · <b>Prob. modelo:</b> ' + mprob +
+            '</div>';
+        })() +
+        '<table><thead><tr><th>Fecha</th><th>Rival</th><th>Dato</th><th>Estado</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+        '<button class="close" onclick="closeModal()">Cerrar</button>';
+      document.getElementById('modalBg').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('modalBg').classList.remove('open');
+    }
+
+    fetch('./data.json?v=' + Date.now())
+      .then(function(r) { return r.json(); })
+      .then(function(data) {
+        ALL = data.alertas || data.alerts || [];
+        document.getElementById('meta').textContent =
+          'Actualizado: ' + (data.actualizado_en || data.updated_at || '-') + ' · Alertas: ' + ALL.length;
+        render();
+      })
+      .catch(function() {
+        document.getElementById('meta').textContent = 'No se pudo cargar data.json.';
+      });
+
+    document.getElementById('q').addEventListener('input', render);
+    document.getElementById('cat').addEventListener('change', render);
+    document.getElementById('streak').addEventListener('change', render);
+    document.getElementById('win').addEventListener('change', render);
+  </script>
+</body>
+</html>
