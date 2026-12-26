@@ -97,7 +97,6 @@ def get_today_matchups():
     matchups = {}
     if not data or not isinstance(data.get("events"), list):
         return matchups
-
     for ev in data["events"]:
         comps = ev.get("competitions", [])
         if not comps:
@@ -105,7 +104,6 @@ def get_today_matchups():
         competitors = comps[0].get("competitors", [])
         if len(competitors) != 2:
             continue
-
         c1, c2 = competitors[0], competitors[1]
         t1 = norm_team(c1.get("team", {}).get("abbreviation"))
         t2 = norm_team(c2.get("team", {}).get("abbreviation"))
@@ -113,11 +111,9 @@ def get_today_matchups():
         r2 = (c2.get("records") or [{}])[0].get("summary", "")
         h1 = c1.get("homeAway") == "home"
         h2 = c2.get("homeAway") == "home"
-
         if t1 and t2:
             matchups[t1] = {"opp": t2, "is_home": h1, "team_record": r1, "opp_record": r2}
             matchups[t2] = {"opp": t1, "is_home": h2, "team_record": r2, "opp_record": r1}
-
     return matchups
 
 
@@ -128,7 +124,19 @@ def parse_num(val):
     return float(m.group(0)) if m else 0.0
 
 
-def extract_games(gamelog_data, limit=10):
+def parse_date_only(date_str):
+    if not date_str:
+        return None
+    s = str(date_str)[:10]
+    for fmt in ("%Y-%m-%d", "%Y/%m/%d"):
+        try:
+            return datetime.strptime(s, fmt).date()
+        except ValueError:
+            continue
+    return None
+
+
+def extract_games(gamelog_data, limit=82):
     if not isinstance(gamelog_data, dict):
         return []
     labels = [str(x).upper() for x in (gamelog_data.get("labels") or gamelog_data.get("names") or [])]
@@ -148,16 +156,23 @@ def extract_games(gamelog_data, limit=10):
     walk(gamelog_data.get("seasonTypes") or gamelog_data.get("entries") or gamelog_data)
 
     parsed = []
+    seen_keys = set()
+
     for r in rows:
         stats = r.get("stats", [])
         if not stats:
             continue
-        eid = str(r.get("eventId") or r.get("id") or "")
+        eid = str(r.get("eventId") or r.get("id") or "").strip()
         ev = events_meta.get(eid, {}) if isinstance(events_meta, dict) else {}
         date_str = str(ev.get("gameDate") or r.get("gameDate") or "")[:10]
         opp = ev.get("opponent") or {}
         opp_abbr = norm_team(opp.get("abbreviation") or ev.get("atVs") or "NBA")
         matchup = str(ev.get("matchup") or opp_abbr)
+
+        dedup_key = eid if eid else f"{date_str}|{opp_abbr}"
+        if dedup_key in seen_keys:
+            continue
+        seen_keys.add(dedup_key)
 
         row_map = {}
         for i, lbl in enumerate(labels):
@@ -179,18 +194,52 @@ def extract_games(gamelog_data, limit=10):
             "FG3M": fg3m,
         })
 
+    parsed.sort(key=lambda g: g.get("date") or "", reverse=True)
     return parsed[:limit]
 
 
-def build_scouting_text(player, team, cat_label, avg, streak, last_5, today_info, h2h_games, key):
-    suggested = max(1, int(avg - 0.5)) if cat_label != "Triples" else max(1, int(avg))
-    vals_recent = [str(int(g[key]) if float(g[key]).is_integer() else g[key]) for g in last_5[:3]]
-    recent_str = ", ".join(vals_recent)
+def compute_rest_and_return(games_all, now_utc):
+    today_date = now_utc.date()
+    dates = [d for d in (parse_date_only(g.get("date")) for g in games_all) if d is not None]
+    if not dates:
+        return {"rest_days": None, "is_b2b": False, "returning_from_absence": False, "gap_days": 0}
 
+    last_game_date = dates[0]
+    rest_days = max(0, (today_date - last_game_date).days - 1)
+    is_b2b = rest_days == 0
+
+    max_gap = 0
+    for i in range(len(dates) - 1):
+        gap = (dates[i] - dates[i + 1]).days
+        if gap > max_gap:
+            max_gap = gap
+
+    recent_gap = (dates[0] - dates[1]).days if len(dates) >= 2 else 0
+    returning_from_absence = (rest_days >= 6) or (recent_gap >= 7)
+
+    return {
+        "rest_days": rest_days,
+        "is_b2b": is_b2b,
+        "returning_from_absence": returning_from_absence,
+        "gap_days": max(rest_days, recent_gap),
+    }
+
+
+def build_scouting_text(player, team, cat_label, avg, streak, last_5, today_info, h2h_games, key, rest_info):
+    suggested = max(1, int(avg - 0.5)) if cat_label != "Triples" else max(1, int(avg))
     prob = 54 + streak * 8
     parts = [
-        f"{player} ({team}) promedia {avg} {cat_label.lower()} y llega con {streak} juego(s) seguidos bajo su promedio (últimos 3: {recent_str})."
+        f"{player} ({team}) promedia {avg} {cat_label.lower()} y llega con {streak} juego(s) seguidos bajo su promedio."
     ]
+
+    if rest_info["returning_from_absence"]:
+        parts.append("Alerta: posible regreso tras ausencia/lesión.")
+        prob -= 6
+    elif rest_info["is_b2b"]:
+        parts.append("Juega en back-to-back (0d descanso).")
+        prob -= 3
+    elif rest_info["rest_days"] is not None:
+        parts.append(f"Descanso: {rest_info['rest_days']}d.")
 
     opp = None
     if today_info:
@@ -208,17 +257,14 @@ def build_scouting_text(player, team, cat_label, avg, streak, last_5, today_info
     if opp and h2h_games:
         h2h_vals = [g[key] for g in h2h_games]
         h2h_avg = round(sum(h2h_vals) / len(h2h_vals), 1)
-        hits = sum(1 for v in h2h_vals if v >= suggested)
-        parts.append(
-            f"En sus últimos {len(h2h_games)} cruce(s) vs {opp} promedió {h2h_avg} {cat_label.lower()} (superó {suggested}+ en {hits}/{len(h2h_games)})."
-        )
+        parts.append(f"En sus últimos {len(h2h_games)} cruce(s) vs {opp} promedió {h2h_avg} {cat_label.lower()}.")
         if h2h_avg >= suggested:
             prob += 6
         else:
             prob -= 4
 
     prob = min(84, max(50, int(prob)))
-    parts.append(f"Lectura conservadora: al menos {suggested} {cat_label.lower()} ({prob}% estimado por tendencia + H2H).")
+    parts.append(f"Lectura conservadora: al menos {suggested} {cat_label.lower()} ({prob}% estimado).")
 
     return " ".join(parts), {
         "next_opponent": opp,
@@ -232,7 +278,42 @@ def build_scouting_text(player, team, cat_label, avg, streak, last_5, today_info
     }
 
 
+def calc_window(games_slice, key, streak_bonus=8, today_info=None, h2h_games=None, cap_streak=None):
+    if not games_slice:
+        return None
+    vals = [g[key] for g in games_slice]
+    avg = round(sum(vals) / len(vals), 1)
+    if avg <= 0.5:
+        return None
+    streak = 0
+    for v in vals:
+        if v < avg:
+            streak += 1
+        else:
+            break
+    if cap_streak is not None:
+        streak = min(streak, cap_streak)
+    suggested = max(1, int(avg - 0.5)) if key != "FG3M" else max(1, int(avg))
+    prob = 54 + streak * streak_bonus
+    if today_info and today_info.get("is_home"):
+        prob += 3
+    if h2h_games:
+        h2h_vals = [g[key] for g in h2h_games]
+        if h2h_vals:
+            h2h_avg = sum(h2h_vals) / len(h2h_vals)
+            prob += 6 if h2h_avg >= suggested else -4
+    prob = min(84, max(50, int(prob)))
+    return {
+        "avg": avg,
+        "streak": streak,
+        "probability": prob,
+        "suggested_line": suggested,
+        "games_count": len(games_slice),
+    }
+
+
 def main():
+    now_utc = datetime.now(timezone.utc)
     alerts = []
     today_matchups = get_today_matchups()
     teams = get_all_teams()
@@ -268,39 +349,10 @@ def main():
         last_5 = games_all[:5]
         team_key = norm_team(item["team"])
         today_info = today_matchups.get(team_key)
+        plays_today = bool(today_info)
         opp_today = today_info["opp"] if today_info else None
         h2h_games = [g for g in games_all if opp_today and g.get("opp") == opp_today]
-
-        def calc_window(games_slice, key, streak_bonus=8, today_info=None, h2h_games=None):
-            if not games_slice:
-                return None
-            vals = [g[key] for g in games_slice]
-            avg = round(sum(vals) / len(vals), 1)
-            if avg <= 0.5:
-                return None
-            streak = 0
-            for v in vals:
-                if v < avg:
-                    streak += 1
-                else:
-                    break
-            suggested = max(1, int(avg - 0.5)) if key != "FG3M" else max(1, int(avg))
-            prob = 54 + streak * streak_bonus
-            if today_info and today_info.get("is_home"):
-                prob += 3
-            if h2h_games:
-                h2h_vals = [g[key] for g in h2h_games]
-                if h2h_vals:
-                    h2h_avg = sum(h2h_vals) / len(h2h_vals)
-                    prob += 6 if h2h_avg >= suggested else -4
-            prob = min(84, max(50, int(prob)))
-            return {
-                "avg": avg,
-                "streak": streak,
-                "probability": prob,
-                "suggested_line": suggested,
-                "games_count": len(games_slice),
-            }
+        rest_info = compute_rest_and_return(games_all, now_utc)
 
         for cat in CATEGORIES:
             key = cat["key"]
@@ -328,14 +380,15 @@ def main():
                 ]
 
                 desc, ai_ctx = build_scouting_text(
-                    item["name"], item["team"], cat["label"], avg, streak, last_5, today_info, h2h_games, key
+                    item["name"], item["team"], cat["label"], avg, streak,
+                    last_5, today_info, h2h_games, key, rest_info
                 )
                 windows = {
-                    "l5": calc_window(games_all[:5], key, 8, today_info, h2h_games),
-                    "l10": calc_window(games_all[:10], key, 8, today_info, h2h_games),
-                    "l15": calc_window(games_all[:15], key, 8, today_info, h2h_games),
-                    "l20": calc_window(games_all[:20], key, 8, today_info, h2h_games),
-                    "season": calc_window(games_all, key, 8, today_info, h2h_games),
+                    "l5": calc_window(games_all[:5], key, 8, today_info, h2h_games, cap_streak=5),
+                    "l10": calc_window(games_all[:10], key, 8, today_info, h2h_games, cap_streak=10),
+                    "l15": calc_window(games_all[:15], key, 8, today_info, h2h_games, cap_streak=15),
+                    "l20": calc_window(games_all[:20], key, 8, today_info, h2h_games, cap_streak=20),
+                    "season": calc_window(games_all, key, 8, today_info, h2h_games, cap_streak=10),
                 }
 
                 alerts.append({
@@ -348,14 +401,18 @@ def main():
                     "last_games": games,
                     "description": desc,
                     "reason": f"Lleva {streak} partido(s) bajo su promedio de {avg}",
+                    "plays_today": plays_today,
+                    "rest_days": rest_info["rest_days"],
+                    "is_b2b": rest_info["is_b2b"],
+                    "returning_from_absence": rest_info["returning_from_absence"],
                     "ai_context": ai_ctx,
                     "windows": windows,
                 })
 
     payload = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "updated_at": now_utc.strftime("%Y-%m-%d %H:%M UTC"),
         "total_alerts": len(alerts),
-        "alerts": sorted(alerts, key=lambda x: (-x["streak"], -x["probability"])),
+        "alerts": sorted(alerts, key=lambda x: (-int(x["plays_today"]), -x["streak"], -x["probability"])),
     }
 
     with open("data.json", "w", encoding="utf-8") as f:
