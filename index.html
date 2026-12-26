@@ -200,10 +200,14 @@
       }
       if (a.returning_from_absence) {
         tags.push('<span class="tag bad">Regreso / Ausencia</span>');
-      } else if (a.is_b2b) {
-        tags.push('<span class="tag warn">B2B · 0d</span>');
-      } else if (a.rest_days !== null && a.rest_days !== undefined) {
-        tags.push('<span class="tag">' + a.rest_days + 'd desc.</span>');
+      }
+      var h = a.rest_hours;
+      if (a.last_game_iso) {
+        var diff = Math.floor((Date.now() - Date.parse(a.last_game_iso)) / 3600000);
+        if (!isNaN(diff) && diff >= 0) h = diff;
+      }
+      if (h !== null && h !== undefined) {
+        tags.push('<span class="tag warn">' + h + 'h de descanso</span>');
       }
       return '<div class="tags">' + tags.join('') + '</div>';
     }
