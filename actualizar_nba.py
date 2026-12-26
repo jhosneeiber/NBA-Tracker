@@ -2,7 +2,7 @@ import json
 import re
 import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 CATEGORIES = [
     {"key": "PTS", "label": "Puntos"},
@@ -124,13 +124,22 @@ def parse_num(val):
     return float(m.group(0)) if m else 0.0
 
 
-def parse_date_only(date_str):
-    if not date_str:
+def parse_iso_dt(raw_str):
+    if not raw_str:
         return None
-    s = str(date_str)[:10]
+    s = str(raw_str).strip()
+    if s.endswith("Z"):
+        s = s[:-1] + "+00:00"
+    try:
+        dt = datetime.fromisoformat(s)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except ValueError:
+        pass
     for fmt in ("%Y-%m-%d", "%Y/%m/%d"):
         try:
-            return datetime.strptime(s, fmt).date()
+            return datetime.strptime(s[:10], fmt).replace(tzinfo=timezone.utc)
         except ValueError:
             continue
     return None
@@ -164,7 +173,8 @@ def extract_games(gamelog_data, limit=82):
             continue
         eid = str(r.get("eventId") or r.get("id") or "").strip()
         ev = events_meta.get(eid, {}) if isinstance(events_meta, dict) else {}
-        date_str = str(ev.get("gameDate") or r.get("gameDate") or "")[:10]
+        raw_dt = str(ev.get("gameDate") or r.get("gameDate") or "").strip()
+        date_str = raw_dt[:10]
         opp = ev.get("opponent") or {}
         opp_abbr = norm_team(opp.get("abbreviation") or ev.get("atVs") or "NBA")
         matchup = str(ev.get("matchup") or opp_abbr)
@@ -186,6 +196,7 @@ def extract_games(gamelog_data, limit=82):
 
         parsed.append({
             "date": date_str,
+            "game_dt_iso": raw_dt,
             "matchup": matchup,
             "opp": opp_abbr,
             "PTS": pts,
@@ -194,34 +205,34 @@ def extract_games(gamelog_data, limit=82):
             "FG3M": fg3m,
         })
 
-    parsed.sort(key=lambda g: g.get("date") or "", reverse=True)
+    parsed.sort(key=lambda g: g.get("game_dt_iso") or g.get("date") or "", reverse=True)
     return parsed[:limit]
 
 
 def compute_rest_and_return(games_all, now_utc):
-    today_date = now_utc.date()
-    dates = [d for d in (parse_date_only(g.get("date")) for g in games_all) if d is not None]
-    if not dates:
-        return {"rest_days": None, "is_b2b": False, "returning_from_absence": False, "gap_days": 0}
+    dts = [dt for dt in (parse_iso_dt(g.get("game_dt_iso") or g.get("date")) for g in games_all) if dt is not None]
+    if not dts:
+        return {
+            "rest_hours": None,
+            "last_game_iso": None,
+            "returning_from_absence": False,
+            "gap_days": 0,
+        }
 
-    last_game_date = dates[0]
-    rest_days = max(0, (today_date - last_game_date).days - 1)
-    is_b2b = rest_days == 0
+    # Aproximación del final del partido: inicio + 2.5 horas
+    est_end_dt = dts[0] + timedelta(hours=2.5)
+    diff_seconds = (now_utc - est_end_dt).total_seconds()
+    rest_hours = max(0, int(diff_seconds // 3600))
 
-    max_gap = 0
-    for i in range(len(dates) - 1):
-        gap = (dates[i] - dates[i + 1]).days
-        if gap > max_gap:
-            max_gap = gap
-
-    recent_gap = (dates[0] - dates[1]).days if len(dates) >= 2 else 0
-    returning_from_absence = (rest_days >= 6) or (recent_gap >= 7)
+    recent_gap_days = (dts[0].date() - dts[1].date()).days if len(dts) >= 2 else 0
+    rest_days_approx = rest_hours // 24
+    returning_from_absence = (rest_hours >= 144) or (recent_gap_days >= 7)
 
     return {
-        "rest_days": rest_days,
-        "is_b2b": is_b2b,
+        "rest_hours": rest_hours,
+        "last_game_iso": est_end_dt.isoformat(),
         "returning_from_absence": returning_from_absence,
-        "gap_days": max(rest_days, recent_gap),
+        "gap_days": max(rest_days_approx, recent_gap_days),
     }
 
 
@@ -235,11 +246,8 @@ def build_scouting_text(player, team, cat_label, avg, streak, last_5, today_info
     if rest_info["returning_from_absence"]:
         parts.append("Alerta: posible regreso tras ausencia/lesión.")
         prob -= 6
-    elif rest_info["is_b2b"]:
-        parts.append("Juega en back-to-back (0d descanso).")
-        prob -= 3
-    elif rest_info["rest_days"] is not None:
-        parts.append(f"Descanso: {rest_info['rest_days']}d.")
+    if rest_info["rest_hours"] is not None:
+        parts.append(f"{rest_info['rest_hours']}h de descanso.")
 
     opp = None
     if today_info:
@@ -402,8 +410,8 @@ def main():
                     "description": desc,
                     "reason": f"Lleva {streak} partido(s) bajo su promedio de {avg}",
                     "plays_today": plays_today,
-                    "rest_days": rest_info["rest_days"],
-                    "is_b2b": rest_info["is_b2b"],
+                    "rest_hours": rest_info["rest_hours"],
+                    "last_game_iso": rest_info["last_game_iso"],
                     "returning_from_absence": rest_info["returning_from_absence"],
                     "ai_context": ai_ctx,
                     "windows": windows,
