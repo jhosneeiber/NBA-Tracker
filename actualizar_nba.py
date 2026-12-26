@@ -16,7 +16,10 @@ TEAMS_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams?
 SCHEDULE_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{tid}/schedule"
 SUMMARY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={eid}"
 GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{aid}/gamelog"
-SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
+SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={date_str}"
+
+# Zona horaria de referencia (Venezuela: UTC-4)
+LOCAL_TZ = timezone(timedelta(hours=-4))
 
 
 def fetch_json(url, timeout=15):
@@ -92,18 +95,31 @@ def get_starters_from_event(event_id, team_abbr):
     return starters[:5]
 
 
-def get_today_matchups():
-    data = fetch_json(SCOREBOARD_URL)
+def get_today_matchups(now_utc):
+    local_today = now_utc.astimezone(LOCAL_TZ).strftime("%Y%m%d")
+    data = fetch_json(SCOREBOARD_URL.format(date_str=local_today))
     matchups = {}
     if not data or not isinstance(data.get("events"), list):
         return matchups
+
     for ev in data["events"]:
         comps = ev.get("competitions", [])
         if not comps:
             continue
-        competitors = comps[0].get("competitors", [])
+        comp = comps[0]
+        status_type = comp.get("status", {}).get("type", {})
+        state = str(status_type.get("state", "")).lower()
+        completed = status_type.get("completed") is True or status_type.get("name") == "STATUS_FINAL"
+
+        # Ignorar partidos ya terminados para que no salgan como "Juega hoy"
+        if completed or state == "post":
+            continue
+
+        competitors = comp.get("competitors", [])
         if len(competitors) != 2:
             continue
+
+        game_iso = str(ev.get("date") or comp.get("date") or "").strip()
         c1, c2 = competitors[0], competitors[1]
         t1 = norm_team(c1.get("team", {}).get("abbreviation"))
         t2 = norm_team(c2.get("team", {}).get("abbreviation"))
@@ -111,9 +127,24 @@ def get_today_matchups():
         r2 = (c2.get("records") or [{}])[0].get("summary", "")
         h1 = c1.get("homeAway") == "home"
         h2 = c2.get("homeAway") == "home"
+
         if t1 and t2:
-            matchups[t1] = {"opp": t2, "is_home": h1, "team_record": r1, "opp_record": r2}
-            matchups[t2] = {"opp": t1, "is_home": h2, "team_record": r2, "opp_record": r1}
+            matchups[t1] = {
+                "opp": t2,
+                "is_home": h1,
+                "team_record": r1,
+                "opp_record": r2,
+                "game_iso": game_iso,
+                "game_state": state,  # "pre" o "in"
+            }
+            matchups[t2] = {
+                "opp": t1,
+                "is_home": h2,
+                "team_record": r2,
+                "opp_record": r1,
+                "game_iso": game_iso,
+                "game_state": state,
+            }
     return matchups
 
 
@@ -250,8 +281,12 @@ def build_scouting_text(player, team, cat_label, avg, streak, last_5, today_info
         parts.append(f"{rest_info['rest_hours']}h de descanso.")
 
     opp = None
+    next_game_iso = None
+    game_state = None
     if today_info:
         opp = today_info["opp"]
+        next_game_iso = today_info.get("game_iso")
+        game_state = today_info.get("game_state")
         loc = "en casa" if today_info["is_home"] else "de visita"
         rec_t = f" ({today_info['team_record']})" if today_info.get("team_record") else ""
         rec_o = f" ({today_info['opp_record']})" if today_info.get("opp_record") else ""
@@ -259,7 +294,7 @@ def build_scouting_text(player, team, cat_label, avg, streak, last_5, today_info
         if today_info["is_home"]:
             prob += 3
     else:
-        parts.append("Sin partido cargado hoy en el scoreboard.")
+        parts.append("Sin partido pendiente hoy en el scoreboard.")
 
     h2h_avg = None
     if opp and h2h_games:
@@ -276,6 +311,8 @@ def build_scouting_text(player, team, cat_label, avg, streak, last_5, today_info
 
     return " ".join(parts), {
         "next_opponent": opp,
+        "next_game_iso": next_game_iso,
+        "game_state": game_state,
         "is_home": today_info["is_home"] if today_info else None,
         "team_record": today_info.get("team_record") if today_info else None,
         "opp_record": today_info.get("opp_record") if today_info else None,
@@ -323,7 +360,8 @@ def calc_window(games_slice, key, streak_bonus=8, today_info=None, h2h_games=Non
 def main():
     now_utc = datetime.now(timezone.utc)
     alerts = []
-    today_matchups = get_today_matchups()
+    today_matchups = get_today_matchups(now_utc)
+    print(f"Equipos con partido pendiente/en juego hoy ({now_utc.astimezone(LOCAL_TZ).strftime('%Y-%m-%d')}): {len(today_matchups)}")
     teams = get_all_teams()
     print(f"Equipos encontrados: {len(teams)}")
 
