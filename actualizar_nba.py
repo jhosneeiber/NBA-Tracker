@@ -10,6 +10,7 @@ CATEGORIES = [
     {"key": "AST", "label": "Asistencias"},
     {"key": "FG3M", "label": "Triples"},
 ]
+CAT_LABEL_TO_KEY = {c["label"]: c["key"] for c in CATEGORIES}
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (NBA-Tracker/1.0)", "Accept": "application/json"}
 TEAMS_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams?limit=40"
@@ -17,6 +18,7 @@ SCHEDULE_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/tea
 SUMMARY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={eid}"
 GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{aid}/gamelog"
 SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={date_str}"
+PICKS_HISTORY_FILE = "picks_history.json"
 
 # Zona horaria de referencia (Venezuela: UTC-4)
 LOCAL_TZ = timezone(timedelta(hours=-4))
@@ -357,11 +359,146 @@ def calc_window(games_slice, key, streak_bonus=8, today_info=None, h2h_games=Non
     }
 
 
+def load_picks_history():
+    try:
+        with open(PICKS_HISTORY_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, dict):
+                data.setdefault("pending", {})
+                data.setdefault("settled", [])
+                return data
+    except Exception:
+        pass
+    return {"pending": {}, "settled": []}
+
+
+def save_picks_history(history):
+    with open(PICKS_HISTORY_FILE, "w", encoding="utf-8") as f:
+        json.dump(history, f, ensure_ascii=False, indent=2)
+
+
+def pick_key(player, category, game_date):
+    return f"{player}|{category}|{game_date}"
+
+
+def update_picks_history(history, alerts, players_games, local_today_str, now_utc):
+    pending = history.get("pending", {})
+    settled = history.get("settled", [])
+    settled_keys = {s.get("key") for s in settled if s.get("key")}
+
+    # 1. Registrar picks de hoy que juegan hoy
+    for a in alerts:
+        if not a.get("plays_today"):
+            continue
+        ctx = a.get("ai_context") or {}
+        line = ctx.get("suggested_line")
+        if line is None:
+            continue
+        key = pick_key(a["player"], a["category"], local_today_str)
+        if key not in settled_keys and key not in pending:
+            pending[key] = {
+                "key": key,
+                "player": a["player"],
+                "team": a["team"],
+                "category": a["category"],
+                "date": local_today_str,
+                "opp": ctx.get("next_opponent"),
+                "line": line,
+                "prob": a.get("probability"),
+                "avg": a.get("avg"),
+                "created_at_utc": now_utc.isoformat(),
+            }
+
+    # 2. Liquidar picks pendientes cuando aparezca partido jugado
+    still_pending = {}
+    for key, p in pending.items():
+        if key in settled_keys:
+            continue
+        games = players_games.get(p["player"], [])
+        cat_key = CAT_LABEL_TO_KEY.get(p["category"])
+        matched_game = None
+
+        for g in games:
+            g_date = str(g.get("date") or "")
+            g_opp = str(g.get("opp") or "")
+            # Coincidencia por fecha local o día siguiente UTC del partido
+            if g_date == p["date"] or (p.get("opp") and g_opp == p["opp"] and g_date >= p["date"]):
+                # Evitar liquidar un juego que ya existía antes de crear el pick
+                g_dt = parse_iso_dt(g.get("game_dt_iso") or g_date)
+                created_dt = parse_iso_dt(p.get("created_at_utc"))
+                if created_dt and g_dt and (g_dt + timedelta(hours=3)) < created_dt:
+                    continue
+                matched_game = g
+                break
+
+        if matched_game and cat_key:
+            actual = matched_game.get(cat_key, 0.0)
+            line = float(p["line"])
+            hit = actual >= line
+            record = {
+                **p,
+                "actual": actual,
+                "hit": hit,
+                "game_date": matched_game.get("date"),
+                "settled_at_utc": now_utc.isoformat(),
+            }
+            settled.append(record)
+            settled_keys.add(key)
+        else:
+            # Expirar picks muy viejos (> 5 días) sin resolución
+            p_dt = parse_iso_dt(p.get("date"))
+            if p_dt and (now_utc - p_dt).days > 5:
+                continue
+            still_pending[key] = p
+
+    # Mantener historial acotado a los últimos 1000 picks resueltos
+    settled = settled[-1000:]
+    history["pending"] = still_pending
+    history["settled"] = settled
+
+    # 3. Calcular resumen de rendimiento
+    total_settled = len(settled)
+    total_hits = sum(1 for s in settled if s.get("hit"))
+    overall_rate = round((total_hits / total_settled) * 100, 1) if total_settled else 0.0
+
+    daily_records = [s for s in settled if s.get("date") == local_today_str]
+    daily_settled = len(daily_records)
+    daily_hits = sum(1 for s in daily_records if s.get("hit"))
+    daily_rate = round((daily_hits / daily_settled) * 100, 1) if daily_settled else 0.0
+
+    by_category = {}
+    for c in CATEGORIES:
+        lbl = c["label"]
+        recs = [s for s in settled if s.get("category") == lbl]
+        cnt = len(recs)
+        hits = sum(1 for s in recs if s.get("hit"))
+        by_category[lbl] = {
+            "settled": cnt,
+            "hits": hits,
+            "hit_rate": round((hits / cnt) * 100, 1) if cnt else 0.0,
+        }
+
+    return {
+        "date": local_today_str,
+        "pending_count": len(still_pending),
+        "daily_settled": daily_settled,
+        "daily_hits": daily_hits,
+        "daily_hit_rate": daily_rate,
+        "total_settled": total_settled,
+        "total_hits": total_hits,
+        "overall_hit_rate": overall_rate,
+        "by_category": by_category,
+        "recent_settled": list(reversed(settled[-30:])),
+    }
+
+
 def main():
     now_utc = datetime.now(timezone.utc)
+    local_today_str = now_utc.astimezone(LOCAL_TZ).strftime("%Y-%m-%d")
     alerts = []
+    players_games = {}
     today_matchups = get_today_matchups(now_utc)
-    print(f"Equipos con partido pendiente/en juego hoy ({now_utc.astimezone(LOCAL_TZ).strftime('%Y-%m-%d')}): {len(today_matchups)}")
+    print(f"Equipos con partido pendiente/en juego hoy ({local_today_str}): {len(today_matchups)}")
     teams = get_all_teams()
     print(f"Equipos encontrados: {len(teams)}")
 
@@ -392,6 +529,7 @@ def main():
         if len(games_all) < 3:
             continue
 
+        players_games[item["name"]] = games_all
         last_5 = games_all[:5]
         team_key = norm_team(item["team"])
         today_info = today_matchups.get(team_key)
@@ -430,42 +568,4 @@ def main():
                     last_5, today_info, h2h_games, key, rest_info
                 )
                 windows = {
-                    "l5": calc_window(games_all[:5], key, 8, today_info, h2h_games, cap_streak=5),
-                    "l10": calc_window(games_all[:10], key, 8, today_info, h2h_games, cap_streak=10),
-                    "l15": calc_window(games_all[:15], key, 8, today_info, h2h_games, cap_streak=15),
-                    "l20": calc_window(games_all[:20], key, 8, today_info, h2h_games, cap_streak=20),
-                    "season": calc_window(games_all, key, 8, today_info, h2h_games, cap_streak=10),
-                }
-
-                alerts.append({
-                    "player": item["name"],
-                    "team": item["team"],
-                    "category": cat["label"],
-                    "avg": avg,
-                    "streak": streak,
-                    "probability": ai_ctx["model_prob"],
-                    "last_games": games,
-                    "description": desc,
-                    "reason": f"Lleva {streak} partido(s) bajo su promedio de {avg}",
-                    "plays_today": plays_today,
-                    "rest_hours": rest_info["rest_hours"],
-                    "last_game_iso": rest_info["last_game_iso"],
-                    "returning_from_absence": rest_info["returning_from_absence"],
-                    "ai_context": ai_ctx,
-                    "windows": windows,
-                })
-
-    payload = {
-        "updated_at": now_utc.strftime("%Y-%m-%d %H:%M UTC"),
-        "total_alerts": len(alerts),
-        "alerts": sorted(alerts, key=lambda x: (-int(x["plays_today"]), -x["streak"], -x["probability"])),
-    }
-
-    with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
-
-    print(f"Generadas {len(alerts)} alertas en data.json")
-
-
-if __name__ == "__main__":
-    main()
+                    "l5": calc_window(games_all[:5], key, 8, today_info, h2h_games, cap_st
