@@ -816,18 +816,6 @@
       "avg": 4.0,
       "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
     },
-    "Alperen Sengun|Asistencias|2026-12-27": {
-      "key": "Alperen Sengun|Asistencias|2026-12-27",
-      "player": "Alperen Sengun",
-      "team": "HOU",
-      "category": "Asistencias",
-      "date": "2026-12-27",
-      "opp": "OKC",
-      "line": 6,
-      "prob": 84,
-      "avg": 7.4,
-      "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
-    },
     "Marcus Smart|Asistencias|2026-12-27": {
       "key": "Marcus Smart|Asistencias|2026-12-27",
       "player": "Marcus Smart",
@@ -838,66 +826,6 @@
       "line": 2,
       "prob": 84,
       "avg": 3.4,
-      "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
-    },
-    "Fred VanVleet|Puntos|2026-12-27": {
-      "key": "Fred VanVleet|Puntos|2026-12-27",
-      "player": "Fred VanVleet",
-      "team": "HOU",
-      "category": "Puntos",
-      "date": "2026-12-27",
-      "opp": "OKC",
-      "line": 8,
-      "prob": 61,
-      "avg": 9.4,
-      "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
-    },
-    "Fred VanVleet|Asistencias|2026-12-27": {
-      "key": "Fred VanVleet|Asistencias|2026-12-27",
-      "player": "Fred VanVleet",
-      "team": "HOU",
-      "category": "Asistencias",
-      "date": "2026-12-27",
-      "opp": "OKC",
-      "line": 4,
-      "prob": 79,
-      "avg": 4.8,
-      "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
-    },
-    "Fred VanVleet|Triples|2026-12-27": {
-      "key": "Fred VanVleet|Triples|2026-12-27",
-      "player": "Fred VanVleet",
-      "team": "HOU",
-      "category": "Triples",
-      "date": "2026-12-27",
-      "opp": "OKC",
-      "line": 2,
-      "prob": 61,
-      "avg": 2.2,
-      "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
-    },
-    "Amen Thompson|Rebotes|2026-12-27": {
-      "key": "Amen Thompson|Rebotes|2026-12-27",
-      "player": "Amen Thompson",
-      "team": "HOU",
-      "category": "Rebotes",
-      "date": "2026-12-27",
-      "opp": "OKC",
-      "line": 7,
-      "prob": 61,
-      "avg": 7.6,
-      "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
-    },
-    "Amen Thompson|Asistencias|2026-12-27": {
-      "key": "Amen Thompson|Asistencias|2026-12-27",
-      "player": "Amen Thompson",
-      "team": "HOU",
-      "category": "Asistencias",
-      "date": "2026-12-27",
-      "opp": "OKC",
-      "line": 3,
-      "prob": 69,
-      "avg": 3.8,
       "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
     },
     "Pascal Siakam|Puntos|2026-12-27": {
@@ -1896,18 +1824,6 @@
       "avg": 1.4,
       "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
     },
-    "Jared McCain|Asistencias|2026-12-27": {
-      "key": "Jared McCain|Asistencias|2026-12-27",
-      "player": "Jared McCain",
-      "team": "OKC",
-      "category": "Asistencias",
-      "date": "2026-12-27",
-      "opp": "HOU",
-      "line": 1,
-      "prob": 68,
-      "avg": 2.4,
-      "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
-    },
     "Tristan da Silva|Rebotes|2026-12-27": {
       "key": "Tristan da Silva|Rebotes|2026-12-27",
       "player": "Tristan da Silva",
@@ -2689,5 +2605,118 @@
       "created_at_utc": "2026-12-27T10:31:48.589048+00:00"
     }
   },
-  "settled": []
+  "settled": [
+    {
+      "key": "Alperen Sengun|Asistencias|2026-12-27",
+      "player": "Alperen Sengun",
+      "team": "HOU",
+      "category": "Asistencias",
+      "date": "2026-12-27",
+      "opp": "OKC",
+      "line": 6,
+      "prob": 84,
+      "avg": 7.4,
+      "created_at_utc": "2026-12-27T10:31:48.589048+00:00",
+      "actual": 4.0,
+      "hit": false,
+      "game_date": "2026-12-27",
+      "settled_at_utc": "2026-12-27T23:29:49.335648+00:00"
+    },
+    {
+      "key": "Fred VanVleet|Puntos|2026-12-27",
+      "player": "Fred VanVleet",
+      "team": "HOU",
+      "category": "Puntos",
+      "date": "2026-12-27",
+      "opp": "OKC",
+      "line": 8,
+      "prob": 61,
+      "avg": 9.4,
+      "created_at_utc": "2026-12-27T10:31:48.589048+00:00",
+      "actual": 8.0,
+      "hit": true,
+      "game_date": "2026-12-27",
+      "settled_at_utc": "2026-12-27T23:29:49.335648+00:00"
+    },
+    {
+      "key": "Fred VanVleet|Asistencias|2026-12-27",
+      "player": "Fred VanVleet",
+      "team": "HOU",
+      "category": "Asistencias",
+      "date": "2026-12-27",
+      "opp": "OKC",
+      "line": 4,
+      "prob": 79,
+      "avg": 4.8,
+      "created_at_utc": "2026-12-27T10:31:48.589048+00:00",
+      "actual": 5.0,
+      "hit": true,
+      "game_date": "2026-12-27",
+      "settled_at_utc": "2026-12-27T23:29:49.335648+00:00"
+    },
+    {
+      "key": "Fred VanVleet|Triples|2026-12-27",
+      "player": "Fred VanVleet",
+      "team": "HOU",
+      "category": "Triples",
+      "date": "2026-12-27",
+      "opp": "OKC",
+      "line": 2,
+      "prob": 61,
+      "avg": 2.2,
+      "created_at_utc": "2026-12-27T10:31:48.589048+00:00",
+      "actual": 2.0,
+      "hit": true,
+      "game_date": "2026-12-27",
+      "settled_at_utc": "2026-12-27T23:29:49.335648+00:00"
+    },
+    {
+      "key": "Amen Thompson|Rebotes|2026-12-27",
+      "player": "Amen Thompson",
+      "team": "HOU",
+      "category": "Rebotes",
+      "date": "2026-12-27",
+      "opp": "OKC",
+      "line": 7,
+      "prob": 61,
+      "avg": 7.6,
+      "created_at_utc": "2026-12-27T10:31:48.589048+00:00",
+      "actual": 10.0,
+      "hit": true,
+      "game_date": "2026-12-27",
+      "settled_at_utc": "2026-12-27T23:29:49.335648+00:00"
+    },
+    {
+      "key": "Amen Thompson|Asistencias|2026-12-27",
+      "player": "Amen Thompson",
+      "team": "HOU",
+      "category": "Asistencias",
+      "date": "2026-12-27",
+      "opp": "OKC",
+      "line": 3,
+      "prob": 69,
+      "avg": 3.8,
+      "created_at_utc": "2026-12-27T10:31:48.589048+00:00",
+      "actual": 2.0,
+      "hit": false,
+      "game_date": "2026-12-27",
+      "settled_at_utc": "2026-12-27T23:29:49.335648+00:00"
+    },
+    {
+      "key": "Jared McCain|Asistencias|2026-12-27",
+      "player": "Jared McCain",
+      "team": "OKC",
+      "category": "Asistencias",
+      "date": "2026-12-27",
+      "opp": "HOU",
+      "line": 1,
+      "prob": 68,
+      "avg": 2.4,
+      "created_at_utc": "2026-12-27T10:31:48.589048+00:00",
+      "actual": 5.0,
+      "hit": true,
+      "game_date": "2026-12-27",
+      "settled_at_utc": "2026-12-27T23:29:49.335648+00:00"
+    }
+  ]
 }
