@@ -568,4 +568,51 @@ def main():
                     last_5, today_info, h2h_games, key, rest_info
                 )
                 windows = {
-                    "l5": calc_window(games_all[:5], key, 8, today_info, h2h_games, cap_st
+                    "l5": calc_window(games_all[:5], key, 8, today_info, h2h_games, cap_streak=5),
+                    "l10": calc_window(games_all[:10], key, 8, today_info, h2h_games, cap_streak=10),
+                    "l15": calc_window(games_all[:15], key, 8, today_info, h2h_games, cap_streak=15),
+                    "l20": calc_window(games_all[:20], key, 8, today_info, h2h_games, cap_streak=20),
+                    "season": calc_window(games_all, key, 8, today_info, h2h_games, cap_streak=10),
+                }
+
+                alerts.append({
+                    "player": item["name"],
+                    "team": item["team"],
+                    "category": cat["label"],
+                    "avg": avg,
+                    "streak": streak,
+                    "probability": ai_ctx["model_prob"],
+                    "last_games": games,
+                    "description": desc,
+                    "reason": f"Lleva {streak} partido(s) bajo su promedio de {avg}",
+                    "plays_today": plays_today,
+                    "rest_hours": rest_info["rest_hours"],
+                    "last_game_iso": rest_info["last_game_iso"],
+                    "returning_from_absence": rest_info["returning_from_absence"],
+                    "ai_context": ai_ctx,
+                    "windows": windows,
+                })
+
+    history = load_picks_history()
+    performance = update_picks_history(history, alerts, players_games, local_today_str, now_utc)
+    save_picks_history(history)
+
+    payload = {
+        "updated_at": now_utc.strftime("%Y-%m-%d %H:%M UTC"),
+        "total_alerts": len(alerts),
+        "performance": performance,
+        "alerts": sorted(alerts, key=lambda x: (-int(x["plays_today"]), -x["streak"], -x["probability"])),
+    }
+
+    with open("data.json", "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+
+    print(f"Generadas {len(alerts)} alertas en data.json")
+    print(
+        f"Acierto hoy: {performance['daily_hits']}/{performance['daily_settled']} "
+        f"({performance['daily_hit_rate']}%) | Global: {performance['overall_hit_rate']}%"
+    )
+
+
+if __name__ == "__main__":
+    main()
