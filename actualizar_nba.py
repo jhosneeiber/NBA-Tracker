@@ -579,10 +579,10 @@ def main():
             time.sleep(0.1)
         starters = get_starters_from_event(eid, t["abbr"])
         for s in starters:
-            if s["id"] not in seen_ids:
-                     seen_ids.add(s["id"])
-                     players.append(s)
-         print(f"Titulares {t['abbr']}: {len(starters)}")
+         if s["id"] not in seen_ids:
+             seen_ids.add(s["id"])
+             players.append(s)
+     print(f"Titulares {t['abbr']}: {len(starters)}")
         
     print(f"Total titulares a revisar: {len(players)}")
 
