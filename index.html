@@ -148,7 +148,7 @@
     .modal-bg.open { display: flex; }
     .modal {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: 12px; max-width: 520px; width: 100%; padding: 16px;
+      border-radius: 12px; max-width: 540px; width: 100%; padding: 16px;
       max-height: 88vh; overflow-y: auto;
     }
     table { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin-top: 10px; }
@@ -208,8 +208,8 @@
       <option value="season">Temporada</option>
       <option value="l20">L20</option>
       <option value="l15">L15</option>
-      <option value="l10">L10</option>
-      <option value="l5" selected>L5</option>
+      <option value="l10" selected>L10</option>
+      <option value="l5">L5</option>
     </select>
   </div>
 
@@ -228,21 +228,55 @@
       return Boolean(a.ai_context && a.ai_context.next_opponent);
     }
 
+    function getMatchupLabel(a) {
+      var ctx = a.ai_context || {};
+      if (a.matchup_label) return a.matchup_label;
+      if (ctx.matchup_label) return ctx.matchup_label;
+      if (ctx.next_opponent) {
+        var cond = ctx.is_home === true ? 'Casa' : (ctx.is_home === false ? 'Visita' : '');
+        var prefix = ctx.is_home === true ? 'vs ' : '@ ';
+        return prefix + ctx.next_opponent + (cond ? ' (' + cond + ')' : '');
+      }
+      return null;
+    }
+
     function getWin(a, winKey) {
+      var ctx = a.ai_context || {};
       var w = (a.windows && a.windows[winKey]) ? a.windows[winKey] : null;
       return {
         avg: w ? w.avg : a.avg,
         streak: w ? w.streak : a.streak,
         probability: w ? w.probability : a.probability,
-        suggested_line: w ? w.suggested_line : (a.ai_context ? a.ai_context.suggested_line : '-'),
+        suggested_line: w ? w.suggested_line : ctx.suggested_line,
+        line_mode: (w && w.line_mode) ? w.line_mode : (ctx.line_mode || 'min'),
+        range_low: (w && w.range_low !== undefined) ? w.range_low : ctx.range_low,
+        range_high: (w && w.range_high !== undefined) ? w.range_high : ctx.range_high,
         games_count: w ? w.games_count : null
       };
+    }
+
+    function formatLineText(st) {
+      if (st.line_mode === 'range' && st.range_low !== null && st.range_low !== undefined && st.range_high !== null && st.range_high !== undefined) {
+        return 'Rango ' + st.range_low + '–' + st.range_high;
+      }
+      if (st.suggested_line !== null && st.suggested_line !== undefined) {
+        return st.suggested_line + '+';
+      }
+      return '-';
+    }
+
+    function formatHistoryLine(s) {
+      if (s.line_mode === 'range' && s.range_low !== null && s.range_low !== undefined && s.range_high !== null && s.range_high !== undefined) {
+        return s.range_low + '–' + s.range_high;
+      }
+      return (s.line !== undefined ? s.line : '-') + '+';
     }
 
     function buildTags(a) {
       var tags = [];
       if (playsToday(a)) {
-        tags.push('<span class="tag ok">Juega hoy</span>');
+        var mLabel = getMatchupLabel(a);
+        tags.push('<span class="tag ok">Hoy ' + (mLabel || 'Juega') + '</span>');
       } else {
         tags.push('<span class="tag">Sin juego hoy</span>');
       }
@@ -295,7 +329,7 @@
         return '<tr>' +
           '<td>' + s.player + ' <span style="color:var(--muted)">(' + s.team + ')</span></td>' +
           '<td>' + s.category + '</td>' +
-          '<td>' + s.line + '+</td>' +
+          '<td>' + formatHistoryLine(s) + '</td>' +
           '<td>' + s.actual + '</td>' +
           '<td>' + mark + '</td>' +
         '</tr>';
@@ -307,7 +341,7 @@
           PERF.daily_hits + '/' + PERF.daily_settled + ' (' + PERF.daily_hit_rate + '%) · ' +
           'Global: ' + PERF.total_hits + '/' + PERF.total_settled + ' (' + PERF.overall_hit_rate + '%)</div>' +
         '<div class="cat-grid">' + catHtml + '</div>' +
-        '<table><thead><tr><th>Jugador</th><th>Cat.</th><th>Línea</th><th>Real</th><th>Res.</th></tr></thead>' +
+        '<table><thead><tr><th>Jugador</th><th>Cat.</th><th>Est.</th><th>Real</th><th>Res.</th></tr></thead>' +
         '<tbody>' + rows + '</tbody></table>' +
         '<button class="close" onclick="closeModal()">Cerrar</button>';
       document.getElementById('modalBg').classList.add('open');
@@ -350,10 +384,14 @@
           '</div>';
         }).join('');
 
+        var subExtra = (st.line_mode === 'range')
+          ? (' · ' + formatLineText(st) + ' · Prob: ' + st.probability + '%')
+          : (' · Mín: ' + formatLineText(st));
+
         return '<div class="card" onclick="openModal(' + i + ')">' +
           '<div class="top"><span class="player">' + a.player + '</span><span class="badge">' + a.team + ' · ' + st.streak + ' bajo</span></div>' +
           buildTags(a) +
-          '<div class="sub">' + a.category + ' · Prom: ' + st.avg + ' · Prob: ' + st.probability + '%</div>' +
+          '<div class="sub">' + a.category + ' · Prom: ' + st.avg + subExtra + '</div>' +
           '<div class="games">' + gHtml + '</div>' +
           '<div class="summary">' + (a.description || '') + '</div>' +
         '</div>';
@@ -384,15 +422,17 @@
           var opp = ctx.next_opponent ? ctx.next_opponent : 'Sin rival hoy';
           var loc = ctx.is_home === true ? 'Local' : (ctx.is_home === false ? 'Visitante' : '-');
           var h2h = ctx.h2h_count ? (ctx.h2h_count + ' cruce(s) · prom. ' + ctx.h2h_avg) : 'Sin cruces recientes';
-          var line = (st.suggested_line !== null && st.suggested_line !== undefined) ? st.suggested_line : '-';
-          var mprob = (st.probability !== null && st.probability !== undefined) ? (st.probability + '%') : '-';
+          var estTxt = formatLineText(st);
+          var probLine = (st.line_mode === 'range' && st.probability !== null && st.probability !== undefined)
+            ? (' · <b>Prob. modelo:</b> ' + st.probability + '%')
+            : '';
           return '<div class="summary" style="margin-top:8px;opacity:.92;">' +
             '<b>Contexto:</b> ' + opp + ' (' + loc + ')' +
             (ctx.team_record ? ' · Equipo: ' + ctx.team_record : '') +
             (ctx.opp_record ? ' · Rival: ' + ctx.opp_record : '') +
             '<br><b>H2H:</b> ' + h2h +
-            ' · <b>Línea sugerida:</b> ' + line +
-            ' · <b>Prob. modelo:</b> ' + mprob +
+            ' · <b>Estimado:</b> ' + estTxt +
+            probLine +
             '</div>';
         })() +
         '<table><thead><tr><th>Fecha</th><th>Rival</th><th>Dato</th><th>Estado</th></tr></thead><tbody>' + rows + '</tbody></table>' +
@@ -409,8 +449,9 @@
       .then(function(data) {
         ALL = data.alertas || data.alerts || [];
         PERF = data.performance || null;
+        var baseTxt = data.window_base ? (' · Base ' + data.window_base) : '';
         document.getElementById('meta').textContent =
-          'Actualizado: ' + (data.actualizado_en || data.updated_at || '-') + ' · Alertas: ' + ALL.length;
+          'Actualizado: ' + (data.actualizado_en || data.updated_at || '-') + ' · Alertas: ' + ALL.length + baseTxt;
         renderPerf();
         render();
       })
