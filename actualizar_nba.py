@@ -52,7 +52,7 @@ def norm_team(abbr):
 
 def get_all_teams():
     data = fetch_json(TEAMS_URL)
-    teams = []³6
+    teams = []
     if not data:
         return teams
     for sp in data.get("sports", []):
