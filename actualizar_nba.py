@@ -52,7 +52,7 @@ def norm_team(abbr):
 
 def get_all_teams():
     data = fetch_json(TEAMS_URL)
-    teams = []
+    teams = []³6
     if not data:
         return teams
     for sp in data.get("sports", []):
@@ -580,10 +580,10 @@ def main():
         starters = get_starters_from_event(eid, t["abbr"])
         for s in starters:
             if s["id"] not in seen_ids:
-                                    seen_ids.add(s["id"])
-                    players.append(s)
-        print(f"Titulares {t['abbr']}: {len(starters)}")
-
+                     seen_ids.add(s["id"])
+                     players.append(s)
+         print(f"Titulares {t['abbr']}: {len(starters)}")
+        
     print(f"Total titulares a revisar: {len(players)}")
 
     for item in players:
