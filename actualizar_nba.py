@@ -488,7 +488,7 @@ def update_picks_history(history, alerts, players_games, local_today_str, now_ut
         "total_hits": total_hits,
         "overall_hit_rate": overall_rate,
         "by_category": by_category,
-        "recent_settled": list(reversed(settled[-30:])),
+        "recent_settled": list(reversed(settled[-300:])),
     }
 
 
