@@ -121,6 +121,7 @@
     .tag.ok { color: var(--ok); border-color: rgba(34,197,94,.4); }
     .tag.warn { color: var(--warn); border-color: rgba(245,158,11,.45); }
     .tag.bad { color: var(--bad); border-color: rgba(239,68,68,.45); }
+    .tag.role { color: var(--accent); border-color: rgba(56,189,248,.4); }
     .sub { color: var(--muted); font-size: 0.84rem; margin: 4px 0 10px; }
     .games {
       display: grid;
@@ -148,9 +149,32 @@
     .modal-bg.open { display: flex; }
     .modal {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: 12px; max-width: 540px; width: 100%; padding: 16px;
+      border-radius: 12px; max-width: 560px; width: 100%; padding: 16px;
       max-height: 88vh; overflow-y: auto;
     }
+    .hist-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin: 10px 0;
+    }
+    .pager {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .pager button {
+      background: var(--card2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .pager button:disabled { opacity: 0.45; cursor: not-allowed; }
     table { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin-top: 10px; }
     th, td { border-bottom: 1px solid var(--border); padding: 6px; text-align: left; }
     .cat-grid {
@@ -182,7 +206,7 @@
   </header>
 
   <div class="perf-row" id="perfRow">
-    <div class="perf-chip muted">Cargando acierto de picks...</div>
+    <div class="perf-chip muted">Cargando efectividad del día...</div>
   </div>
 
   <div class="controls">
@@ -222,6 +246,10 @@
   <script>
     var ALL = [];
     var PERF = null;
+    var HIST_DATES = [];
+    var HIST_PAGE = 0;
+    var HIST_CAT = '';
+    var HIST_RES = 'all';
 
     function playsToday(a) {
       if (typeof a.plays_today === 'boolean') return a.plays_today;
@@ -280,6 +308,12 @@
       } else {
         tags.push('<span class="tag">Sin juego hoy</span>');
       }
+      var roleFit = a.role_fit || (a.ai_context && a.ai_context.role_fit);
+      if (roleFit === 'natural') {
+        tags.push('<span class="tag role">Rol natural</span>');
+      } else if (roleFit === 'secundario') {
+        tags.push('<span class="tag warn">Secundario</span>');
+      }
       if (a.returning_from_absence) {
         tags.push('<span class="tag bad">Regreso / Ausencia</span>');
       }
@@ -297,34 +331,65 @@
     function renderPerf() {
       var el = document.getElementById('perfRow');
       if (!PERF) {
-        el.innerHTML = '<div class="perf-chip muted">Historial de acierto pendiente de la próxima actualización.</div>';
+        el.innerHTML = '<div class="perf-chip muted">Efectividad del día pendiente de la próxima actualización.</div>';
         return;
       }
       var dailyTxt = PERF.daily_settled
         ? '<b>' + PERF.daily_hits + '/' + PERF.daily_settled + ' (' + PERF.daily_hit_rate + '%)</b>'
         : 'Sin liquidar aún';
-      var globalTxt = PERF.total_settled
-        ? '<b>' + PERF.total_hits + '/' + PERF.total_settled + ' (' + PERF.overall_hit_rate + '%)</b>'
-        : '0/0 (0%)';
 
       el.innerHTML =
-        '<div class="perf-chip">Hoy: ' + dailyTxt + '</div>' +
-        '<div class="perf-chip">Global: ' + globalTxt + '</div>' +
+        '<div class="perf-chip">Hoy (' + (PERF.date || '-') + '): ' + dailyTxt + '</div>' +
         '<div class="perf-chip muted">Pendientes: ' + (PERF.pending_count || 0) + '</div>' +
-        '<button class="btn-hist" onclick="openHistoryModal()">Ver historial</button>';
+        '<button class="btn-hist" onclick="openHistoryModal(0)">Historial por día</button>';
     }
 
-    function openHistoryModal() {
+    function buildHistoryDates() {
+      var byDate = (PERF && PERF.by_date) ? PERF.by_date : {};
+      var dates = Object.keys(byDate).sort().reverse();
+      if (PERF && PERF.date && dates.indexOf(PERF.date) === -1) {
+        dates.unshift(PERF.date);
+      }
+      if (!dates.length && PERF) {
+        dates = [PERF.date || 'Hoy'];
+      }
+      HIST_DATES = dates;
+    }
+
+    function getDayData(dateKey) {
+      var byDate = (PERF && PERF.by_date) ? PERF.by_date : {};
+      if (byDate[dateKey]) return byDate[dateKey];
+      return {
+        date: dateKey,
+        settled: PERF ? (PERF.daily_settled || 0) : 0,
+        hits: PERF ? (PERF.daily_hits || 0) : 0,
+        hit_rate: PERF ? (PERF.daily_hit_rate || 0) : 0,
+        by_category: PERF ? (PERF.by_category || {}) : {},
+        items: (PERF && PERF.recent_settled) ? PERF.recent_settled.filter(function(s) { return s.date === dateKey; }) : []
+      };
+    }
+
+    function openHistoryModal(pageIdx) {
       if (!PERF) return;
-      var byCat = PERF.by_category || {};
-      var catHtml = Object.keys(byCat).map(function(k) {
-        var c = byCat[k];
-        return '<div class="cat-box"><b>' + k + '</b><br>' +
-          c.hits + '/' + c.settled + ' (' + c.hit_rate + '%)</div>';
+      buildHistoryDates();
+      HIST_PAGE = Math.max(0, Math.min(pageIdx || 0, Math.max(0, HIST_DATES.length - 1)));
+      var dateKey = HIST_DATES[HIST_PAGE] || (PERF.date || '-');
+      var day = getDayData(dateKey);
+
+      var cats = ['Puntos', 'Rebotes', 'Asistencias', 'Triples'];
+      var catHtml = cats.map(function(k) {
+        var c = (day.by_category && day.by_category[k]) ? day.by_category[k] : { hits: 0, settled: 0, hit_rate: 0 };
+        return '<div class="cat-box"><b>' + k + '</b><br>' + c.hits + '/' + c.settled + ' (' + c.hit_rate + '%)</div>';
       }).join('');
 
-      var settled = PERF.recent_settled || [];
-      var rows = settled.length ? settled.map(function(s) {
+      var items = (day.items || []).filter(function(s) {
+        if (HIST_CAT && s.category !== HIST_CAT) return false;
+        if (HIST_RES === 'hit' && !s.hit) return false;
+        if (HIST_RES === 'miss' && s.hit) return false;
+        return true;
+      });
+
+      var rows = items.length ? items.map(function(s) {
         var mark = s.hit ? '<span style="color:var(--ok)">✅</span>' : '<span style="color:var(--bad)">❌</span>';
         return '<tr>' +
           '<td>' + s.player + ' <span style="color:var(--muted)">(' + s.team + ')</span></td>' +
@@ -333,13 +398,33 @@
           '<td>' + s.actual + '</td>' +
           '<td>' + mark + '</td>' +
         '</tr>';
-      }).join('') : '<tr><td colspan="5" style="color:var(--muted)">Aún no hay picks liquidados.</td></tr>';
+      }).join('') : '<tr><td colspan="5" style="color:var(--muted)">Sin picks para este filtro en esta fecha.</td></tr>';
+
+      var pageLabel = HIST_PAGE === 0 ? 'Hoy' : ('Página ' + (HIST_PAGE + 1) + ' · Día anterior');
 
       document.getElementById('modal').innerHTML =
-        '<h3 style="margin:0">Historial y % de acierto</h3>' +
-        '<div class="sub">Hoy (' + (PERF.date || '-') + '): ' +
-          PERF.daily_hits + '/' + PERF.daily_settled + ' (' + PERF.daily_hit_rate + '%) · ' +
-          'Global: ' + PERF.total_hits + '/' + PERF.total_settled + ' (' + PERF.overall_hit_rate + '%)</div>' +
+        '<h3 style="margin:0">Historial · ' + dateKey + '</h3>' +
+        '<div class="sub">' + pageLabel + ' · Acierto: ' + day.hits + '/' + day.settled + ' (' + day.hit_rate + '%)</div>' +
+        '<div class="hist-toolbar">' +
+          '<div class="pager">' +
+            '<button ' + (HIST_PAGE <= 0 ? 'disabled' : '') + ' onclick="openHistoryModal(' + (HIST_PAGE - 1) + ')">← Día reciente</button>' +
+            '<button ' + (HIST_PAGE >= HIST_DATES.length - 1 ? 'disabled' : '') + ' onclick="openHistoryModal(' + (HIST_PAGE + 1) + ')">Día anterior →</button>' +
+          '</div>' +
+          '<div style="display:flex;gap:6px;">' +
+            '<select id="hCat" onchange="HIST_CAT=this.value;openHistoryModal(HIST_PAGE)">' +
+              '<option value="">Todas</option>' +
+              '<option value="Puntos"' + (HIST_CAT === 'Puntos' ? ' selected' : '') + '>Puntos</option>' +
+              '<option value="Rebotes"' + (HIST_CAT === 'Rebotes' ? ' selected' : '') + '>Rebotes</option>' +
+              '<option value="Asistencias"' + (HIST_CAT === 'Asistencias' ? ' selected' : '') + '>Asistencias</option>' +
+              '<option value="Triples"' + (HIST_CAT === 'Triples' ? ' selected' : '') + '>Triples</option>' +
+            '</select>' +
+            '<select id="hRes" onchange="HIST_RES=this.value;openHistoryModal(HIST_PAGE)">' +
+              '<option value="all"' + (HIST_RES === 'all' ? ' selected' : '') + '>Todos</option>' +
+              '<option value="hit"' + (HIST_RES === 'hit' ? ' selected' : '') + '>Aciertos</option>' +
+              '<option value="miss"' + (HIST_RES === 'miss' ? ' selected' : '') + '>Fallos</option>' +
+            '</select>' +
+          '</div>' +
+        '</div>' +
         '<div class="cat-grid">' + catHtml + '</div>' +
         '<table><thead><tr><th>Jugador</th><th>Cat.</th><th>Est.</th><th>Real</th><th>Res.</th></tr></thead>' +
         '<tbody>' + rows + '</tbody></table>' +
