@@ -12,12 +12,29 @@ CATEGORIES = [
 ]
 CAT_LABEL_TO_KEY = {c["label"]: c["key"] for c in CATEGORIES}
 
+# Umbrales mínimos de promedio L10 para generar alerta
+MIN_CAT_AVG = {
+    "PTS": 8.0,
+    "AST": 4.0,
+    "REB": 4.0,
+    "FG3M": 2.2,
+}
+
 # Umbrales mínimos para mostrar rango estimado (cantidades elevadas)
 HIGH_VOLUME_THRESHOLDS = {
     "PTS": 15.0,
     "REB": 6.0,
     "AST": 5.0,
     "FG3M": 2.0,
+}
+
+# Perfil opcional por rol/franquicia
+ROLE_PROFILES = {
+    "LeBron James": {"core": ["PTS", "REB", "AST"], "franchise": True},
+    "Luka Doncic": {"core": ["PTS", "REB", "AST", "FG3M"], "franchise": True},
+    "Trae Young": {"core": ["AST", "PTS"], "franchise": True},
+    "Victor Wembanyama": {"core": ["PTS", "REB"], "franchise": True},
+    "Zion Williamson": {"core": ["PTS", "REB"], "franchise": True},
 }
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (NBA-Tracker/1.0)", "Accept": "application/json"}
@@ -43,11 +60,26 @@ def fetch_json(url, timeout=15):
 
 def norm_team(abbr):
     mapping = {
-        "GS": "GSW", "NY": "NYK", "SA": "SAS", "NO": "NOP",
-        "WSH": "WAS", "UTAH": "UTA", "PHO": "PHX", "BRK": "BKN",
+        "GS": "GSW", "NY": "NYK", "SA": "SAS",
+        "NO": "NOP", "WSH": "WAS", "UTAH": "UTA", "PHO": "PHX",
+        "BRK": "BKN",
     }
     a = str(abbr or "").upper().strip()
     return mapping.get(a, a)
+
+
+def get_role_meta(player_name, key):
+    prof = ROLE_PROFILES.get(player_name)
+    if not prof:
+        return {"role_fit": "normal", "is_franchise": False, "score_delta": 0}
+    in_core = key in prof.get("core", [])
+    is_franchise = bool(prof.get("franchise"))
+    delta = (8 if in_core else -12) + (5 if is_franchise else 0)
+    return {
+        "role_fit": "natural" if in_core else "secundario",
+        "is_franchise": is_franchise,
+        "score_delta": delta,
+    }
 
 
 def get_all_teams():
@@ -191,6 +223,7 @@ def extract_games(gamelog_data, limit=82):
         return []
     labels = [str(x).upper() for x in (gamelog_data.get("labels") or gamelog_data.get("names") or [])]
     events_meta = gamelog_data.get("events") or {}
+
     rows = []
 
     def walk(node):
@@ -315,10 +348,10 @@ def compute_line_recommendation(key, avg, games_slice):
     }
 
 
-def build_scouting_text(player, team, cat_label, avg, streak, last_10, today_info, h2h_games, key, rest_info):
+def build_scouting_text(player, team, cat_label, avg, streak, last_10, today_info, h2h_games, key, rest_info, role_meta):
     rec = compute_line_recommendation(key, avg, last_10)
     suggested = rec["suggested_line"]
-    prob = 54 + streak * 6
+    prob = 54 + streak * 6 + role_meta.get("score_delta", 0)
 
     parts = [
         f"{player} ({team}) promedia {avg} {cat_label.lower()} en sus últimos {len(last_10)} juegos y llega con {streak} bajo su promedio."
@@ -328,7 +361,7 @@ def build_scouting_text(player, team, cat_label, avg, streak, last_10, today_inf
         parts.append("Alerta: posible regreso tras ausencia/lesión.")
         prob -= 6
     if rest_info["rest_hours"] is not None:
-        parts.append(f"{rest_info['rest_hours']}h de descanso.")
+        parts.append(f"{rest_info['rest_hours']} h de descanso.")
 
     opp = None
     next_game_iso = None
@@ -383,10 +416,12 @@ def build_scouting_text(player, team, cat_label, avg, streak, last_10, today_inf
         "range_low": rec["range_low"],
         "range_high": rec["range_high"],
         "model_prob": prob,
+        "role_fit": role_meta.get("role_fit", "normal"),
+        "is_franchise": role_meta.get("is_franchise", False),
     }
 
 
-def calc_window(games_slice, key, streak_bonus=6, today_info=None, h2h_games=None, cap_streak=None):
+def calc_window(games_slice, key, streak_bonus=6, today_info=None, h2h_games=None, cap_streak=None, score_delta=0):
     if not games_slice:
         return None
     vals = [g[key] for g in games_slice]
@@ -403,7 +438,7 @@ def calc_window(games_slice, key, streak_bonus=6, today_info=None, h2h_games=Non
         streak = min(streak, cap_streak)
     rec = compute_line_recommendation(key, avg, games_slice)
     suggested = rec["suggested_line"]
-    prob = 54 + streak * streak_bonus
+    prob = 54 + streak * streak_bonus + score_delta
     if today_info and today_info.get("is_home"):
         prob += 3
     if h2h_games:
@@ -490,7 +525,7 @@ def update_picks_history(history, alerts, players_games, local_today_str, now_ut
         for g in games:
             g_date = str(g.get("date") or "")
             g_opp = str(g.get("opp") or "")
-            if g_date == p["date"] or (p.get("opp") and g_opp == p["opp"] and g_date >= p["date"]):
+            if g_date == p["date"] or (g_opp == p["opp"] and g_date >= p["date"]):
                 g_dt = parse_iso_dt(g.get("game_dt_iso") or g_date)
                 created_dt = parse_iso_dt(p.get("created_at_utc"))
                 if created_dt and g_dt and (g_dt + timedelta(hours=3)) < created_dt:
@@ -542,6 +577,29 @@ def update_picks_history(history, alerts, players_games, local_today_str, now_ut
             "hit_rate": round((hits / cnt) * 100, 1) if cnt else 0.0,
         }
 
+    by_date = {}
+    for s in settled:
+        d = s.get("date") or local_today_str
+        bucket = by_date.setdefault(
+            d,
+            {"date": d, "settled": 0, "hits": 0, "hit_rate": 0.0, "by_category": {}, "items": []},
+        )
+        bucket["settled"] += 1
+        if s.get("hit"):
+            bucket["hits"] += 1
+        cat_name = s.get("category", "General")
+        cb = bucket["by_category"].setdefault(cat_name, {"settled": 0, "hits": 0, "hit_rate": 0.0})
+        cb["settled"] += 1
+        if s.get("hit"):
+            cb["hits"] += 1
+        bucket["items"].append(s)
+
+    for d, bucket in by_date.items():
+        bucket["hit_rate"] = round((bucket["hits"] / bucket["settled"]) * 100, 1) if bucket["settled"] else 0.0
+        bucket["items"] = list(reversed(bucket["items"]))
+        for cat_name, cb in bucket["by_category"].items():
+            cb["hit_rate"] = round((cb["hits"] / cb["settled"]) * 100, 1) if cb["settled"] else 0.0
+
     return {
         "date": local_today_str,
         "pending_count": len(still_pending),
@@ -552,6 +610,7 @@ def update_picks_history(history, alerts, players_games, local_today_str, now_ut
         "total_hits": total_hits,
         "overall_hit_rate": overall_rate,
         "by_category": by_category,
+        "by_date": by_date,
         "recent_settled": list(reversed(settled[-300:])),
     }
 
@@ -606,7 +665,7 @@ def main():
             key = cat["key"]
             vals = [g[key] for g in last_10]
             avg = round(sum(vals) / len(vals), 1)
-            if avg <= 0.5:
+            if avg < MIN_CAT_AVG.get(key, 0.5):
                 continue
 
             streak = 0
@@ -615,6 +674,10 @@ def main():
                     streak += 1
                 else:
                     break
+
+            role_meta = get_role_meta(item["name"], key)
+            if role_meta["role_fit"] == "secundario" and streak < 2:
+                continue
 
             if streak >= 1:
                 games = [
@@ -626,19 +689,18 @@ def main():
                     }
                     for g in last_10
                 ]
-
                 desc, ai_ctx = build_scouting_text(
                     item["name"], item["team"], cat["label"], avg, streak,
-                    last_10, today_info, h2h_games, key, rest_info
+                    last_10, today_info, h2h_games, key, rest_info, role_meta
                 )
+                delta = role_meta.get("score_delta", 0)
                 windows = {
-                    "l5": calc_window(games_all[:5], key, 6, today_info, h2h_games, cap_streak=5),
-                    "l10": calc_window(games_all[:10], key, 6, today_info, h2h_games, cap_streak=10),
-                    "l15": calc_window(games_all[:15], key, 6, today_info, h2h_games, cap_streak=15),
-                    "l20": calc_window(games_all[:20], key, 6, today_info, h2h_games, cap_streak=20),
-                    "season": calc_window(games_all, key, 6, today_info, h2h_games, cap_streak=10),
+                    "l5": calc_window(games_all[:5], key, 6, today_info, h2h_games, cap_streak=5, score_delta=delta),
+                    "l10": calc_window(games_all[:10], key, 6, today_info, h2h_games, cap_streak=10, score_delta=delta),
+                    "l15": calc_window(games_all[:15], key, 6, today_info, h2h_games, cap_streak=15, score_delta=delta),
+                    "l20": calc_window(games_all[:20], key, 6, today_info, h2h_games, cap_streak=20, score_delta=delta),
+                    "season": calc_window(games_all, key, 6, today_info, h2h_games, cap_streak=10, score_delta=delta),
                 }
-
                 alerts.append({
                     "player": item["name"],
                     "team": item["team"],
@@ -654,6 +716,8 @@ def main():
                     "rest_hours": rest_info["rest_hours"],
                     "last_game_iso": rest_info["last_game_iso"],
                     "returning_from_absence": rest_info["returning_from_absence"],
+                    "role_fit": role_meta["role_fit"],
+                    "is_franchise": role_meta["is_franchise"],
                     "ai_context": ai_ctx,
                     "windows": windows,
                 })
@@ -667,9 +731,11 @@ def main():
         "window_base": "L10",
         "total_alerts": len(alerts),
         "performance": performance,
-        "alerts": sorted(alerts, key=lambda x: (-int(x["plays_today"]), -x["streak"], -x["probability"])),
+        "alerts": sorted(
+            alerts,
+            key=lambda x: (-int(x["plays_today"]), -x.get("ai_context", {}).get("role_fit", "") == "natural", -x["streak"], -x["probability"]),
+        ),
     }
-
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
