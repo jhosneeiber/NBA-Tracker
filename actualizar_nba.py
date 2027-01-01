@@ -732,8 +732,12 @@ def main():
         "total_alerts": len(alerts),
         "performance": performance,
         "alerts": sorted(
-            alerts,
-            key=lambda x: (-int(x["plays_today"]), -x.get("ai_context", {}).get("role_fit", "") == "natural", -x["streak"], -x["probability"]),
+         alerts,
+         key=lambda x: (
+             -int(bool(x["plays_today"])),
+             0 if x.get("role_fit") == "natural" else 1,
+             -x["streak"],
+             -x["probability"],
         ),
     }
     with open("data.json", "w", encoding="utf-8") as f:
