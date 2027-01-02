@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 13:43 UTC",
+  "updated_at": "2027-01-02 14:32 UTC",
   "window_base": "L10",
   "total_alerts": 157,
   "performance": {
@@ -21254,11 +21254,11 @@
           "hit": true
         }
       ],
-      "description": "Luka Doncic (LAL) promedia 5.2 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega de visita (26-8) contra CHI (13-20). Lectura analista: entre 4 y 5 triples esperados (73% estimado).",
+      "description": "Luka Doncic (LAL) promedia 5.2 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 35 h de descanso. Hoy juega de visita (26-8) contra CHI (13-20). Lectura analista: entre 4 y 5 triples esperados (73% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 5.2",
       "plays_today": true,
       "matchup_label": "@ CHI (Visita)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "natural",
@@ -21403,11 +21403,11 @@
           "hit": true
         }
       ],
-      "description": "LaMelo Ball (MIN) promedia 7.6 asistencias en sus últimos 10 juegos y llega con 4 bajo su promedio. 38 h de descanso. Hoy juega de visita (22-13) contra IND (15-19). En sus últimos 1 cruce(s) vs IND promedió 7.0 asistencias. Lectura analista: entre 5 y 7 asistencias esperados (84% estimado).",
+      "description": "LaMelo Ball (MIN) promedia 7.6 asistencias en sus últimos 10 juegos y llega con 4 bajo su promedio. 39 h de descanso. Hoy juega de visita (22-13) contra IND (15-19). En sus últimos 1 cruce(s) vs IND promedió 7.0 asistencias. Lectura analista: entre 5 y 7 asistencias esperados (84% estimado).",
       "reason": "Lleva 4 partido(s) bajo su promedio L10 de 7.6",
       "plays_today": true,
       "matchup_label": "@ IND (Visita)",
-      "rest_hours": 38,
+      "rest_hours": 39,
       "last_game_iso": "2026-12-31T23:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -21552,11 +21552,11 @@
           "hit": true
         }
       ],
-      "description": "Jamal Murray (DEN) promedia 4.4 rebotes en sus últimos 10 juegos y llega con 4 bajo su promedio. 38 h de descanso. Hoy juega en casa (19-13) contra NYK (17-17). Lectura analista: al menos 3 rebotes.",
+      "description": "Jamal Murray (DEN) promedia 4.4 rebotes en sus últimos 10 juegos y llega con 4 bajo su promedio. 39 h de descanso. Hoy juega en casa (19-13) contra NYK (17-17). Lectura analista: al menos 3 rebotes.",
       "reason": "Lleva 4 partido(s) bajo su promedio L10 de 4.4",
       "plays_today": true,
       "matchup_label": "vs NYK (Casa)",
-      "rest_hours": 38,
+      "rest_hours": 39,
       "last_game_iso": "2026-12-31T23:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -21701,11 +21701,11 @@
           "hit": true
         }
       ],
-      "description": "Aday Mara (OKC) promedia 14.2 puntos en sus últimos 10 juegos y llega con 4 bajo su promedio. 34 h de descanso. Hoy juega en casa (20-14) contra UTA (9-26). Lectura analista: al menos 13 puntos.",
+      "description": "Aday Mara (OKC) promedia 14.2 puntos en sus últimos 10 juegos y llega con 4 bajo su promedio. 35 h de descanso. Hoy juega en casa (20-14) contra UTA (9-26). Lectura analista: al menos 13 puntos.",
       "reason": "Lleva 4 partido(s) bajo su promedio L10 de 14.2",
       "plays_today": true,
       "matchup_label": "vs UTA (Casa)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -21850,11 +21850,11 @@
           "hit": false
         }
       ],
-      "description": "Jaden McDaniels (MIN) promedia 5.8 rebotes en sus últimos 10 juegos y llega con 4 bajo su promedio. 38 h de descanso. Hoy juega de visita (22-13) contra IND (15-19). En sus últimos 1 cruce(s) vs IND promedió 3.0 rebotes. Lectura analista: al menos 5 rebotes.",
+      "description": "Jaden McDaniels (MIN) promedia 5.8 rebotes en sus últimos 10 juegos y llega con 4 bajo su promedio. 39 h de descanso. Hoy juega de visita (22-13) contra IND (15-19). En sus últimos 1 cruce(s) vs IND promedió 3.0 rebotes. Lectura analista: al menos 5 rebotes.",
       "reason": "Lleva 4 partido(s) bajo su promedio L10 de 5.8",
       "plays_today": true,
       "matchup_label": "@ IND (Visita)",
-      "rest_hours": 38,
+      "rest_hours": 39,
       "last_game_iso": "2026-12-31T23:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -21999,11 +21999,11 @@
           "hit": false
         }
       ],
-      "description": "Neemias Queta (BOS) promedia 7.6 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 8 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 16.0 rebotes. Lectura analista: entre 5 y 7 rebotes esperados (78% estimado).",
+      "description": "Neemias Queta (BOS) promedia 7.6 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 9 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 16.0 rebotes. Lectura analista: entre 5 y 7 rebotes esperados (78% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 7.6",
       "plays_today": true,
       "matchup_label": "@ POR (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -22148,11 +22148,11 @@
           "hit": true
         }
       ],
-      "description": "Baylor Scheierman (BOS) promedia 2.2 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 8 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 2.0 triples. Lectura analista: entre 1 y 2 triples esperados (78% estimado).",
+      "description": "Baylor Scheierman (BOS) promedia 2.2 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 9 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 2.0 triples. Lectura analista: entre 1 y 2 triples esperados (78% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 2.2",
       "plays_today": true,
       "matchup_label": "@ POR (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -22297,11 +22297,11 @@
           "hit": false
         }
       ],
-      "description": "James Harden (CLE) promedia 3.1 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 39 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 2.0 triples. Lectura analista: entre 2 y 3 triples esperados (78% estimado).",
+      "description": "James Harden (CLE) promedia 3.1 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 40 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 2.0 triples. Lectura analista: entre 2 y 3 triples esperados (78% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 3.1",
       "plays_today": true,
       "matchup_label": "@ CHA (Visita)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -22446,11 +22446,11 @@
           "hit": false
         }
       ],
-      "description": "Darius Acuff Jr. (SAC) promedia 7.4 asistencias en sus últimos 10 juegos y llega con 3 bajo su promedio. 36 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 5.0 asistencias. Lectura analista: entre 5 y 7 asistencias esperados (78% estimado).",
+      "description": "Darius Acuff Jr. (SAC) promedia 7.4 asistencias en sus últimos 10 juegos y llega con 3 bajo su promedio. 37 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 5.0 asistencias. Lectura analista: entre 5 y 7 asistencias esperados (78% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 7.4",
       "plays_today": true,
       "matchup_label": "@ PHX (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -22595,11 +22595,11 @@
           "hit": true
         }
       ],
-      "description": "Moussa Diabate (CHA) promedia 8.7 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 41 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: entre 6 y 8 rebotes esperados (75% estimado).",
+      "description": "Moussa Diabate (CHA) promedia 8.7 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 42 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: entre 6 y 8 rebotes esperados (75% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 8.7",
       "plays_today": true,
       "matchup_label": "vs CLE (Casa)",
-      "rest_hours": 41,
+      "rest_hours": 42,
       "last_game_iso": "2026-12-31T20:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -22744,11 +22744,11 @@
           "hit": false
         }
       ],
-      "description": "Brandon Miller (CHA) promedia 4.1 asistencias en sus últimos 10 juegos y llega con 3 bajo su promedio. 41 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: al menos 3 asistencias.",
+      "description": "Brandon Miller (CHA) promedia 4.1 asistencias en sus últimos 10 juegos y llega con 3 bajo su promedio. 42 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: al menos 3 asistencias.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 4.1",
       "plays_today": true,
       "matchup_label": "vs CLE (Casa)",
-      "rest_hours": 41,
+      "rest_hours": 42,
       "last_game_iso": "2026-12-31T20:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -22893,11 +22893,11 @@
           "hit": true
         }
       ],
-      "description": "Isaac Okoro (CHI) promedia 9.3 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 58 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: al menos 8 puntos.",
+      "description": "Isaac Okoro (CHI) promedia 9.3 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 59 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: al menos 8 puntos.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 9.3",
       "plays_today": true,
       "matchup_label": "vs LAL (Casa)",
-      "rest_hours": 58,
+      "rest_hours": 59,
       "last_game_iso": "2026-12-31T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -23042,11 +23042,11 @@
           "hit": false
         }
       ],
-      "description": "Yaxel Lendeborg (GSW) promedia 4.9 asistencias en sus últimos 10 juegos y llega con 3 bajo su promedio. 56 h de descanso. Hoy juega en casa (17-17) contra BKN (13-21). Lectura analista: al menos 4 asistencias.",
+      "description": "Yaxel Lendeborg (GSW) promedia 4.9 asistencias en sus últimos 10 juegos y llega con 3 bajo su promedio. 57 h de descanso. Hoy juega en casa (17-17) contra BKN (13-21). Lectura analista: al menos 4 asistencias.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 4.9",
       "plays_today": true,
       "matchup_label": "vs BKN (Casa)",
-      "rest_hours": 56,
+      "rest_hours": 57,
       "last_game_iso": "2026-12-31T05:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -23191,11 +23191,11 @@
           "hit": true
         }
       ],
-      "description": "Brandin Podziemski (GSW) promedia 4.2 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 56 h de descanso. Hoy juega en casa (17-17) contra BKN (13-21). Lectura analista: al menos 3 rebotes.",
+      "description": "Brandin Podziemski (GSW) promedia 4.2 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 57 h de descanso. Hoy juega en casa (17-17) contra BKN (13-21). Lectura analista: al menos 3 rebotes.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 4.2",
       "plays_today": true,
       "matchup_label": "vs BKN (Casa)",
-      "rest_hours": 56,
+      "rest_hours": 57,
       "last_game_iso": "2026-12-31T05:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -23340,11 +23340,11 @@
           "hit": true
         }
       ],
-      "description": "Isaiah Hartenstein (OKC) promedia 10.2 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 34 h de descanso. Hoy juega en casa (20-14) contra UTA (9-26). Lectura analista: entre 7 y 10 rebotes esperados (75% estimado).",
+      "description": "Isaiah Hartenstein (OKC) promedia 10.2 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 35 h de descanso. Hoy juega en casa (20-14) contra UTA (9-26). Lectura analista: entre 7 y 10 rebotes esperados (75% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 10.2",
       "plays_today": true,
       "matchup_label": "vs UTA (Casa)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -23489,11 +23489,11 @@
           "hit": true
         }
       ],
-      "description": "Julius Randle (BKN) promedia 7.9 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 36 h de descanso. Hoy juega de visita (13-21) contra GSW (17-17). Lectura analista: entre 5 y 7 rebotes esperados (72% estimado).",
+      "description": "Julius Randle (BKN) promedia 7.9 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 37 h de descanso. Hoy juega de visita (13-21) contra GSW (17-17). Lectura analista: entre 5 y 7 rebotes esperados (72% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 7.9",
       "plays_today": true,
       "matchup_label": "@ GSW (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -23638,11 +23638,11 @@
           "hit": true
         }
       ],
-      "description": "Mikel Brown Jr. (BKN) promedia 3.4 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 36 h de descanso. Hoy juega de visita (13-21) contra GSW (17-17). Lectura analista: entre 2 y 3 triples esperados (72% estimado).",
+      "description": "Mikel Brown Jr. (BKN) promedia 3.4 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 37 h de descanso. Hoy juega de visita (13-21) contra GSW (17-17). Lectura analista: entre 2 y 3 triples esperados (72% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 3.4",
       "plays_today": true,
       "matchup_label": "@ GSW (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -23787,11 +23787,11 @@
           "hit": true
         }
       ],
-      "description": "Jake LaRavia (LAL) promedia 4.1 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 34 h de descanso. Hoy juega de visita (26-8) contra CHI (13-20). Lectura analista: al menos 3 rebotes.",
+      "description": "Jake LaRavia (LAL) promedia 4.1 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 35 h de descanso. Hoy juega de visita (26-8) contra CHI (13-20). Lectura analista: al menos 3 rebotes.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 4.1",
       "plays_today": true,
       "matchup_label": "@ CHI (Visita)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -23936,11 +23936,11 @@
           "hit": false
         }
       ],
-      "description": "Austin Reaves (LAL) promedia 4.3 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 34 h de descanso. Hoy juega de visita (26-8) contra CHI (13-20). Lectura analista: al menos 3 rebotes.",
+      "description": "Austin Reaves (LAL) promedia 4.3 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 35 h de descanso. Hoy juega de visita (26-8) contra CHI (13-20). Lectura analista: al menos 3 rebotes.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 4.3",
       "plays_today": true,
       "matchup_label": "@ CHI (Visita)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -24085,11 +24085,11 @@
           "hit": false
         }
       ],
-      "description": "Jaren Jackson Jr. (UTA) promedia 10.6 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 8 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: al menos 10 puntos.",
+      "description": "Jaren Jackson Jr. (UTA) promedia 10.6 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 9 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: al menos 10 puntos.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 10.6",
       "plays_today": true,
       "matchup_label": "@ OKC (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -24234,11 +24234,11 @@
           "hit": true
         }
       ],
-      "description": "Onyeka Okongwu (ATL) promedia 18.4 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 39 h de descanso. Hoy juega en casa (20-13) contra DAL (21-11). En sus últimos 1 cruce(s) vs DAL promedió 6.0 puntos. Lectura analista: entre 13 y 18 puntos esperados (71% estimado).",
+      "description": "Onyeka Okongwu (ATL) promedia 18.4 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 40 h de descanso. Hoy juega en casa (20-13) contra DAL (21-11). En sus últimos 1 cruce(s) vs DAL promedió 6.0 puntos. Lectura analista: entre 13 y 18 puntos esperados (71% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 18.4",
       "plays_today": true,
       "matchup_label": "vs DAL (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -24383,11 +24383,11 @@
           "hit": false
         }
       ],
-      "description": "Onyeka Okongwu (ATL) promedia 2.7 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 39 h de descanso. Hoy juega en casa (20-13) contra DAL (21-11). En sus últimos 1 cruce(s) vs DAL promedió 0.0 triples. Lectura analista: entre 2 y 3 triples esperados (71% estimado).",
+      "description": "Onyeka Okongwu (ATL) promedia 2.7 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 40 h de descanso. Hoy juega en casa (20-13) contra DAL (21-11). En sus últimos 1 cruce(s) vs DAL promedió 0.0 triples. Lectura analista: entre 2 y 3 triples esperados (71% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 2.7",
       "plays_today": true,
       "matchup_label": "vs DAL (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -24532,11 +24532,11 @@
           "hit": true
         }
       ],
-      "description": "Ivica Zubac (IND) promedia 13.9 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 39 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 6.0 puntos. Lectura analista: al menos 13 puntos.",
+      "description": "Ivica Zubac (IND) promedia 13.9 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 40 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 6.0 puntos. Lectura analista: al menos 13 puntos.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 13.9",
       "plays_today": true,
       "matchup_label": "vs MIN (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -24681,11 +24681,11 @@
           "hit": false
         }
       ],
-      "description": "Collin Gillespie (PHX) promedia 4.2 asistencias en sus últimos 10 juegos y llega con 3 bajo su promedio. 33 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 2.5 asistencias. Lectura analista: al menos 3 asistencias.",
+      "description": "Collin Gillespie (PHX) promedia 4.2 asistencias en sus últimos 10 juegos y llega con 3 bajo su promedio. 34 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 2.5 asistencias. Lectura analista: al menos 3 asistencias.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 4.2",
       "plays_today": true,
       "matchup_label": "vs SAC (Casa)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -24830,11 +24830,11 @@
           "hit": true
         }
       ],
-      "description": "Baylor Scheierman (BOS) promedia 10.2 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 8 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 6.0 puntos. Lectura analista: al menos 9 puntos.",
+      "description": "Baylor Scheierman (BOS) promedia 10.2 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 9 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 6.0 puntos. Lectura analista: al menos 9 puntos.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 10.2",
       "plays_today": true,
       "matchup_label": "@ POR (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -24979,11 +24979,11 @@
           "hit": true
         }
       ],
-      "description": "James Harden (CLE) promedia 7.5 asistencias en sus últimos 10 juegos y llega con 3 bajo su promedio. 39 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 5.0 asistencias. Lectura analista: entre 6 y 7 asistencias esperados (68% estimado).",
+      "description": "James Harden (CLE) promedia 7.5 asistencias en sus últimos 10 juegos y llega con 3 bajo su promedio. 40 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 5.0 asistencias. Lectura analista: entre 6 y 7 asistencias esperados (68% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 7.5",
       "plays_today": true,
       "matchup_label": "@ CHA (Visita)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -25128,11 +25128,11 @@
           "hit": false
         }
       ],
-      "description": "Morez Johnson Jr. (DAL) promedia 9.5 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 9 h de descanso. Hoy juega de visita (21-11) contra ATL (20-13). En sus últimos 1 cruce(s) vs ATL promedió 4.0 puntos. Lectura analista: al menos 9 puntos.",
+      "description": "Morez Johnson Jr. (DAL) promedia 9.5 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 10 h de descanso. Hoy juega de visita (21-11) contra ATL (20-13). En sus últimos 1 cruce(s) vs ATL promedió 4.0 puntos. Lectura analista: al menos 9 puntos.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 9.5",
       "plays_today": true,
       "matchup_label": "@ ATL (Visita)",
-      "rest_hours": 9,
+      "rest_hours": 10,
       "last_game_iso": "2027-01-02T04:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -25277,11 +25277,11 @@
           "hit": false
         }
       ],
-      "description": "Precious Achiuwa (SAC) promedia 9.8 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 36 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 1.0 puntos. Lectura analista: al menos 9 puntos.",
+      "description": "Precious Achiuwa (SAC) promedia 9.8 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 37 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 1.0 puntos. Lectura analista: al menos 9 puntos.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 9.8",
       "plays_today": true,
       "matchup_label": "@ PHX (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -25426,11 +25426,11 @@
           "hit": true
         }
       ],
-      "description": "Precious Achiuwa (SAC) promedia 6.1 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 36 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 1.0 rebotes. Lectura analista: entre 4 y 6 rebotes esperados (68% estimado).",
+      "description": "Precious Achiuwa (SAC) promedia 6.1 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 37 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 1.0 rebotes. Lectura analista: entre 4 y 6 rebotes esperados (68% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 6.1",
       "plays_today": true,
       "matchup_label": "@ PHX (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -25575,11 +25575,11 @@
           "hit": false
         }
       ],
-      "description": "Aaron Nesmith (IND) promedia 3.1 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 39 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 4.0 triples. Lectura analista: entre 2 y 3 triples esperados (75% estimado).",
+      "description": "Aaron Nesmith (IND) promedia 3.1 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 40 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 4.0 triples. Lectura analista: entre 2 y 3 triples esperados (75% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 3.1",
       "plays_today": true,
       "matchup_label": "vs MIN (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -25724,11 +25724,11 @@
           "hit": false
         }
       ],
-      "description": "Neemias Queta (BOS) promedia 11.5 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 8 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 17.0 puntos. Lectura analista: al menos 11 puntos.",
+      "description": "Neemias Queta (BOS) promedia 11.5 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 9 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 17.0 puntos. Lectura analista: al menos 11 puntos.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 11.5",
       "plays_today": true,
       "matchup_label": "@ POR (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -25873,11 +25873,11 @@
           "hit": false
         }
       ],
-      "description": "Jarrett Allen (CLE) promedia 7.9 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 39 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 7.0 rebotes. Lectura analista: entre 5 y 7 rebotes esperados (72% estimado).",
+      "description": "Jarrett Allen (CLE) promedia 7.9 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 40 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 7.0 rebotes. Lectura analista: entre 5 y 7 rebotes esperados (72% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 7.9",
       "plays_today": true,
       "matchup_label": "@ CHA (Visita)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -26022,11 +26022,11 @@
           "hit": true
         }
       ],
-      "description": "Ayo Dosunmu (MIN) promedia 4.1 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 38 h de descanso. Hoy juega de visita (22-13) contra IND (15-19). En sus últimos 1 cruce(s) vs IND promedió 3.0 asistencias. Lectura analista: al menos 3 asistencias.",
+      "description": "Ayo Dosunmu (MIN) promedia 4.1 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 39 h de descanso. Hoy juega de visita (22-13) contra IND (15-19). En sus últimos 1 cruce(s) vs IND promedió 3.0 asistencias. Lectura analista: al menos 3 asistencias.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 4.1",
       "plays_today": true,
       "matchup_label": "@ IND (Visita)",
-      "rest_hours": 38,
+      "rest_hours": 39,
       "last_game_iso": "2026-12-31T23:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -26171,11 +26171,11 @@
           "hit": true
         }
       ],
-      "description": "LaMelo Ball (MIN) promedia 4.5 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 38 h de descanso. Hoy juega de visita (22-13) contra IND (15-19). En sus últimos 1 cruce(s) vs IND promedió 4.0 rebotes. Lectura analista: al menos 4 rebotes.",
+      "description": "LaMelo Ball (MIN) promedia 4.5 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 39 h de descanso. Hoy juega de visita (22-13) contra IND (15-19). En sus últimos 1 cruce(s) vs IND promedió 4.0 rebotes. Lectura analista: al menos 4 rebotes.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 4.5",
       "plays_today": true,
       "matchup_label": "@ IND (Visita)",
-      "rest_hours": 38,
+      "rest_hours": 39,
       "last_game_iso": "2026-12-31T23:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -26320,11 +26320,11 @@
           "hit": false
         }
       ],
-      "description": "Domantas Sabonis (SAC) promedia 12.6 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 36 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 14.5 puntos. Lectura analista: al menos 12 puntos.",
+      "description": "Domantas Sabonis (SAC) promedia 12.6 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 37 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 14.5 puntos. Lectura analista: al menos 12 puntos.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 12.6",
       "plays_today": true,
       "matchup_label": "@ PHX (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -26469,11 +26469,11 @@
           "hit": true
         }
       ],
-      "description": "Darius Acuff Jr. (SAC) promedia 2.9 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 36 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 5.0 triples. Lectura analista: entre 2 y 3 triples esperados (72% estimado).",
+      "description": "Darius Acuff Jr. (SAC) promedia 2.9 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 37 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 5.0 triples. Lectura analista: entre 2 y 3 triples esperados (72% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 2.9",
       "plays_today": true,
       "matchup_label": "@ PHX (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -26618,11 +26618,11 @@
           "hit": true
         }
       ],
-      "description": "Brandon Miller (CHA) promedia 20.4 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 41 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: entre 15 y 20 puntos esperados (69% estimado).",
+      "description": "Brandon Miller (CHA) promedia 20.4 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 42 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: entre 15 y 20 puntos esperados (69% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 20.4",
       "plays_today": true,
       "matchup_label": "vs CLE (Casa)",
-      "rest_hours": 41,
+      "rest_hours": 42,
       "last_game_iso": "2026-12-31T20:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -26767,11 +26767,11 @@
           "hit": false
         }
       ],
-      "description": "Norman Powell (CHI) promedia 20.9 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 58 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: entre 15 y 20 puntos esperados (69% estimado).",
+      "description": "Norman Powell (CHI) promedia 20.9 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 59 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: entre 15 y 20 puntos esperados (69% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 20.9",
       "plays_today": true,
       "matchup_label": "vs LAL (Casa)",
-      "rest_hours": 58,
+      "rest_hours": 59,
       "last_game_iso": "2026-12-31T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -26916,11 +26916,11 @@
           "hit": true
         }
       ],
-      "description": "Nikola Jokic (DEN) promedia 8.5 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 38 h de descanso. Hoy juega en casa (19-13) contra NYK (17-17). Lectura analista: entre 5 y 8 asistencias esperados (69% estimado).",
+      "description": "Nikola Jokic (DEN) promedia 8.5 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 39 h de descanso. Hoy juega en casa (19-13) contra NYK (17-17). Lectura analista: entre 5 y 8 asistencias esperados (69% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 8.5",
       "plays_today": true,
       "matchup_label": "vs NYK (Casa)",
-      "rest_hours": 38,
+      "rest_hours": 39,
       "last_game_iso": "2026-12-31T23:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -27065,11 +27065,11 @@
           "hit": true
         }
       ],
-      "description": "Jamal Murray (DEN) promedia 3.6 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 38 h de descanso. Hoy juega en casa (19-13) contra NYK (17-17). Lectura analista: entre 3 y 4 triples esperados (69% estimado).",
+      "description": "Jamal Murray (DEN) promedia 3.6 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 39 h de descanso. Hoy juega en casa (19-13) contra NYK (17-17). Lectura analista: entre 3 y 4 triples esperados (69% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 3.6",
       "plays_today": true,
       "matchup_label": "vs NYK (Casa)",
-      "rest_hours": 38,
+      "rest_hours": 39,
       "last_game_iso": "2026-12-31T23:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -27214,11 +27214,11 @@
           "hit": true
         }
       ],
-      "description": "Ja Morant (POR) promedia 20.0 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 80 h de descanso. Hoy juega en casa (18-15) contra BOS (26-8). Lectura analista: entre 14 y 20 puntos esperados (69% estimado).",
+      "description": "Ja Morant (POR) promedia 20.0 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 81 h de descanso. Hoy juega en casa (18-15) contra BOS (26-8). Lectura analista: entre 14 y 20 puntos esperados (69% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 20.0",
       "plays_today": true,
       "matchup_label": "vs BOS (Casa)",
-      "rest_hours": 80,
+      "rest_hours": 81,
       "last_game_iso": "2026-12-30T05:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -27363,11 +27363,11 @@
           "hit": true
         }
       ],
-      "description": "Day'Ron Sharpe (BKN) promedia 8.3 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 36 h de descanso. Hoy juega de visita (13-21) contra GSW (17-17). Lectura analista: al menos 7 puntos.",
+      "description": "Day'Ron Sharpe (BKN) promedia 8.3 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 37 h de descanso. Hoy juega de visita (13-21) contra GSW (17-17). Lectura analista: al menos 7 puntos.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 8.3",
       "plays_today": true,
       "matchup_label": "@ GSW (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -27512,11 +27512,11 @@
           "hit": false
         }
       ],
-      "description": "Mikal Bridges (NYK) promedia 16.6 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 33 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: entre 11 y 16 puntos esperados (66% estimado).",
+      "description": "Mikal Bridges (NYK) promedia 16.6 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 34 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: entre 11 y 16 puntos esperados (66% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 16.6",
       "plays_today": true,
       "matchup_label": "@ DEN (Visita)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -27661,11 +27661,11 @@
           "hit": false
         }
       ],
-      "description": "Jalen Brunson (NYK) promedia 25.1 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 33 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: entre 21 y 25 puntos esperados (66% estimado).",
+      "description": "Jalen Brunson (NYK) promedia 25.1 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 34 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: entre 21 y 25 puntos esperados (66% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 25.1",
       "plays_today": true,
       "matchup_label": "@ DEN (Visita)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -27810,11 +27810,11 @@
           "hit": false
         }
       ],
-      "description": "Jalen Brunson (NYK) promedia 6.1 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 33 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: entre 4 y 6 asistencias esperados (66% estimado).",
+      "description": "Jalen Brunson (NYK) promedia 6.1 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 34 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: entre 4 y 6 asistencias esperados (66% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 6.1",
       "plays_today": true,
       "matchup_label": "@ DEN (Visita)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -27959,11 +27959,11 @@
           "hit": true
         }
       ],
-      "description": "Keegan Murray (SAC) promedia 5.1 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. Alerta: posible regreso tras ausencia/lesión. 36 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 6.0 rebotes. Lectura analista: al menos 4 rebotes.",
+      "description": "Keegan Murray (SAC) promedia 5.1 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. Alerta: posible regreso tras ausencia/lesión. 37 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 6.0 rebotes. Lectura analista: al menos 4 rebotes.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 5.1",
       "plays_today": true,
       "matchup_label": "@ PHX (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": true,
       "role_fit": "normal",
@@ -28108,11 +28108,11 @@
           "hit": true
         }
       ],
-      "description": "Pascal Siakam (IND) promedia 4.4 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 39 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 2.0 rebotes. Lectura analista: al menos 3 rebotes.",
+      "description": "Pascal Siakam (IND) promedia 4.4 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 40 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 2.0 rebotes. Lectura analista: al menos 3 rebotes.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 4.4",
       "plays_today": true,
       "matchup_label": "vs MIN (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -28257,11 +28257,11 @@
           "hit": true
         }
       ],
-      "description": "Jeremiah Fears (NOP) promedia 4.5 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 34 h de descanso. Hoy juega en casa (8-28) contra MIA (20-14). En sus últimos 1 cruce(s) vs MIA promedió 2.0 asistencias. Lectura analista: al menos 4 asistencias.",
+      "description": "Jeremiah Fears (NOP) promedia 4.5 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 35 h de descanso. Hoy juega en casa (8-28) contra MIA (20-14). En sus últimos 1 cruce(s) vs MIA promedió 2.0 asistencias. Lectura analista: al menos 4 asistencias.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 4.5",
       "plays_today": true,
       "matchup_label": "vs MIA (Casa)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -28406,11 +28406,11 @@
           "hit": true
         }
       ],
-      "description": "Donovan Mitchell (CLE) promedia 3.2 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 39 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 1.0 triples. Lectura analista: entre 2 y 3 triples esperados (62% estimado).",
+      "description": "Donovan Mitchell (CLE) promedia 3.2 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 40 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 1.0 triples. Lectura analista: entre 2 y 3 triples esperados (62% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 3.2",
       "plays_today": true,
       "matchup_label": "@ CHA (Visita)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -28555,11 +28555,11 @@
           "hit": true
         }
       ],
-      "description": "Bam Adebayo (MIA) promedia 20.7 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 34 h de descanso. Hoy juega de visita (20-14) contra NOP (8-28). En sus últimos 1 cruce(s) vs NOP promedió 9.0 puntos. Lectura analista: entre 15 y 20 puntos esperados (62% estimado).",
+      "description": "Bam Adebayo (MIA) promedia 20.7 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 35 h de descanso. Hoy juega de visita (20-14) contra NOP (8-28). En sus últimos 1 cruce(s) vs NOP promedió 9.0 puntos. Lectura analista: entre 15 y 20 puntos esperados (62% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 20.7",
       "plays_today": true,
       "matchup_label": "@ NOP (Visita)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -28704,11 +28704,11 @@
           "hit": false
         }
       ],
-      "description": "Bam Adebayo (MIA) promedia 8.0 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 34 h de descanso. Hoy juega de visita (20-14) contra NOP (8-28). En sus últimos 1 cruce(s) vs NOP promedió 4.0 rebotes. Lectura analista: entre 5 y 8 rebotes esperados (62% estimado).",
+      "description": "Bam Adebayo (MIA) promedia 8.0 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 35 h de descanso. Hoy juega de visita (20-14) contra NOP (8-28). En sus últimos 1 cruce(s) vs NOP promedió 4.0 rebotes. Lectura analista: entre 5 y 8 rebotes esperados (62% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 8.0",
       "plays_today": true,
       "matchup_label": "@ NOP (Visita)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -28853,11 +28853,11 @@
           "hit": true
         }
       ],
-      "description": "Keegan Murray (SAC) promedia 10.7 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. Alerta: posible regreso tras ausencia/lesión. 36 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 9.0 puntos. Lectura analista: al menos 10 puntos.",
+      "description": "Keegan Murray (SAC) promedia 10.7 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. Alerta: posible regreso tras ausencia/lesión. 37 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 9.0 puntos. Lectura analista: al menos 10 puntos.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 10.7",
       "plays_today": true,
       "matchup_label": "@ PHX (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": true,
       "role_fit": "normal",
@@ -29002,11 +29002,11 @@
           "hit": false
         }
       ],
-      "description": "Naz Reid (CHA) promedia 16.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 41 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). En sus últimos 1 cruce(s) vs CLE promedió 25.0 puntos. Lectura analista: entre 11 y 16 puntos esperados (69% estimado).",
+      "description": "Naz Reid (CHA) promedia 16.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 42 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). En sus últimos 1 cruce(s) vs CLE promedió 25.0 puntos. Lectura analista: entre 11 y 16 puntos esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 16.7",
       "plays_today": true,
       "matchup_label": "vs CLE (Casa)",
-      "rest_hours": 41,
+      "rest_hours": 42,
       "last_game_iso": "2026-12-31T20:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -29151,11 +29151,11 @@
           "hit": true
         }
       ],
-      "description": "Naz Reid (CHA) promedia 9.7 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 41 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). En sus últimos 1 cruce(s) vs CLE promedió 13.0 rebotes. Lectura analista: entre 7 y 9 rebotes esperados (69% estimado).",
+      "description": "Naz Reid (CHA) promedia 9.7 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 42 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). En sus últimos 1 cruce(s) vs CLE promedió 13.0 rebotes. Lectura analista: entre 7 y 9 rebotes esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 9.7",
       "plays_today": true,
       "matchup_label": "vs CLE (Casa)",
-      "rest_hours": 41,
+      "rest_hours": 42,
       "last_game_iso": "2026-12-31T20:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -29300,11 +29300,11 @@
           "hit": false
         }
       ],
-      "description": "Naz Reid (CHA) promedia 2.4 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 41 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). En sus últimos 1 cruce(s) vs CLE promedió 4.0 triples. Lectura analista: entre 1 y 2 triples esperados (69% estimado).",
+      "description": "Naz Reid (CHA) promedia 2.4 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 42 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). En sus últimos 1 cruce(s) vs CLE promedió 4.0 triples. Lectura analista: entre 1 y 2 triples esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 2.4",
       "plays_today": true,
       "matchup_label": "vs CLE (Casa)",
-      "rest_hours": 41,
+      "rest_hours": 42,
       "last_game_iso": "2026-12-31T20:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -29449,11 +29449,11 @@
           "hit": false
         }
       ],
-      "description": "Kelly Oubre Jr. (IND) promedia 2.3 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 1.0 triples. Lectura analista: entre 1 y 2 triples esperados (69% estimado).",
+      "description": "Kelly Oubre Jr. (IND) promedia 2.3 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 1.0 triples. Lectura analista: entre 1 y 2 triples esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 2.3",
       "plays_today": true,
       "matchup_label": "vs MIN (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -29598,11 +29598,11 @@
           "hit": true
         }
       ],
-      "description": "Miles Bridges (PHX) promedia 18.9 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 33 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 13.0 puntos. Lectura analista: entre 13 y 18 puntos esperados (69% estimado).",
+      "description": "Miles Bridges (PHX) promedia 18.9 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 13.0 puntos. Lectura analista: entre 13 y 18 puntos esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 18.9",
       "plays_today": true,
       "matchup_label": "vs SAC (Casa)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -29747,11 +29747,11 @@
           "hit": true
         }
       ],
-      "description": "Miles Bridges (PHX) promedia 5.6 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 33 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 5.0 rebotes. Lectura analista: al menos 5 rebotes.",
+      "description": "Miles Bridges (PHX) promedia 5.6 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 5.0 rebotes. Lectura analista: al menos 5 rebotes.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 5.6",
       "plays_today": true,
       "matchup_label": "vs SAC (Casa)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -29896,11 +29896,11 @@
           "hit": false
         }
       ],
-      "description": "Miles Bridges (PHX) promedia 2.4 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 33 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 1.0 triples. Lectura analista: entre 1 y 2 triples esperados (69% estimado).",
+      "description": "Miles Bridges (PHX) promedia 2.4 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 1.0 triples. Lectura analista: entre 1 y 2 triples esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 2.4",
       "plays_today": true,
       "matchup_label": "vs SAC (Casa)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -30045,11 +30045,11 @@
           "hit": true
         }
       ],
-      "description": "Khaman Maluach (PHX) promedia 7.4 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 33 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 6.5 rebotes. Lectura analista: entre 5 y 7 rebotes esperados (69% estimado).",
+      "description": "Khaman Maluach (PHX) promedia 7.4 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 6.5 rebotes. Lectura analista: entre 5 y 7 rebotes esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 7.4",
       "plays_today": true,
       "matchup_label": "vs SAC (Casa)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -30194,11 +30194,11 @@
           "hit": true
         }
       ],
-      "description": "Devin Booker (PHX) promedia 3.4 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 33 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 2.5 triples. Lectura analista: entre 2 y 3 triples esperados (69% estimado).",
+      "description": "Devin Booker (PHX) promedia 3.4 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 2.5 triples. Lectura analista: entre 2 y 3 triples esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 3.4",
       "plays_today": true,
       "matchup_label": "vs SAC (Casa)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -30343,11 +30343,11 @@
           "hit": false
         }
       ],
-      "description": "Collin Gillespie (PHX) promedia 12.0 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 33 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 13.0 puntos. Lectura analista: al menos 11 puntos.",
+      "description": "Collin Gillespie (PHX) promedia 12.0 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 13.0 puntos. Lectura analista: al menos 11 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 12.0",
       "plays_today": true,
       "matchup_label": "vs SAC (Casa)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -30492,11 +30492,11 @@
           "hit": false
         }
       ],
-      "description": "Collin Gillespie (PHX) promedia 2.8 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 33 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 2.5 triples. Lectura analista: entre 2 y 3 triples esperados (69% estimado).",
+      "description": "Collin Gillespie (PHX) promedia 2.8 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega en casa (18-16) contra SAC (4-28). En sus últimos 2 cruce(s) vs SAC promedió 2.5 triples. Lectura analista: entre 2 y 3 triples esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 2.8",
       "plays_today": true,
       "matchup_label": "vs SAC (Casa)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -30641,11 +30641,11 @@
           "hit": false
         }
       ],
-      "description": "Toumani Camara (POR) promedia 17.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 80 h de descanso. Hoy juega en casa (18-15) contra BOS (26-8). En sus últimos 1 cruce(s) vs BOS promedió 25.0 puntos. Lectura analista: entre 13 y 17 puntos esperados (69% estimado).",
+      "description": "Toumani Camara (POR) promedia 17.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 81 h de descanso. Hoy juega en casa (18-15) contra BOS (26-8). En sus últimos 1 cruce(s) vs BOS promedió 25.0 puntos. Lectura analista: entre 13 y 17 puntos esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 17.7",
       "plays_today": true,
       "matchup_label": "vs BOS (Casa)",
-      "rest_hours": 80,
+      "rest_hours": 81,
       "last_game_iso": "2026-12-30T05:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -30790,11 +30790,11 @@
           "hit": false
         }
       ],
-      "description": "Toumani Camara (POR) promedia 5.5 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 80 h de descanso. Hoy juega en casa (18-15) contra BOS (26-8). En sus últimos 1 cruce(s) vs BOS promedió 7.0 rebotes. Lectura analista: al menos 5 rebotes.",
+      "description": "Toumani Camara (POR) promedia 5.5 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 81 h de descanso. Hoy juega en casa (18-15) contra BOS (26-8). En sus últimos 1 cruce(s) vs BOS promedió 7.0 rebotes. Lectura analista: al menos 5 rebotes.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 5.5",
       "plays_today": true,
       "matchup_label": "vs BOS (Casa)",
-      "rest_hours": 80,
+      "rest_hours": 81,
       "last_game_iso": "2026-12-30T05:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -30939,11 +30939,11 @@
           "hit": false
         }
       ],
-      "description": "Toumani Camara (POR) promedia 4.3 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 80 h de descanso. Hoy juega en casa (18-15) contra BOS (26-8). En sus últimos 1 cruce(s) vs BOS promedió 6.0 triples. Lectura analista: entre 3 y 4 triples esperados (69% estimado).",
+      "description": "Toumani Camara (POR) promedia 4.3 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 81 h de descanso. Hoy juega en casa (18-15) contra BOS (26-8). En sus últimos 1 cruce(s) vs BOS promedió 6.0 triples. Lectura analista: entre 3 y 4 triples esperados (69% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 4.3",
       "plays_today": true,
       "matchup_label": "vs BOS (Casa)",
-      "rest_hours": 80,
+      "rest_hours": 81,
       "last_game_iso": "2026-12-30T05:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -31088,11 +31088,11 @@
           "hit": true
         }
       ],
-      "description": "Baylor Scheierman (BOS) promedia 7.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 8 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 4.0 rebotes. Lectura analista: entre 4 y 6 rebotes esperados (66% estimado).",
+      "description": "Baylor Scheierman (BOS) promedia 7.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 9 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 4.0 rebotes. Lectura analista: entre 4 y 6 rebotes esperados (66% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 7.0",
       "plays_today": true,
       "matchup_label": "@ POR (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -31237,11 +31237,11 @@
           "hit": false
         }
       ],
-      "description": "Jordan Walsh (BOS) promedia 4.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 8 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 6.0 rebotes. Lectura analista: al menos 3 rebotes.",
+      "description": "Jordan Walsh (BOS) promedia 4.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 9 h de descanso. Hoy juega de visita (26-8) contra POR (18-15). En sus últimos 1 cruce(s) vs POR promedió 6.0 rebotes. Lectura analista: al menos 3 rebotes.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 4.0",
       "plays_today": true,
       "matchup_label": "@ POR (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -31386,11 +31386,11 @@
           "hit": false
         }
       ],
-      "description": "James Harden (CLE) promedia 4.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 3.0 rebotes. Lectura analista: al menos 3 rebotes.",
+      "description": "James Harden (CLE) promedia 4.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 3.0 rebotes. Lectura analista: al menos 3 rebotes.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 4.0",
       "plays_today": true,
       "matchup_label": "@ CHA (Visita)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -31535,11 +31535,11 @@
           "hit": false
         }
       ],
-      "description": "Davion Mitchell (MIA) promedia 8.2 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega de visita (20-14) contra NOP (8-28). En sus últimos 1 cruce(s) vs NOP promedió 7.0 asistencias. Lectura analista: entre 6 y 8 asistencias esperados (66% estimado).",
+      "description": "Davion Mitchell (MIA) promedia 8.2 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 35 h de descanso. Hoy juega de visita (20-14) contra NOP (8-28). En sus últimos 1 cruce(s) vs NOP promedió 7.0 asistencias. Lectura analista: entre 6 y 8 asistencias esperados (66% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 8.2",
       "plays_today": true,
       "matchup_label": "@ NOP (Visita)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -31684,11 +31684,11 @@
           "hit": false
         }
       ],
-      "description": "Jaden McDaniels (MIN) promedia 17.8 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 38 h de descanso. Hoy juega de visita (22-13) contra IND (15-19). En sus últimos 1 cruce(s) vs IND promedió 16.0 puntos. Lectura analista: entre 13 y 17 puntos esperados (66% estimado).",
+      "description": "Jaden McDaniels (MIN) promedia 17.8 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega de visita (22-13) contra IND (15-19). En sus últimos 1 cruce(s) vs IND promedió 16.0 puntos. Lectura analista: entre 13 y 17 puntos esperados (66% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 17.8",
       "plays_today": true,
       "matchup_label": "@ IND (Visita)",
-      "rest_hours": 38,
+      "rest_hours": 39,
       "last_game_iso": "2026-12-31T23:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -31833,11 +31833,11 @@
           "hit": true
         }
       ],
-      "description": "Domantas Sabonis (SAC) promedia 11.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 36 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 12.0 rebotes. Lectura analista: entre 8 y 10 rebotes esperados (66% estimado).",
+      "description": "Domantas Sabonis (SAC) promedia 11.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 37 h de descanso. Hoy juega de visita (4-28) contra PHX (18-16). En sus últimos 2 cruce(s) vs PHX promedió 12.0 rebotes. Lectura analista: entre 8 y 10 rebotes esperados (66% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 11.0",
       "plays_today": true,
       "matchup_label": "@ PHX (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -31982,11 +31982,11 @@
           "hit": true
         }
       ],
-      "description": "Moussa Diabate (CHA) promedia 10.0 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 41 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: al menos 9 puntos.",
+      "description": "Moussa Diabate (CHA) promedia 10.0 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 42 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: al menos 9 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 10.0",
       "plays_today": true,
       "matchup_label": "vs CLE (Casa)",
-      "rest_hours": 41,
+      "rest_hours": 42,
       "last_game_iso": "2026-12-31T20:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -32131,11 +32131,11 @@
           "hit": false
         }
       ],
-      "description": "Dennis Schroder (CHA) promedia 9.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 41 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: al menos 9 puntos.",
+      "description": "Dennis Schroder (CHA) promedia 9.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 42 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: al menos 9 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 9.7",
       "plays_today": true,
       "matchup_label": "vs CLE (Casa)",
-      "rest_hours": 41,
+      "rest_hours": 42,
       "last_game_iso": "2026-12-31T20:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -32280,11 +32280,11 @@
           "hit": false
         }
       ],
-      "description": "Dennis Schroder (CHA) promedia 4.3 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 41 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: al menos 3 asistencias.",
+      "description": "Dennis Schroder (CHA) promedia 4.3 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 42 h de descanso. Hoy juega en casa (14-19) contra CLE (16-18). Lectura analista: al menos 3 asistencias.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 4.3",
       "plays_today": true,
       "matchup_label": "vs CLE (Casa)",
-      "rest_hours": 41,
+      "rest_hours": 42,
       "last_game_iso": "2026-12-31T20:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -32429,11 +32429,11 @@
           "hit": true
         }
       ],
-      "description": "Nic Claxton (CHI) promedia 10.4 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 58 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: al menos 9 puntos.",
+      "description": "Nic Claxton (CHI) promedia 10.4 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 59 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: al menos 9 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 10.4",
       "plays_today": true,
       "matchup_label": "vs LAL (Casa)",
-      "rest_hours": 58,
+      "rest_hours": 59,
       "last_game_iso": "2026-12-31T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -32578,11 +32578,11 @@
           "hit": false
         }
       ],
-      "description": "Josh Giddey (CHI) promedia 10.0 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 58 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: al menos 9 puntos.",
+      "description": "Josh Giddey (CHI) promedia 10.0 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 59 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: al menos 9 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 10.0",
       "plays_today": true,
       "matchup_label": "vs LAL (Casa)",
-      "rest_hours": 58,
+      "rest_hours": 59,
       "last_game_iso": "2026-12-31T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -32727,11 +32727,11 @@
           "hit": false
         }
       ],
-      "description": "Josh Giddey (CHI) promedia 7.5 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 58 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: entre 5 y 7 rebotes esperados (63% estimado).",
+      "description": "Josh Giddey (CHI) promedia 7.5 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 59 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: entre 5 y 7 rebotes esperados (63% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 7.5",
       "plays_today": true,
       "matchup_label": "vs LAL (Casa)",
-      "rest_hours": 58,
+      "rest_hours": 59,
       "last_game_iso": "2026-12-31T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -32876,11 +32876,11 @@
           "hit": true
         }
       ],
-      "description": "Josh Giddey (CHI) promedia 8.8 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 58 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: entre 6 y 8 asistencias esperados (63% estimado).",
+      "description": "Josh Giddey (CHI) promedia 8.8 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 59 h de descanso. Hoy juega en casa (13-20) contra LAL (26-8). Lectura analista: entre 6 y 8 asistencias esperados (63% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 8.8",
       "plays_today": true,
       "matchup_label": "vs LAL (Casa)",
-      "rest_hours": 58,
+      "rest_hours": 59,
       "last_game_iso": "2026-12-31T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -33025,11 +33025,11 @@
           "hit": false
         }
       ],
-      "description": "Nikola Jokic (DEN) promedia 22.0 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 38 h de descanso. Hoy juega en casa (19-13) contra NYK (17-17). Lectura analista: entre 16 y 22 puntos esperados (63% estimado).",
+      "description": "Nikola Jokic (DEN) promedia 22.0 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega en casa (19-13) contra NYK (17-17). Lectura analista: entre 16 y 22 puntos esperados (63% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 22.0",
       "plays_today": true,
       "matchup_label": "vs NYK (Casa)",
-      "rest_hours": 38,
+      "rest_hours": 39,
       "last_game_iso": "2026-12-31T23:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -33174,11 +33174,11 @@
           "hit": false
         }
       ],
-      "description": "Isaiah Hartenstein (OKC) promedia 9.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega en casa (20-14) contra UTA (9-26). Lectura analista: al menos 9 puntos.",
+      "description": "Isaiah Hartenstein (OKC) promedia 9.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 35 h de descanso. Hoy juega en casa (20-14) contra UTA (9-26). Lectura analista: al menos 9 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 9.7",
       "plays_today": true,
       "matchup_label": "vs UTA (Casa)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -33323,11 +33323,11 @@
           "hit": true
         }
       ],
-      "description": "Aday Mara (OKC) promedia 7.9 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega en casa (20-14) contra UTA (9-26). Lectura analista: entre 6 y 7 rebotes esperados (63% estimado).",
+      "description": "Aday Mara (OKC) promedia 7.9 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 35 h de descanso. Hoy juega en casa (20-14) contra UTA (9-26). Lectura analista: entre 6 y 7 rebotes esperados (63% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 7.9",
       "plays_today": true,
       "matchup_label": "vs UTA (Casa)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -33472,11 +33472,11 @@
           "hit": true
         }
       ],
-      "description": "Julius Randle (BKN) promedia 22.2 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 36 h de descanso. Hoy juega de visita (13-21) contra GSW (17-17). Lectura analista: entre 17 y 22 puntos esperados (60% estimado).",
+      "description": "Julius Randle (BKN) promedia 22.2 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 37 h de descanso. Hoy juega de visita (13-21) contra GSW (17-17). Lectura analista: entre 17 y 22 puntos esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 22.2",
       "plays_today": true,
       "matchup_label": "@ GSW (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -33621,11 +33621,11 @@
           "hit": false
         }
       ],
-      "description": "Sam Merrill (CLE) promedia 10.9 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). Lectura analista: al menos 10 puntos.",
+      "description": "Sam Merrill (CLE) promedia 10.9 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). Lectura analista: al menos 10 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 10.9",
       "plays_today": true,
       "matchup_label": "@ CHA (Visita)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -33770,11 +33770,11 @@
           "hit": false
         }
       ],
-      "description": "Sam Merrill (CLE) promedia 3.1 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). Lectura analista: entre 2 y 3 triples esperados (60% estimado).",
+      "description": "Sam Merrill (CLE) promedia 3.1 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). Lectura analista: entre 2 y 3 triples esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 3.1",
       "plays_today": true,
       "matchup_label": "@ CHA (Visita)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -33919,11 +33919,11 @@
           "hit": false
         }
       ],
-      "description": "Josh Hart (NYK) promedia 9.3 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 33 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: al menos 8 puntos.",
+      "description": "Josh Hart (NYK) promedia 9.3 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: al menos 8 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 9.3",
       "plays_today": true,
       "matchup_label": "@ DEN (Visita)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -34068,11 +34068,11 @@
           "hit": false
         }
       ],
-      "description": "Josh Hart (NYK) promedia 6.8 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 33 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: entre 4 y 6 rebotes esperados (60% estimado).",
+      "description": "Josh Hart (NYK) promedia 6.8 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: entre 4 y 6 rebotes esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 6.8",
       "plays_today": true,
       "matchup_label": "@ DEN (Visita)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -34217,11 +34217,11 @@
           "hit": false
         }
       ],
-      "description": "Josh Hart (NYK) promedia 5.1 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 33 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: entre 3 y 5 asistencias esperados (60% estimado).",
+      "description": "Josh Hart (NYK) promedia 5.1 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega de visita (17-17) contra DEN (19-13). Lectura analista: entre 3 y 5 asistencias esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 5.1",
       "plays_today": true,
       "matchup_label": "@ DEN (Visita)",
-      "rest_hours": 33,
+      "rest_hours": 34,
       "last_game_iso": "2027-01-01T04:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -34366,11 +34366,11 @@
           "hit": false
         }
       ],
-      "description": "Lauri Markkanen (UTA) promedia 18.2 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 8 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: entre 13 y 18 puntos esperados (60% estimado).",
+      "description": "Lauri Markkanen (UTA) promedia 18.2 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 9 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: entre 13 y 18 puntos esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 18.2",
       "plays_today": true,
       "matchup_label": "@ OKC (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -34515,11 +34515,11 @@
           "hit": false
         }
       ],
-      "description": "Lauri Markkanen (UTA) promedia 5.5 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 8 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: al menos 5 rebotes.",
+      "description": "Lauri Markkanen (UTA) promedia 5.5 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 9 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: al menos 5 rebotes.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 5.5",
       "plays_today": true,
       "matchup_label": "@ OKC (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -34664,11 +34664,11 @@
           "hit": false
         }
       ],
-      "description": "Lauri Markkanen (UTA) promedia 3.7 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 8 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: entre 3 y 4 triples esperados (60% estimado).",
+      "description": "Lauri Markkanen (UTA) promedia 3.7 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 9 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: entre 3 y 4 triples esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 3.7",
       "plays_today": true,
       "matchup_label": "@ OKC (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -34813,11 +34813,11 @@
           "hit": false
         }
       ],
-      "description": "Keyonte George (UTA) promedia 17.2 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 8 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: entre 13 y 17 puntos esperados (60% estimado).",
+      "description": "Keyonte George (UTA) promedia 17.2 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 9 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: entre 13 y 17 puntos esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 17.2",
       "plays_today": true,
       "matchup_label": "@ OKC (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -34962,11 +34962,11 @@
           "hit": false
         }
       ],
-      "description": "Keyonte George (UTA) promedia 9.0 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 8 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: entre 5 y 8 asistencias esperados (60% estimado).",
+      "description": "Keyonte George (UTA) promedia 9.0 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 9 h de descanso. Hoy juega de visita (9-26) contra OKC (20-14). Lectura analista: entre 5 y 8 asistencias esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 9.0",
       "plays_today": true,
       "matchup_label": "@ OKC (Visita)",
-      "rest_hours": 8,
+      "rest_hours": 9,
       "last_game_iso": "2027-01-02T05:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -35111,11 +35111,11 @@
           "hit": false
         }
       ],
-      "description": "Dyson Daniels (ATL) promedia 6.0 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega en casa (20-13) contra DAL (21-11). En sus últimos 1 cruce(s) vs DAL promedió 3.0 asistencias. Lectura analista: entre 4 y 6 asistencias esperados (59% estimado).",
+      "description": "Dyson Daniels (ATL) promedia 6.0 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega en casa (20-13) contra DAL (21-11). En sus últimos 1 cruce(s) vs DAL promedió 3.0 asistencias. Lectura analista: entre 4 y 6 asistencias esperados (59% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 6.0",
       "plays_today": true,
       "matchup_label": "vs DAL (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -35260,11 +35260,11 @@
           "hit": true
         }
       ],
-      "description": "Kingston Flemings (ATL) promedia 14.3 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega en casa (20-13) contra DAL (21-11). En sus últimos 1 cruce(s) vs DAL promedió 10.0 puntos. Lectura analista: al menos 13 puntos.",
+      "description": "Kingston Flemings (ATL) promedia 14.3 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega en casa (20-13) contra DAL (21-11). En sus últimos 1 cruce(s) vs DAL promedió 10.0 puntos. Lectura analista: al menos 13 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 14.3",
       "plays_today": true,
       "matchup_label": "vs DAL (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -35409,11 +35409,11 @@
           "hit": true
         }
       ],
-      "description": "Pascal Siakam (IND) promedia 19.2 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 10.0 puntos. Lectura analista: entre 15 y 19 puntos esperados (59% estimado).",
+      "description": "Pascal Siakam (IND) promedia 19.2 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 10.0 puntos. Lectura analista: entre 15 y 19 puntos esperados (59% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 19.2",
       "plays_today": true,
       "matchup_label": "vs MIN (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -35558,11 +35558,11 @@
           "hit": true
         }
       ],
-      "description": "Ivica Zubac (IND) promedia 11.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 3.0 rebotes. Lectura analista: entre 9 y 10 rebotes esperados (59% estimado).",
+      "description": "Ivica Zubac (IND) promedia 11.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 3.0 rebotes. Lectura analista: entre 9 y 10 rebotes esperados (59% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 11.0",
       "plays_today": true,
       "matchup_label": "vs MIN (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -35707,11 +35707,11 @@
           "hit": false
         }
       ],
-      "description": "Kelly Oubre Jr. (IND) promedia 13.9 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 5.0 puntos. Lectura analista: al menos 13 puntos.",
+      "description": "Kelly Oubre Jr. (IND) promedia 13.9 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 5.0 puntos. Lectura analista: al menos 13 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 13.9",
       "plays_today": true,
       "matchup_label": "vs MIN (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -35856,11 +35856,11 @@
           "hit": true
         }
       ],
-      "description": "Andrew Nembhard (IND) promedia 9.4 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 4.0 puntos. Lectura analista: al menos 8 puntos.",
+      "description": "Andrew Nembhard (IND) promedia 9.4 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 4.0 puntos. Lectura analista: al menos 8 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 9.4",
       "plays_today": true,
       "matchup_label": "vs MIN (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -36005,11 +36005,11 @@
           "hit": true
         }
       ],
-      "description": "Andrew Nembhard (IND) promedia 8.0 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 2.0 asistencias. Lectura analista: entre 6 y 8 asistencias esperados (59% estimado).",
+      "description": "Andrew Nembhard (IND) promedia 8.0 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega en casa (15-19) contra MIN (22-13). En sus últimos 1 cruce(s) vs MIN promedió 2.0 asistencias. Lectura analista: entre 6 y 8 asistencias esperados (59% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 8.0",
       "plays_today": true,
       "matchup_label": "vs MIN (Casa)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -36154,11 +36154,11 @@
           "hit": true
         }
       ],
-      "description": "Damian Lillard (POR) promedia 3.4 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. Alerta: posible regreso tras ausencia/lesión. 80 h de descanso. Hoy juega en casa (18-15) contra BOS (26-8). Lectura analista: entre 2 y 3 triples esperados (57% estimado).",
+      "description": "Damian Lillard (POR) promedia 3.4 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. Alerta: posible regreso tras ausencia/lesión. 81 h de descanso. Hoy juega en casa (18-15) contra BOS (26-8). Lectura analista: entre 2 y 3 triples esperados (57% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 3.4",
       "plays_today": true,
       "matchup_label": "vs BOS (Casa)",
-      "rest_hours": 80,
+      "rest_hours": 81,
       "last_game_iso": "2026-12-30T05:30:00+00:00",
       "returning_from_absence": true,
       "role_fit": "normal",
@@ -36303,11 +36303,11 @@
           "hit": true
         }
       ],
-      "description": "Trey Murphy III (BKN) promedia 4.4 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 36 h de descanso. Hoy juega de visita (13-21) contra GSW (17-17). En sus últimos 1 cruce(s) vs GSW promedió 2.0 rebotes. Lectura analista: al menos 3 rebotes.",
+      "description": "Trey Murphy III (BKN) promedia 4.4 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 37 h de descanso. Hoy juega de visita (13-21) contra GSW (17-17). En sus últimos 1 cruce(s) vs GSW promedió 2.0 rebotes. Lectura analista: al menos 3 rebotes.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 4.4",
       "plays_today": true,
       "matchup_label": "@ GSW (Visita)",
-      "rest_hours": 36,
+      "rest_hours": 37,
       "last_game_iso": "2027-01-01T01:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -36452,11 +36452,11 @@
           "hit": false
         }
       ],
-      "description": "James Harden (CLE) promedia 21.6 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 39 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 11.0 puntos. Lectura analista: entre 17 y 21 puntos esperados (56% estimado).",
+      "description": "James Harden (CLE) promedia 21.6 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 40 h de descanso. Hoy juega de visita (16-18) contra CHA (14-19). En sus últimos 1 cruce(s) vs CHA promedió 11.0 puntos. Lectura analista: entre 17 y 21 puntos esperados (56% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 21.6",
       "plays_today": true,
       "matchup_label": "@ CHA (Visita)",
-      "rest_hours": 39,
+      "rest_hours": 40,
       "last_game_iso": "2026-12-31T22:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -36601,11 +36601,11 @@
           "hit": true
         }
       ],
-      "description": "Klay Thompson (MIA) promedia 12.2 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega de visita (20-14) contra NOP (8-28). En sus últimos 1 cruce(s) vs NOP promedió 5.0 puntos. Lectura analista: al menos 11 puntos.",
+      "description": "Klay Thompson (MIA) promedia 12.2 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 35 h de descanso. Hoy juega de visita (20-14) contra NOP (8-28). En sus últimos 1 cruce(s) vs NOP promedió 5.0 puntos. Lectura analista: al menos 11 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 12.2",
       "plays_today": true,
       "matchup_label": "@ NOP (Visita)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -36750,11 +36750,11 @@
           "hit": true
         }
       ],
-      "description": "Klay Thompson (MIA) promedia 3.1 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 34 h de descanso. Hoy juega de visita (20-14) contra NOP (8-28). En sus últimos 1 cruce(s) vs NOP promedió 1.0 triples. Lectura analista: entre 2 y 3 triples esperados (56% estimado).",
+      "description": "Klay Thompson (MIA) promedia 3.1 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 35 h de descanso. Hoy juega de visita (20-14) contra NOP (8-28). En sus últimos 1 cruce(s) vs NOP promedió 1.0 triples. Lectura analista: entre 2 y 3 triples esperados (56% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 3.1",
       "plays_today": true,
       "matchup_label": "@ NOP (Visita)",
-      "rest_hours": 34,
+      "rest_hours": 35,
       "last_game_iso": "2027-01-01T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -36899,11 +36899,11 @@
           "hit": true
         }
       ],
-      "description": "Victor Wembanyama (SAS) promedia 31.2 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 13 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 26 y 31 puntos esperados (84% estimado).",
+      "description": "Victor Wembanyama (SAS) promedia 31.2 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 14 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 26 y 31 puntos esperados (84% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 31.2",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 13,
+      "rest_hours": 14,
       "last_game_iso": "2027-01-02T00:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "natural",
@@ -37048,11 +37048,11 @@
           "hit": true
         }
       ],
-      "description": "LeBron James (PHI) promedia 18.9 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 14 y 18 puntos esperados (79% estimado).",
+      "description": "LeBron James (PHI) promedia 18.9 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 14 y 18 puntos esperados (79% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 18.9",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "natural",
@@ -37197,11 +37197,11 @@
           "hit": false
         }
       ],
-      "description": "Trae Young (WAS) promedia 9.4 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 13 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 7 y 9 asistencias esperados (79% estimado).",
+      "description": "Trae Young (WAS) promedia 9.4 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 14 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 7 y 9 asistencias esperados (79% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 9.4",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 13,
+      "rest_hours": 14,
       "last_game_iso": "2027-01-02T00:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "natural",
@@ -37346,11 +37346,11 @@
           "hit": true
         }
       ],
-      "description": "Victor Wembanyama (SAS) promedia 13.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 13 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 11 y 12 rebotes esperados (73% estimado).",
+      "description": "Victor Wembanyama (SAS) promedia 13.0 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 14 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 11 y 12 rebotes esperados (73% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 13.0",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 13,
+      "rest_hours": 14,
       "last_game_iso": "2027-01-02T00:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "natural",
@@ -37495,11 +37495,11 @@
           "hit": true
         }
       ],
-      "description": "Trae Young (WAS) promedia 16.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 13 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 13 y 16 puntos esperados (73% estimado).",
+      "description": "Trae Young (WAS) promedia 16.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 14 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 13 y 16 puntos esperados (73% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 16.7",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 13,
+      "rest_hours": 14,
       "last_game_iso": "2027-01-02T00:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "natural",
@@ -37644,11 +37644,11 @@
           "hit": true
         }
       ],
-      "description": "Cameron Boozer (MEM) promedia 6.1 rebotes en sus últimos 10 juegos y llega con 6 bajo su promedio. 82 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 4 y 6 rebotes esperados (84% estimado).",
+      "description": "Cameron Boozer (MEM) promedia 6.1 rebotes en sus últimos 10 juegos y llega con 6 bajo su promedio. 83 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 4 y 6 rebotes esperados (84% estimado).",
       "reason": "Lleva 6 partido(s) bajo su promedio L10 de 6.1",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 82,
+      "rest_hours": 83,
       "last_game_iso": "2026-12-30T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -37793,11 +37793,11 @@
           "hit": false
         }
       ],
-      "description": "Jalen Suggs (ORL) promedia 16.1 puntos en sus últimos 10 juegos y llega con 6 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 11 y 16 puntos esperados (84% estimado).",
+      "description": "Jalen Suggs (ORL) promedia 16.1 puntos en sus últimos 10 juegos y llega con 6 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 11 y 16 puntos esperados (84% estimado).",
       "reason": "Lleva 6 partido(s) bajo su promedio L10 de 16.1",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -37942,11 +37942,11 @@
           "hit": false
         }
       ],
-      "description": "Jabari Smith Jr. (HOU) promedia 5.6 rebotes en sus últimos 10 juegos y llega con 5 bajo su promedio. 9 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 5 rebotes.",
+      "description": "Jabari Smith Jr. (HOU) promedia 5.6 rebotes en sus últimos 10 juegos y llega con 5 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 5 rebotes.",
       "reason": "Lleva 5 partido(s) bajo su promedio L10 de 5.6",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 9,
+      "rest_hours": 10,
       "last_game_iso": "2027-01-02T04:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -38091,11 +38091,11 @@
           "hit": true
         }
       ],
-      "description": "Fred VanVleet (HOU) promedia 5.1 asistencias en sus últimos 10 juegos y llega con 5 bajo su promedio. 9 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 3 y 5 asistencias esperados (84% estimado).",
+      "description": "Fred VanVleet (HOU) promedia 5.1 asistencias en sus últimos 10 juegos y llega con 5 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 3 y 5 asistencias esperados (84% estimado).",
       "reason": "Lleva 5 partido(s) bajo su promedio L10 de 5.1",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 9,
+      "rest_hours": 10,
       "last_game_iso": "2027-01-02T04:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -38240,11 +38240,11 @@
           "hit": true
         }
       ],
-      "description": "Desmond Bane (ORL) promedia 3.5 triples en sus últimos 10 juegos y llega con 5 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 2 y 4 triples esperados (84% estimado).",
+      "description": "Desmond Bane (ORL) promedia 3.5 triples en sus últimos 10 juegos y llega con 5 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 2 y 4 triples esperados (84% estimado).",
       "reason": "Lleva 5 partido(s) bajo su promedio L10 de 3.5",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -38389,11 +38389,11 @@
           "hit": true
         }
       ],
-      "description": "Fred VanVleet (HOU) promedia 8.2 puntos en sus últimos 10 juegos y llega con 4 bajo su promedio. 9 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 7 puntos.",
+      "description": "Fred VanVleet (HOU) promedia 8.2 puntos en sus últimos 10 juegos y llega con 4 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 7 puntos.",
       "reason": "Lleva 4 partido(s) bajo su promedio L10 de 8.2",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 9,
+      "rest_hours": 10,
       "last_game_iso": "2027-01-02T04:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -38538,11 +38538,11 @@
           "hit": true
         }
       ],
-      "description": "Amen Thompson (HOU) promedia 16.4 puntos en sus últimos 10 juegos y llega con 4 bajo su promedio. 9 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 11 y 16 puntos esperados (78% estimado).",
+      "description": "Amen Thompson (HOU) promedia 16.4 puntos en sus últimos 10 juegos y llega con 4 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 11 y 16 puntos esperados (78% estimado).",
       "reason": "Lleva 4 partido(s) bajo su promedio L10 de 16.4",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 9,
+      "rest_hours": 10,
       "last_game_iso": "2027-01-02T04:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -38687,11 +38687,11 @@
           "hit": true
         }
       ],
-      "description": "Isaiah Jackson (LAC) promedia 4.1 rebotes en sus últimos 10 juegos y llega con 4 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 3 rebotes.",
+      "description": "Isaiah Jackson (LAC) promedia 4.1 rebotes en sus últimos 10 juegos y llega con 4 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 3 rebotes.",
       "reason": "Lleva 4 partido(s) bajo su promedio L10 de 4.1",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -38836,11 +38836,11 @@
           "hit": true
         }
       ],
-      "description": "Cedric Coward (MEM) promedia 6.7 rebotes en sus últimos 10 juegos y llega con 4 bajo su promedio. 82 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 4 y 6 rebotes esperados (78% estimado).",
+      "description": "Cedric Coward (MEM) promedia 6.7 rebotes en sus últimos 10 juegos y llega con 4 bajo su promedio. 83 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 4 y 6 rebotes esperados (78% estimado).",
       "reason": "Lleva 4 partido(s) bajo su promedio L10 de 6.7",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 82,
+      "rest_hours": 83,
       "last_game_iso": "2026-12-30T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -38985,11 +38985,11 @@
           "hit": false
         }
       ],
-      "description": "Jalen Suggs (ORL) promedia 4.8 rebotes en sus últimos 10 juegos y llega con 4 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 4 rebotes.",
+      "description": "Jalen Suggs (ORL) promedia 4.8 rebotes en sus últimos 10 juegos y llega con 4 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 4 rebotes.",
       "reason": "Lleva 4 partido(s) bajo su promedio L10 de 4.8",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -39134,11 +39134,11 @@
           "hit": false
         }
       ],
-      "description": "Duncan Robinson (DET) promedia 13.2 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 12 puntos.",
+      "description": "Duncan Robinson (DET) promedia 13.2 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 12 puntos.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 13.2",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -39283,11 +39283,11 @@
           "hit": false
         }
       ],
-      "description": "Isaiah Joe (DET) promedia 2.3 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 1 y 2 triples esperados (72% estimado).",
+      "description": "Isaiah Joe (DET) promedia 2.3 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 1 y 2 triples esperados (72% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 2.3",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -39432,11 +39432,11 @@
           "hit": true
         }
       ],
-      "description": "Kevin Durant (HOU) promedia 22.2 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 9 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 17 y 22 puntos esperados (72% estimado).",
+      "description": "Kevin Durant (HOU) promedia 22.2 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 17 y 22 puntos esperados (72% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 22.2",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 9,
+      "rest_hours": 10,
       "last_game_iso": "2027-01-02T04:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -39581,11 +39581,11 @@
           "hit": false
         }
       ],
-      "description": "Brook Lopez (LAC) promedia 11.4 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 10 puntos.",
+      "description": "Brook Lopez (LAC) promedia 11.4 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 10 puntos.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 11.4",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -39730,11 +39730,11 @@
           "hit": false
         }
       ],
-      "description": "Brook Lopez (LAC) promedia 2.3 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 1 y 2 triples esperados (72% estimado).",
+      "description": "Brook Lopez (LAC) promedia 2.3 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 1 y 2 triples esperados (72% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 2.3",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -39879,11 +39879,11 @@
           "hit": true
         }
       ],
-      "description": "Cedric Coward (MEM) promedia 23.0 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 82 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 18 y 22 puntos esperados (72% estimado).",
+      "description": "Cedric Coward (MEM) promedia 23.0 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 83 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 18 y 22 puntos esperados (72% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 23.0",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 82,
+      "rest_hours": 83,
       "last_game_iso": "2026-12-30T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -40028,11 +40028,11 @@
           "hit": true
         }
       ],
-      "description": "Cedric Coward (MEM) promedia 3.4 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 82 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 2 y 3 triples esperados (72% estimado).",
+      "description": "Cedric Coward (MEM) promedia 3.4 triples en sus últimos 10 juegos y llega con 3 bajo su promedio. 83 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 2 y 3 triples esperados (72% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 3.4",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 82,
+      "rest_hours": 83,
       "last_game_iso": "2026-12-30T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -40177,11 +40177,11 @@
           "hit": false
         }
       ],
-      "description": "Tristan da Silva (ORL) promedia 12.0 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 11 puntos.",
+      "description": "Tristan da Silva (ORL) promedia 12.0 puntos en sus últimos 10 juegos y llega con 3 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 11 puntos.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 12.0",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -40326,11 +40326,11 @@
           "hit": false
         }
       ],
-      "description": "Wendell Carter Jr. (ORL) promedia 7.2 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 5 y 7 rebotes esperados (72% estimado).",
+      "description": "Wendell Carter Jr. (ORL) promedia 7.2 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 5 y 7 rebotes esperados (72% estimado).",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 7.2",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -40475,11 +40475,11 @@
           "hit": false
         }
       ],
-      "description": "RJ Barrett (TOR) promedia 5.4 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 4 rebotes.",
+      "description": "RJ Barrett (TOR) promedia 5.4 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 4 rebotes.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 5.4",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -40624,11 +40624,11 @@
           "hit": false
         }
       ],
-      "description": "Alex Sarr (WAS) promedia 5.7 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 13 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 5 rebotes.",
+      "description": "Alex Sarr (WAS) promedia 5.7 rebotes en sus últimos 10 juegos y llega con 3 bajo su promedio. 14 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 5 rebotes.",
       "reason": "Lleva 3 partido(s) bajo su promedio L10 de 5.7",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 13,
+      "rest_hours": 14,
       "last_game_iso": "2027-01-02T00:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -40773,11 +40773,11 @@
           "hit": false
         }
       ],
-      "description": "Duncan Robinson (DET) promedia 3.2 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 2 y 3 triples esperados (66% estimado).",
+      "description": "Duncan Robinson (DET) promedia 3.2 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 2 y 3 triples esperados (66% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 3.2",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -40922,11 +40922,11 @@
           "hit": false
         }
       ],
-      "description": "Ausar Thompson (DET) promedia 6.2 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 4 y 6 asistencias esperados (66% estimado).",
+      "description": "Ausar Thompson (DET) promedia 6.2 asistencias en sus últimos 10 juegos y llega con 2 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 4 y 6 asistencias esperados (66% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 6.2",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -41071,11 +41071,11 @@
           "hit": false
         }
       ],
-      "description": "Alperen Sengun (HOU) promedia 23.4 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 9 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 18 y 23 puntos esperados (66% estimado).",
+      "description": "Alperen Sengun (HOU) promedia 23.4 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 18 y 23 puntos esperados (66% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 23.4",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 9,
+      "rest_hours": 10,
       "last_game_iso": "2027-01-02T04:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -41220,11 +41220,11 @@
           "hit": false
         }
       ],
-      "description": "Aaron Gordon (LAC) promedia 10.7 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 10 puntos.",
+      "description": "Aaron Gordon (LAC) promedia 10.7 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 10 puntos.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 10.7",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -41369,11 +41369,11 @@
           "hit": true
         }
       ],
-      "description": "Brandon Ingram (LAC) promedia 13.3 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 12 puntos.",
+      "description": "Brandon Ingram (LAC) promedia 13.3 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 12 puntos.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 13.3",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -41518,11 +41518,11 @@
           "hit": false
         }
       ],
-      "description": "Brook Lopez (LAC) promedia 4.3 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 3 rebotes.",
+      "description": "Brook Lopez (LAC) promedia 4.3 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 3 rebotes.",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 4.3",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -41667,11 +41667,11 @@
           "hit": true
         }
       ],
-      "description": "Cam Spencer (MEM) promedia 17.5 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 82 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 13 y 17 puntos esperados (66% estimado).",
+      "description": "Cam Spencer (MEM) promedia 17.5 puntos en sus últimos 10 juegos y llega con 2 bajo su promedio. 83 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 13 y 17 puntos esperados (66% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 17.5",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 82,
+      "rest_hours": 83,
       "last_game_iso": "2026-12-30T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -41816,11 +41816,11 @@
           "hit": true
         }
       ],
-      "description": "Cam Spencer (MEM) promedia 2.6 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 82 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 2 y 3 triples esperados (66% estimado).",
+      "description": "Cam Spencer (MEM) promedia 2.6 triples en sus últimos 10 juegos y llega con 2 bajo su promedio. 83 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 2 y 3 triples esperados (66% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 2.6",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 82,
+      "rest_hours": 83,
       "last_game_iso": "2026-12-30T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -41965,11 +41965,11 @@
           "hit": false
         }
       ],
-      "description": "Collin Murray-Boyles (TOR) promedia 7.5 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 5 y 7 rebotes esperados (66% estimado).",
+      "description": "Collin Murray-Boyles (TOR) promedia 7.5 rebotes en sus últimos 10 juegos y llega con 2 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 5 y 7 rebotes esperados (66% estimado).",
       "reason": "Lleva 2 partido(s) bajo su promedio L10 de 7.5",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -42114,11 +42114,11 @@
           "hit": false
         }
       ],
-      "description": "Isaiah Joe (DET) promedia 14.5 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 14 puntos.",
+      "description": "Isaiah Joe (DET) promedia 14.5 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 14 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 14.5",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -42263,11 +42263,11 @@
           "hit": false
         }
       ],
-      "description": "Daniss Jenkins (DET) promedia 5.5 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 3 y 5 asistencias esperados (60% estimado).",
+      "description": "Daniss Jenkins (DET) promedia 5.5 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 3 y 5 asistencias esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 5.5",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -42412,11 +42412,11 @@
           "hit": true
         }
       ],
-      "description": "Alperen Sengun (HOU) promedia 9.3 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 9 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 6 y 9 rebotes esperados (60% estimado).",
+      "description": "Alperen Sengun (HOU) promedia 9.3 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 6 y 9 rebotes esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 9.3",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 9,
+      "rest_hours": 10,
       "last_game_iso": "2027-01-02T04:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -42561,11 +42561,11 @@
           "hit": true
         }
       ],
-      "description": "Alperen Sengun (HOU) promedia 7.0 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 9 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 5 y 6 asistencias esperados (60% estimado).",
+      "description": "Alperen Sengun (HOU) promedia 7.0 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 5 y 6 asistencias esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 7.0",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 9,
+      "rest_hours": 10,
       "last_game_iso": "2027-01-02T04:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -42710,11 +42710,11 @@
           "hit": false
         }
       ],
-      "description": "Cameron Boozer (MEM) promedia 13.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 82 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 13 puntos.",
+      "description": "Cameron Boozer (MEM) promedia 13.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 83 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 13 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 13.7",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 82,
+      "rest_hours": 83,
       "last_game_iso": "2026-12-30T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -42859,11 +42859,11 @@
           "hit": true
         }
       ],
-      "description": "Zach Edey (MEM) promedia 6.7 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 82 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 5 y 6 rebotes esperados (60% estimado).",
+      "description": "Zach Edey (MEM) promedia 6.7 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 83 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 5 y 6 rebotes esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 6.7",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 82,
+      "rest_hours": 83,
       "last_game_iso": "2026-12-30T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -43008,11 +43008,11 @@
           "hit": false
         }
       ],
-      "description": "Kel'el Ware (MIL) promedia 17.6 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 12 y 17 puntos esperados (60% estimado).",
+      "description": "Kel'el Ware (MIL) promedia 17.6 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 12 y 17 puntos esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 17.6",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -43157,11 +43157,11 @@
           "hit": true
         }
       ],
-      "description": "Tyler Herro (MIL) promedia 4.2 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 3 asistencias.",
+      "description": "Tyler Herro (MIL) promedia 4.2 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 3 asistencias.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 4.2",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -43306,11 +43306,11 @@
           "hit": true
         }
       ],
-      "description": "Brayden Burries (MIL) promedia 16.6 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 11 y 16 puntos esperados (60% estimado).",
+      "description": "Brayden Burries (MIL) promedia 16.6 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 11 y 16 puntos esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 16.6",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -43455,11 +43455,11 @@
           "hit": false
         }
       ],
-      "description": "Tristan da Silva (ORL) promedia 2.3 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 1 y 2 triples esperados (60% estimado).",
+      "description": "Tristan da Silva (ORL) promedia 2.3 triples en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 1 y 2 triples esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 2.3",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -43604,11 +43604,11 @@
           "hit": false
         }
       ],
-      "description": "Nikola Vucevic (ORL) promedia 8.2 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 6 y 8 rebotes esperados (60% estimado).",
+      "description": "Nikola Vucevic (ORL) promedia 8.2 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 6 y 8 rebotes esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 8.2",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -43753,11 +43753,11 @@
           "hit": true
         }
       ],
-      "description": "Desmond Bane (ORL) promedia 20.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 15 y 20 puntos esperados (60% estimado).",
+      "description": "Desmond Bane (ORL) promedia 20.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 15 y 20 puntos esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 20.7",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -43902,11 +43902,11 @@
           "hit": true
         }
       ],
-      "description": "Jalen Suggs (ORL) promedia 6.5 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 4 y 6 asistencias esperados (60% estimado).",
+      "description": "Jalen Suggs (ORL) promedia 6.5 asistencias en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 4 y 6 asistencias esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 6.5",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -44051,11 +44051,11 @@
           "hit": true
         }
       ],
-      "description": "Joel Embiid (PHI) promedia 8.9 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 7 y 8 rebotes esperados (60% estimado).",
+      "description": "Joel Embiid (PHI) promedia 8.9 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 7 y 8 rebotes esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 8.9",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -44200,11 +44200,11 @@
           "hit": true
         }
       ],
-      "description": "Jaylen Brown (PHI) promedia 4.8 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 4 rebotes.",
+      "description": "Jaylen Brown (PHI) promedia 4.8 rebotes en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 4 rebotes.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 4.8",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -44349,11 +44349,11 @@
           "hit": false
         }
       ],
-      "description": "Immanuel Quickley (TOR) promedia 19.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 10 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 14 y 19 puntos esperados (60% estimado).",
+      "description": "Immanuel Quickley (TOR) promedia 19.7 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 11 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: entre 14 y 19 puntos esperados (60% estimado).",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 19.7",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 10,
+      "rest_hours": 11,
       "last_game_iso": "2027-01-02T03:00:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
@@ -44498,11 +44498,11 @@
           "hit": true
         }
       ],
-      "description": "Alex Sarr (WAS) promedia 12.8 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 13 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 12 puntos.",
+      "description": "Alex Sarr (WAS) promedia 12.8 puntos en sus últimos 10 juegos y llega con 1 bajo su promedio. 14 h de descanso. Sin partido pendiente hoy en el scoreboard. Lectura analista: al menos 12 puntos.",
       "reason": "Lleva 1 partido(s) bajo su promedio L10 de 12.8",
       "plays_today": false,
       "matchup_label": null,
-      "rest_hours": 13,
+      "rest_hours": 14,
       "last_game_iso": "2027-01-02T00:30:00+00:00",
       "returning_from_absence": false,
       "role_fit": "normal",
